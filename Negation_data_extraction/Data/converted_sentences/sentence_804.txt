@@ -1,0 +1,8 @@
+<Sentence id="804">
+1.1	puxInAku	NN	<fs af='puxInA,n,any,sg,3,,ki,ki'>
+1.2	vAMwulu	NN	<fs af='vAMwi,n,any,pl,3,,0,0'>
+1.3	arikatte	VM	<fs af='arikattu,v,any,any,any,,e,e'>
+1.4	guNaM	NN	<fs af='guNaM,n,any,sg,3,,0,0'>
+1.5	uMxi	VM	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

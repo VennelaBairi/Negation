@@ -1,0 +1,6 @@
+<Sentence id="4690">
+1.1	45	QC	<fs af='45,num,,,,,,'>
+1.2	poVdavu	NN	<fs af='poVda,n,any,sg,3,,vu_agr,vu_agr'>
+1.3	uMtuMxi	VM	<fs af='uMdu,v,fn,sg,3,,wA,wA'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

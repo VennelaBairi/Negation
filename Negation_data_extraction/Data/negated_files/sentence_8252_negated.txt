@@ -1,0 +1,23 @@
+<Sentence id="8252">
+1.1	cituku	NNP	<fs af='cituku,unk,,,,,,'>
+1.2	rogaM	NN	<fs af='rogaM,n,any,sg,3,,0,0'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	xoVmma	NNP	<fs af='xoVmma,n,any,sg,3,,0,0'>
+1.5	rogaM	NN	<fs af='rogaM,n,any,sg,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	gAlikuMtu	NNP	<fs af='gAlikuMtu,unk,,,,,,'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	musara	NNP	<fs af='musuru,v,any,any,any,,an,an'>'>
+1.10	vyAXi	NN	<fs af='vyAXi,n,any,sg,3,,0,0'>
+1.11	lexA	CC	<fs af='lexA,avy,,,,,,'>
+1.12	pArudu	NN	<fs af='pArudu,unk,,,,,,'>
+1.13	masUci	NN	<fs af='masUci,unk,,,,,,'>
+1.14	,	SYM	<fs af=',,punc,,,,,,'>
+1.15	nIlinAluka	NNP	<fs af='nIlinAluka,unk,,,,,,'>
+1.16	_	SYM	<fs af='<'>
+1.17	ilA	RB	<fs af='ilA,avy,,,,,,'>'>
+1.18	palu	JJ	<fs af='palu,avy,,,,,,'>
+1.19	rogAlu	NN	<fs af='rogaM,n,any,pl,3,,0,0'>
+1.20	ASiswAyi	VM	<fs af='ASiMcu,v,n,pl,3,,a,a'>
+1.21	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

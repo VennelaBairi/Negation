@@ -1,0 +1,6 @@
+<Sentence id="2660">
+1.1	axemiti	WQ	<fs af='axemiti,unk,,,,,,'>
+1.2	wamare	PRP	<fs af='wamaru,pn,mf,sg,3,,0,0_e'>
+1.3	pilicArugaxA	VM	<fs af='pilicArugaxA,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

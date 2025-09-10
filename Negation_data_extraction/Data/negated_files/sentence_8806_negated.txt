@@ -1,0 +1,7 @@
+<Sentence id="8806">
+1.1	adigiwe	VM	<fs af='adugu,v,any,any,any,,akapowe,akapowe'>
+1.2	mqgaM	NN	<fs af='mqgaM,n,any,sg,3,,0,0'>
+1.3	exo	WQ	<fs af='exi,pn,fn,sg,3,,0,0_o'>
+1.4	ceVbuwuMxi	VM	<fs af='ceVppu,v,fn,sg,3,,a,a'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

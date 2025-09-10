@@ -1,0 +1,15 @@
+<Sentence id="8385">
+1.1	prakASaM	NNP	<fs af='prakASaM,n,any,sg,3,,0,0'>
+1.2	jillA	NN	<fs af='jillu,n,any,sg,3,,0,0_A'>
+1.3	AMXrapraxeS	NNP	<fs af='AMXrapraxeS,n,any,sg,3,,0,0'>
+1.4	avawariMcina	VM	<fs af='avawariMcu,v,any,any,any,,ina,ina'>
+1.5	waruvAwa	PSP	<fs af='waruvAwa,avy,,,,,,'>
+1.6	erpadina	VM	<fs af='erpadu,v,any,any,any,,ina,ina'>
+1.7	jillA	NN	<fs af='jillu,n,any,sg,3,,0,0_A'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	pUrvaM	NN	<fs af='pUrvaM,adv,any,any,any,,0_adv,0_adv'>'>
+1.10	oVMgolu	NNP	<fs af='oVMgolu,n,any,sg,3,,0,0'>
+1.11	jillAgA	RB	<fs af='jillA,n,any,sg,3,,gA,gA'>
+1.12	vyavahariMcevAru	VM	<fs af='vyavahariMcu,v,any,any,any,,e_vAru,e_vAru'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

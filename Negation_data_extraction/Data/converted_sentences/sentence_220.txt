@@ -1,0 +1,8 @@
+<Sentence id="220">
+1.1	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.2	kaRtAlu	NN	<fs af='kaRtaM,n,any,pl,3,,0,0'>
+1.3	oVkariwo	NN	<fs af='oVkaru,pn,mf,pl,3,,wo,wo'>
+1.4	oVkaraM	NN	<fs af='oVkaru,pn,mf,pl,3,,nu,nu'>
+1.5	ceVppukoVnnAM	VM	<fs af='ceVppukoVnnAM,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

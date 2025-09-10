@@ -1,0 +1,8 @@
+<Sentence id="4312">
+1.1	peVlYlayina	VM	<fs af='peVlYlavvu,v,any,any,any,,ani,ani'>
+1.2	warvAwa	NST	<fs af='warvAwa,avy,,,,,,'>
+1.3	AmeVku	PRP	<fs af='AmeV,pn,f,sg,3,,ki,ki'>
+1.4	emI	WQ	<fs af='emI,avy,,,,,,'>
+1.5	koVnipeVttalexu	VM	<fs af='koVnipeVttu,v,any,any,any,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

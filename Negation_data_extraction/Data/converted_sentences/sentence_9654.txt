@@ -1,0 +1,7 @@
+<Sentence id="9654">
+1.1	appatiki	NST	<fs af='appudu,adv,any,any,any,,ku_adv,ku_adv'>
+1.2	laMdanu	NNP	<fs af='laMdan,n,any,sg,3,,0,0'>
+1.3	sarigA	RB	<fs af='sariga,n,any,sg,3,,0,0_A'>'>
+1.4	melkolexu	VM	<fs af='melkolexu,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

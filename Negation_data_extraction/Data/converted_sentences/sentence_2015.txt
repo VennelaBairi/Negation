@@ -1,0 +1,8 @@
+<Sentence id="2015">
+1.1	kAya	NN	<fs af='kAya,n,any,sg,3,,0,0'>
+1.2	xoVrlukuMtU	VM	<fs af='xoVrlukuMtU,unk,,,,,,'>
+1.3	vacci	VM	<fs af='vaccu,v,any,any,any,,i,i'>
+1.4	aracewini	NN	<fs af='araceyi,n,any,sg,3,,ni,ni'>
+1.5	ceruwuMxi	VM	<fs af='ceru,v,fn,sg,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

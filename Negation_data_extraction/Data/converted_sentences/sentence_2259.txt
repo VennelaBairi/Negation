@@ -1,0 +1,10 @@
+<Sentence id="2259">
+1.1	nuli	NN	<fs af='nuli,n,any,sg,3,,0,0'>
+1.2	purugulu	NN	<fs af='purugu,n,any,pl,3,,0,0'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	elika	NN	<fs af='elika,n,any,sg,3,,0,0'>
+1.5	pAmulu	NN	<fs af='pAmu,n,any,pl,3,,0,0'>
+1.6	manaku	PRP	<fs af='manaM,pn,any,pl,1,,ki,ki'>
+1.7	weVlusu	VM	<fs af='weVlusu,avy,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

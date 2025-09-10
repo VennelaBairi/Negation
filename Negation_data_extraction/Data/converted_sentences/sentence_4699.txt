@@ -1,0 +1,6 @@
+<Sentence id="4699">
+1.1	poVlusulu	NN	<fs af='poVlusu,n,any,pl,3,,0,0'>
+1.2	cAlA	INTF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.3	cinnavi	NN	<fs af='cinnavi,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

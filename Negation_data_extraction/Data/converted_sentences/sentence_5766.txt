@@ -1,0 +1,6 @@
+<Sentence id="5766">
+1.1	jAnakini	NNP	<fs af='jAnaki,n,any,sg,3,,ni,ni'>
+1.2	parIkRa	NN	<fs af='parIkRa,n,any,sg,3,,0,0'>
+1.3	ceswunnAdu	VM	<fs af='ceVyyi,v,m,sg,3,,wunn,wunn'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

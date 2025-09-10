@@ -1,0 +1,18 @@
+<Sentence id="7482">
+1.1	vIdiwo	PRP	<fs af='vIdiwo,unk,,,,,,'>
+1.2	vegataM	VM	<fs af='vegu,v,any,any,any,,adaM,adaM'>
+1.3	kanna	PSP	<fs af='kanna,avy,,,,,,'>'>
+1.4	cAvataM	VM	<fs af='cAvu,v,any,any,any,,adaM,adaM'>
+1.5	melani	NN	<fs af='menu,n,any,pl,3,,ni,ni'>
+1.6	neneduswuMte	VM	<fs af='neneduswuMte,unk,,,,,,'>
+1.7	sIwAmahAwalli	NNP	<fs af='sIwAmahAwalli,unk,,,,,,'>
+1.8	kaRtAlu	NN	<fs af='kaRtaM,n,any,pl,3,,0,0'>
+1.9	ekaruvu	NN	<fs af='ekaruvu,n,any,sg,3,,0,0'>
+1.10	peVtti	VM	<fs af='peVttu,v,any,any,any,,i,i'>
+1.11	orpu	NN	<fs af='orpu,n,any,sg,3,,0,0'>
+1.12	weVccukomani	VM	<fs af='weVccukomani,unk,,,,,,'>
+1.13	nAku	PRP	<fs af='nenu,pn,any,sg,1,,ki,ki'>
+1.14	nIwulu	NN	<fs af='nIwi,n,any,pl,3,,0,0'>
+1.15	nerpAru	VM	<fs af='nerpu,v,any,pl,2,,A,A'>
+1.16	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

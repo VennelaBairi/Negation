@@ -1,0 +1,14 @@
+<Sentence id="2105">
+1.1	prawixI	NN	<fs af='prawixI,unk,,,,,,'>
+1.2	mana	PRP	<fs af='manaM,pn,any,pl,1,,obl,obl'>
+1.3	weVliviwo	NN	<fs af='weVliviwo,unk,,,,,,'>
+1.4	AlociMci	VM	<fs af='AlociMcu,v,any,any,any,,i,i'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	pariSoXiMci	VM	<fs af='pariSoXiMcu,v,any,any,any,,i,i'>
+1.7	nammAlA	VM	<fs af='nammu,v,any,any,any,,Ali,Ali_A'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	vaxxA	VM	<fs af='vaxxA,unk,,,,,,'>
+1.10	ani	UT	<fs af='ani,avy,,,,,,'>
+1.11	welcukoVMtunnAmu	VM	<fs af='welcukoVMtunnAmu,unk,,,,,,'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

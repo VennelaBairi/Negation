@@ -1,0 +1,9 @@
+<Sentence id="2972">
+1.1	aMxarinI	PRP	<fs af='aMxaru,pn,mf,pl,3,,ni,ni_V'>
+1.2	vaxili	VM	<fs af='vaxulu,v,any,any,any,,i,i'>
+1.3	neVnoVkkaNNe	NN	<fs af='neVnoVkkaNNe,unk,,,,,,'>
+1.4	coVkkA	NN	<fs af='coVkkA,n,any,sg,3,,0,0'>
+1.5	eVlA	WQ	<fs af='eVlA,avy,,,,,,'>
+1.6	woVdukkonu	VM	<fs af='woVdukkonu,unk,,,,,,'>
+1.7	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

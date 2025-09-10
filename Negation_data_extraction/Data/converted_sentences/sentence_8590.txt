@@ -1,0 +1,13 @@
+<Sentence id="8590">
+1.1	xInini	PRP	<fs af='ixi,pn,fn,sg,3,,nu,nu'>
+1.2	polIsu	NN	<fs af='polIs,n,any,sg,3,,0,0'>
+1.3	steRanuku	NN	<fs af='steRan,n,any,sg,3,,ki,ki'>
+1.4	wIsukoVni	VM	<fs af='wIsukoVni,unk,,,,,,'>
+1.5	veVlYlAlano	VM	<fs af='veVlYlAlano,unk,,,,,,'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	mqga	NN	<fs af='mqgaM,n,any,sg,3,,obl,obl'>
+1.8	praxarSanaSAlaku	NN	<fs af='praxarSanaSAla,n,any,sg,3,,ki,ki'>
+1.9	wIsukuveVlYlAlano	VM	<fs af='wIsukuveVlYlAlano,unk,,,,,,'>
+1.10	weVliyalexu	VM	<fs af='weVliyu,v,any,any,any,,a_lexu,a_lexu'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

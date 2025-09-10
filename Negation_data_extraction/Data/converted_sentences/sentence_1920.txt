@@ -1,0 +1,11 @@
+<Sentence id="1920">
+1.1	doru	NN	<fs af='doru,unk,,,,,,'>
+1.2	mUsi	VM	<fs af='muyyi,v,any,any,any,,i,i'>
+1.3	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.4	rEt	NN	<fs af='rEt,unk,,,,,,'>
+1.5	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.6	ani	UT	<fs af='ani,avy,,,,,,'>
+1.7	kaMdaktaru	NN	<fs af='kaMdaktar,n,any,sg,3,,0,0'>
+1.8	ceVbuwunnAdu	VM	<fs af='ceVppu,v,m,sg,3,,wunn,wunn'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

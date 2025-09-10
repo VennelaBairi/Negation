@@ -1,0 +1,4 @@
+<Sentence id="214">
+1.1	rAyagalanu	VM	<fs af='rAyagala,v,any,sg,1,,a,a'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

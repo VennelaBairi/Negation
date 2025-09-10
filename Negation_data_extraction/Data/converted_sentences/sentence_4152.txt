@@ -1,0 +1,10 @@
+<Sentence id="4152">
+1.1	vexayyaku	NNP	<fs af='vexayya,n,any,sg,3,,ki,ki'>
+1.2	annaM	NN	<fs af='annaM,n,any,sg,3,,0,0'>
+1.3	wini	VM	<fs af='winu,v,any,any,any,,i,i'>
+1.4	vakka	NN	<fs af='vakka,n,any,sg,3,,0,0'>
+1.5	paluku	NN	<fs af='paluku,n,any,sg,3,,0,0'>
+1.6	vesukune	VM	<fs af='vesukune,unk,,,,,,'>
+1.7	alavAtuMxi	VM	<fs af='alavAtuMxi,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

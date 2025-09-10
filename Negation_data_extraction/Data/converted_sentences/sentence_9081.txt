@@ -1,0 +1,11 @@
+<Sentence id="9081">
+1.1	appudu	NST	<fs af='appudu,adv,any,any,any,,0_adv,0_adv'>
+1.2	Ayana	PRP	<fs af='Ayana,pn,m,sg,3,,0,0'>
+1.3	kopaMgA	RB	<fs af='kopaM,n,any,sg,3,,gA,gA'>
+1.4	cUsAdu	VM	<fs af='cUdu,v,m,sg,3,,A,A'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	adakkuMdA	VM	<fs af='adakkuMdA,unk,,,,,,'>
+1.7	wIsukoVnnAnu	VM	<fs af='wIsukoVnnAnu,unk,,,,,,'>
+1.8	ani	UT	<fs af='ani,avy,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

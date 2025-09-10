@@ -1,0 +1,11 @@
+<Sentence id="4597">
+1.1	xeSaMlo	NN	<fs af='xeSaM,n,any,sg,3,,lo,lo'>
+1.2	prawi	JJ	<fs af='prawi,adj,any,any,any,,0_adj,0_adj'>
+1.3	edu	NN	<fs af='edu,n,any,sg,3,,0,0'>
+1.4	30	QC	<fs af='30,num,,,,,,'>
+1.5	lakRala	QC	<fs af='lakRa,n,any,pl,3,,obl,obl'>
+1.6	tannula	NN	<fs af='tannu,n,any,pl,3,,obl,obl'>
+1.7	cepalu	NN	<fs af='cepa,n,any,pl,3,,0,0'>
+1.8	sAguceswunnAru	VM	<fs af='sAguceVyyi,v,any,pl,2,,wunn,wunn'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

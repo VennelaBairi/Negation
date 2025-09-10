@@ -1,0 +1,7 @@
+<Sentence id="4917">
+1.1	koVnni	QF	<fs af='koVnni,pn,any,pl,3,,0,0'>
+1.2	prAMwAlalo	NN	<fs af='prAMwaM,n,any,pl,3,,lo,lo'>
+1.3	cepalanu	NN	<fs af='cepa,n,any,pl,3,,ni,ni'>
+1.4	eVMdapeVdawAru	VM	<fs af='eVMdapeVttu,v,any,pl,2,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

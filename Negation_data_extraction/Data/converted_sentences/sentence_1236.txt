@@ -1,0 +1,12 @@
+<Sentence id="1236">
+1.1	poliyo	NN	<fs af='poliyo,unk,,,,,,'>
+1.2	aMte	UT	<fs af='aMte,avy,,,,,,'>
+1.3	weVlusu	VM	<fs af='weVlusu,avy,,,,,,'>
+1.4	kaxA	RP	<fs af='kaxA,avy,,,,,,'>
+1.5	!	SYM	<fs af='!,punc,,,,,,'>
+1.6	kAlYlu	NN	<fs af='kAlu,n,any,pl,3,,0,0'>
+1.7	cewulu	NN	<fs af='ceyi,n,any,pl,3,,0,0'>
+1.8	caccubadi	VM	<fs af='caccubadi,unk,,,,,,'>
+1.9	powAyi	VAUX	<fs af='po,v,n,pl,3,,wA,wA'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="6535">
+1.1	eVmukalalo	NN	<fs af='eVmuka,n,any,pl,3,,lo,lo'>
+1.2	cAlA	QF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.3	BAgaM	NN	<fs af='BAgaM,n,any,sg,3,,0,0'>
+1.4	kaMdarAlawo	NN	<fs af='kaMdaraM,n,any,pl,3,,wo,wo'>
+1.5	kappabadi	VM	<fs af='kappabadu,v,any,any,any,,i,i'>
+1.6	uMtuMxi	VAUX	<fs af='uMdu,v,fn,sg,3,,wA,wA'>'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

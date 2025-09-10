@@ -1,0 +1,4 @@
+<Sentence id="6456">
+1.1	canipowAyi	VM	<fs af='canipo,v,n,pl,3,,wA,wA'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

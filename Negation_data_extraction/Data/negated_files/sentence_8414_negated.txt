@@ -1,0 +1,26 @@
+<Sentence id="8414">
+1.1	mAlakoVMda	NNP	<fs af='mAlakoVMda,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	kaMxukUrunuMdi	NNP	<fs af='kaMxukUrunuMdi,unk,,,,,,'>
+1.4	30	QC	<fs af='30,num,,,,,,'>
+1.5	ki	NN	<fs af='ki,avy,,,,,,'>'>
+1.6			
+1.7			
+1.8	mI	NN	<fs af='mIru,pn,any,pl,2,,obl,obl'>
+1.9	xUraMlo	NN	<fs af='xUraM,n,any,sg,3,,lo,lo'>
+1.10	gala	RP	<fs af='gala,v,any,any,any,,ina,ina'>'>
+1.11	I	DEM	<fs af='I,avy,,,,,,'>
+1.12	grAmamaMxu	NN	<fs af='grAmaM,n,any,sg,3,,aMxu,aMxu'>
+1.13	mAlyAxi	NNP	<fs af='mAlyAxi,unk,,,,,,'>
+1.14	SrI	NNP	<fs af='SrI,n,any,sg,3,,0,0'>
+1.15	lakRmi	NNP	<fs af='lakRmi,n,any,sg,3,,0,0'>
+1.16	narasiMhasvAmi	NNP	<fs af='narasiMhasvAmi,n,any,sg,3,,0,0'>
+1.17	AlayaM	NN	<fs af='AlayaM,n,any,sg,3,,0,0'>
+1.18	xattamaEna	JJ	<fs af='xattamaEna,unk,,,,,,'>
+1.19	adavula	NN	<fs af='adavi,n,any,pl,3,,obl,obl'>
+1.20	maXya	NST	<fs af='maXya,n,any,sg,3,,0,0'>
+1.21	gala	RP	<fs af='gala,v,any,any,any,,ina,ina'>'>
+1.22	guttapE	NN	<fs af='gutta,n,any,sg,3,,pE,pE'>
+1.23	unnaxi	VM	<fs af='uMdu,v,any,any,any,,ani_axi,ani_axi'>
+1.24	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

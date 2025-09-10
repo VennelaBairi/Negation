@@ -1,0 +1,12 @@
+<Sentence id="8702">
+1.1	I	DEM	<fs af='I,avy,,,,,,'>
+1.2	mAtalu	NN	<fs af='mAta,n,any,pl,3,,0,0'>
+1.3	annI	QF	<fs af='anni,pn,any,pl,3,,0,0_V'>
+1.4	vini	VM	<fs af='vinu,v,any,any,any,,i,i'>
+1.5	A	DEM	<fs af='A,avy,,,,,,'>
+1.6	jaMwuvu	NN	<fs af='jaMwuvu,n,any,sg,3,,0,0'>
+1.7	parihasiMcinatlugA	RB	<fs af='parihasiMcu,v,any,any,any,,ina_atlugA,ina_atlugA'>
+1.8	navvadaM	VM	<fs af='navvu,v,any,any,any,,adaM,adaM'>
+1.9	moVxalupeVttiMxi	VM	<fs af='moVxalupeVttu,v,fn,sg,3,,A,A'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="3484">
+1.1	bawakammanu	NNP	<fs af='bawakamma,n,any,sg,3,,ni,ni'>
+1.2	iMti	NN	<fs af='illu,n,any,sg,3,,obl,obl'>
+1.3	muMxuMcuwAru	VM	<fs af='muMxuMcu,v,any,pl,2,,a,a'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

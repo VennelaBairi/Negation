@@ -1,0 +1,11 @@
+<Sentence id="137">
+1.1	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.2	akkala	NN	<fs af='akka,n,any,pl,3,,obl,obl'>
+1.3	peVlYlilYlaku	NN	<fs af='peVlYli,n,any,pl,3,,ki,ki'>
+1.4	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.5	nAyana	NN	<fs af='nAyana,n,any,sg,3,,0,0'>
+1.6	eVkarA	NN	<fs af='eVkarA,n,any,sg,3,,0,0'>
+1.7	poVlaM	NN	<fs af='poVlaM,n,any,sg,3,,0,0'>
+1.8	ammAdu	VM	<fs af='ammu,v,m,sg,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

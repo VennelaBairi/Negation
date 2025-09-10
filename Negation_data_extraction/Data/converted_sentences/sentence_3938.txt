@@ -1,0 +1,9 @@
+<Sentence id="3938">
+1.1	vaMkara	NN	<fs af='vaMkara,n,any,sg,3,,0,0'>
+1.2	tiMkaragA	RB	<fs af='tiMkaragA,unk,,,,,,'>
+1.3	puduwuMxi	VM	<fs af='puttu,v,fn,sg,3,,wA,wA'>
+1.4	ani	UT	<fs af='ani,avy,,,,,,'>
+1.5	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.6	annAnu	VM	<fs af='anu,v,any,sg,1,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

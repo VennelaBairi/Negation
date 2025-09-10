@@ -1,0 +1,6 @@
+<Sentence id="2397">
+1.1	rojurojuku	NN	<fs af='rojurojuku,unk,,,,,,'>
+1.2	nIlYlu	NN	<fs af='nIru,n,any,pl,3,,0,0'>
+1.3	UrAyi	VM	<fs af='Uru,v,n,pl,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

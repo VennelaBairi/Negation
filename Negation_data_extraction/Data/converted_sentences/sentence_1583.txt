@@ -1,0 +1,8 @@
+<Sentence id="1583">
+1.1	kAbatti	CC	<fs af='avvu,v,any,any,any,,a_batti,a_batti'>
+1.2	_	SYM	<fs af='<'>
+1.3	_	SYM	<fs af='<'>
+1.4	neVlawappakuMdAne	VM	<fs af='neVlawappu,v,any,any,any,,akuMdA,akuMdA_e'>
+1.5	cUcukovAli	VM	<fs af='cUcukovAli,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

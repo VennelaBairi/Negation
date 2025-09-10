@@ -1,0 +1,6 @@
+<Sentence id="5124">
+1.1	cikki	VM	<fs af='cikku,v,any,any,any,,i,i'>
+1.2	SalyAlE	NN	<fs af='SalyAlE,unk,,,,,,'>
+1.3	SavAlEpowunnAru	VM	<fs af='SavAlEpowunnAru,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

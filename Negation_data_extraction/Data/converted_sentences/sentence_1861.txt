@@ -1,0 +1,16 @@
+<Sentence id="1861">
+1.1	bassulo	NN	<fs af='bassu,n,any,sg,3,,lo,lo'>
+1.2	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.3	eVxuti	NST	<fs af='eVxuta,adv,any,any,any,,yoVkka_adv,yoVkka_adv'>
+1.4	sItloni	NN	<fs af='sItloni,unk,,,,,,'>
+1.5	vAlYlu	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0'>
+1.6	eVMdalaku	NN	<fs af='eVMda,n,any,pl,3,,ki,ki'>
+1.7	wattukoleka	VM	<fs af='wattukoleka,unk,,,,,,'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	sodA	NN	<fs af='sodu,n,any,sg,3,,0,0_A'>
+1.10	kalarlammevANNi	VM	<fs af='kalarlammevANNi,unk,,,,,,'>
+1.11	eVMwa	WQ	<fs af='eVMwa,pn,any,sg,3,,0,0'>
+1.12	ani	UT	<fs af='ani,avy,,,,,,'>
+1.13	adigAru	VM	<fs af='adugu,v,any,pl,2,,A,A'>
+1.14	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

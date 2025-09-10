@@ -1,0 +1,10 @@
+<Sentence id="5530">
+1.1	iMtiki	NN	<fs af='illu,n,any,sg,3,,ki,ki'>
+1.2	poxAM	VM	<fs af='po,v,any,pl,2,,xA,xA'>
+1.3	rA	VM	<fs af='vaccu,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.4	!	SYM	<fs af='!,punc,,,,,,'>
+1.5	ani	UT	<fs af='ani,avy,,,,,,'>
+1.6	gattigA	RB	<fs af='gatti,adj,any,any,any,,gA_adj,gA_adj'>
+1.7	kasirAdu	VM	<fs af='kasirAdu,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

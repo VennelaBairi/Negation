@@ -1,0 +1,8 @@
+<Sentence id="6824">
+1.1	rasAyanika	NN	<fs af='rasAyanikaM,n,any,sg,3,,obl,obl'>
+1.2	eVruvulu	NN	<fs af='eVruvu,n,any,pl,3,,0,0'>
+1.3	iMxulo	PRP	<fs af='iMxulo,avy,,,,,,'>
+1.4	2	QC	<fs af='2,num,,,,,,'>
+1.5	rakAlu	NN	<fs af='rakaM,n,any,pl,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

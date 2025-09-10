@@ -1,0 +1,8 @@
+<Sentence id="9528">
+1.1	avi	PRP	<fs af='axi,pn,fn,pl,3,,0,0'>
+1.2	atU	NST	<fs af='atU,unk,,,,,,'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	itU	NST	<fs af='itU,avy,,,,,,'>
+1.5	vixaliMcAdu	VM	<fs af='vixaliMcu,v,m,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

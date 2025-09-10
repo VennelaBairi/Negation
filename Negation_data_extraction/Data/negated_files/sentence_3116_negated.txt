@@ -1,0 +1,6 @@
+<Sentence id="3116">
+1.1	kevalaM	PSP	<fs af='keva,n,any,pl,3,,ni_agr,ni_agr'>'>
+1.2	nIve	PRP	<fs af='nIvu,pn,any,sg,2,,vi,vi_e'>
+1.3	kAxu	VM	<fs af='avvu,v,fn,sg,3,,wA,wA'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

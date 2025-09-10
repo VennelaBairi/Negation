@@ -1,0 +1,9 @@
+<Sentence id="9981">
+1.1	mohan	NNP	<fs af='mohan,n,any,sg,3,,0,0'>
+1.2	kalYlu	NN	<fs af='kannu,n,any,pl,3,,0,0'>
+1.3	A	DEM	<fs af='A,avy,,,,,,'>
+1.4	palYleVM	NN	<fs af='palYleVM,n,any,sg,3,,0,0'>
+1.5	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.6	paddAyi	VM	<fs af='padu,v,n,pl,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

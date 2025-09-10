@@ -1,0 +1,14 @@
+<Sentence id="1555">
+1.1	AmeVnadigiwe	VM	<fs af='AmeVnadigiwe,unk,,,,,,'>
+1.2	'	SYM	<fs af=',punc,,,,,,'>
+1.3	kadupu	NN	<fs af='kadupu,n,any,sg,3,,0,0'>
+1.4	wIseyiMcukovaccugaxA	VM	<fs af='wIseyiMcukovaccugaxA,unk,,,,,,'>
+1.5	'	SYM	<fs af=',punc,,,,,,'>
+1.6	aMxi	VM	<fs af='anu,v,fn,sg,3,,A,A'>
+1.7	wIseyiMcukovaccu	VM	<fs af='wIseyiMcukovaccu,unk,,,,,,'>
+1.8	gAnI	CC	<fs af='gAnI,avy,,,,,,'>
+1.9	mUdu	QC	<fs af='mUdu,n,any,sg,3,,0,0'>
+1.10	saMgawulu	NN	<fs af='saMgawi,n,any,pl,3,,0,0'>
+1.11	maricipokUdaxu	VM	<fs af='maricipo,v,any,any,any,,a_kUdaxu,a_kUdaxu'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

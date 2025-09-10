@@ -1,0 +1,16 @@
+<Sentence id="9586">
+1.1	e	WQ	<fs af='e,avy,,,,,,'>
+1.2	rAwri	NN	<fs af='rAwri,n,any,sg,3,,0,0'>
+1.3	velYo	NN	<fs af='velYa,n,any,sg,3,,0,0_o'>
+1.4	eVgiri	VM	<fs af='eVguru,v,any,any,any,,i,i'>
+1.5	powAdu	VAUX	<fs af='po,v,m,sg,3,,wA,wA'>
+1.6	!	SYM	<fs af='!,punc,,,,,,'>
+1.7	pagalu	NN	<fs af='paga,n,any,pl,3,,0,0'>
+1.8	eVgiri	VM	<fs af='eVguru,v,any,any,any,,i,i'>
+1.9	powe	VAUX	<fs af='po,v,any,any,any,,we,we'>'>
+1.10	vimAnAlawo	NN	<fs af='vimAnaM,n,any,pl,3,,wo,wo'>
+1.11	veVMbadiMcanEnA	VM	<fs af='veVMbadiMcu,v,any,any,any,,a_EnA,a_EnA'>
+1.12	veVMbadiMca	VM	<fs af='veVMbadiMcu,v,any,any,any,,an,an'>
+1.13	vaccu	VAUX	<fs af='vaccu,v,any,any,any,,e,e'>
+1.14	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

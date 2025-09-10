@@ -1,0 +1,6 @@
+<Sentence id="9625">
+1.1	alpuni	NN	<fs af='alpudu,n,any,sg,3,,obl,obl'>
+1.2	viSvAsaM	NN	<fs af='viSvAsaM,n,any,sg,3,,0,0'>
+1.3	alpamEMxi	VM	<fs af='alpamEMxi,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="2284">
+1.1	wadi	NN	<fs af='wadi,n,any,sg,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	muriki	NN	<fs af='muri,n,any,sg,3,,ki,ki'>
+1.4	uMte	VM	<fs af='uMdu,v,any,any,any,,we,we'>
+1.5	Igalu	NN	<fs af='Iga,n,any,pl,3,,0,0'>
+1.6	cerawAyi	VM	<fs af='ceru,v,n,pl,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

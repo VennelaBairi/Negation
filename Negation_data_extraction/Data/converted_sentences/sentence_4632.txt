@@ -1,0 +1,6 @@
+<Sentence id="4632">
+1.1	iMko	QF	<fs af='iMku,v,any,any,any,,i,i_o'>
+1.2	viSeRaM	NN	<fs af='viSeRaM,n,any,sg,3,,0,0'>
+1.3	uMxi	VM	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

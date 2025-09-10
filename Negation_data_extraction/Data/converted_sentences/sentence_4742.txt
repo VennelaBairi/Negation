@@ -1,0 +1,8 @@
+<Sentence id="4742">
+1.1	baMkamattini	NN	<fs af='baMkamattini,unk,,,,,,'>
+1.2	weVcci	VM	<fs af='we,v,any,any,any,,i,i'>
+1.3	maMxamEna	JJ	<fs af='maMxa,adj,any,any,any,,nEna_adj,nEna_adj'>
+1.4	poVralA	NN	<fs af='poVra,n,any,sg,3,,lA,lA'>
+1.5	paracAli	VM	<fs af='paracu,v,any,any,any,,Ali,Ali'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

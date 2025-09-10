@@ -1,0 +1,10 @@
+<Sentence id="4655">
+1.1	rohu	NNP	<fs af='rohu,unk,,,,,,'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	xInine	PRP	<fs af='ixi,pn,fn,sg,3,,ni,ni_e'>
+1.4	eVrraguMdu	NNP	<fs af='eVrraguMdu,unk,,,,,,'>
+1.5	ani	UT	<fs af='ani,avy,,,,,,'>
+1.6	kUdA	PSP	<fs af='kUdA,avy,,,,,,'>'>
+1.7	aMtAru	VM	<fs af='anu,v,any,pl,2,,a,a'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

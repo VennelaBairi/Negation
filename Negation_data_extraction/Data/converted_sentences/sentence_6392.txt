@@ -1,0 +1,9 @@
+<Sentence id="6392">
+1.1	migilina	NN	<fs af='migulu,v,any,any,any,,ina,ina'>'>
+1.2	edu	QC	<fs af='edu,n,any,sg,3,,0,0'>
+1.3	mukkalu	NN	<fs af='mukka,n,any,pl,3,,0,0'>
+1.4	A	DEM	<fs af='A,avy,,,,,,'>
+1.5	maniRiki	NN	<fs af='maniRiki,unk,,,,,,'>
+1.6	paMcAdu	VM	<fs af='paMcu,v,m,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

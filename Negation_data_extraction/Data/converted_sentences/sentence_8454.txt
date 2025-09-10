@@ -1,0 +1,14 @@
+<Sentence id="8454">
+1.1	neVllUru	NNP	<fs af='neVllUru,n,any,sg,3,,0,0'>
+1.2	maxrAs	NNP	<fs af='maxrAs,n,any,sg,3,,0,0'>
+1.3	_	NNP	<fs af='<'>
+1.4	ku	PSP	<fs af='ku,unk,,,,,,'>
+1.5	173	QC	<fs af='173,num,,,,,,'>
+1.6	ki	NN	<fs af='ki,avy,,,,,,'>'>
+1.7			
+1.8			
+1.9	mI	NN	<fs af='mIru,pn,any,pl,2,,obl,obl'>
+1.10	xUraMlo	NN	<fs af='xUraM,n,any,sg,3,,lo,lo'>
+1.11	uMxi	VM	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

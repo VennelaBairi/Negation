@@ -1,0 +1,12 @@
+<Sentence id="9375">
+1.1	koVMceVM	QF	<fs af='koVMceVM,n,any,sg,3,,0,0'>
+1.2	sepu	NST	<fs af='sepu,adv,any,any,any,,0_adv,0_adv'>
+1.3	atU	NST	<fs af='atU,unk,,,,,,'>
+1.4	itU	NST	<fs af='itU,avy,,,,,,'>
+1.5	wakkiwAri	RB	<fs af='wakkiwAri,unk,,,,,,'>
+1.6	vAlYla	PRP	<fs af='vAlYlu,pn,mf,pl,3,,obl,obl'>
+1.7	xArini	NN	<fs af='xAru,n,any,sg,3,,ni,ni'>
+1.8	vAlYlu	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0'>
+1.9	veVlYlAru	VM	<fs af='veVlYlu,v,any,pl,2,,A,A'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

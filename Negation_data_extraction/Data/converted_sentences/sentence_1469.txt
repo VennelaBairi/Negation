@@ -1,0 +1,7 @@
+<Sentence id="1469">
+1.1	iMtlo	NN	<fs af='illu,n,any,sg,3,,lo,lo'>
+1.2	kRaNaM	NN	<fs af='kRaNaM,n,any,sg,3,,0,0'>
+1.3	wIrika	NN	<fs af='wIrika,n,any,sg,3,,0,0'>
+1.4	lexu	VM	<fs af='gala,v,fn,sg,3,,a,a'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

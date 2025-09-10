@@ -1,0 +1,7 @@
+<Sentence id="5157">
+1.1	meVkAnik_lugA	NN	<fs af='meVkAnik_lugA,,,,,,,'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	kalYAkArulugA	NN	<fs af='kalYAkArudu,n,any,pl,3,,gA,gA'>
+1.4	unnAru	VM	<fs af='uMdu,v,any,pl,2,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

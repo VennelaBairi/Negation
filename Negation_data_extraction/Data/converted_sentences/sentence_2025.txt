@@ -1,0 +1,15 @@
+<Sentence id="2025">
+1.1	eVMxukaMte	WQ	<fs af='eVMxukaMte,avy,,,,,,'>
+1.2	awadu	PRP	<fs af='awadu,unk,,,,,,'>
+1.3	upayogiMce	VM	<fs af='upayogiMcu,v,any,any,any,,e,e'>
+1.4	kawwini	NN	<fs af='kawwi,n,any,sg,3,,ni,ni'>
+1.5	eVkkadEnA	WQ	<fs af='eVkkadEnA,unk,,,,,,'>
+1.6	xUrciwe	VM	<fs af='xUrcu,v,any,any,any,,we,we'>
+1.7	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.8	muMxuku	NST	<fs af='muMxuku,unk,,,,,,'>
+1.9	pokuMdA	VM	<fs af='po,v,any,any,any,,akuMdA,akuMdA'>
+1.10	oVraloki	NN	<fs af='oVra,n,any,sg,3,,lopalaki,lopalaki'>
+1.11	veVnakku	NST	<fs af='veVnakku,avy,,,,,,'>
+1.12	powuMxi	VM	<fs af='po,v,fn,sg,3,,wA,wA'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

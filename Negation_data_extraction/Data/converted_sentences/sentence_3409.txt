@@ -1,0 +1,6 @@
+<Sentence id="3409">
+1.1	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.2	gexeVnU	NN	<fs af='gexeV,n,any,sg,3,,ni,ni_V'>
+1.3	koVnalexu	VM	<fs af='koVnu,v,any,any,any,,a_lexu,a_lexu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="332">
+1.1	marI	INTF	<fs af='marI,avy,,,,,,'>
+1.2	sarEna	JJ	<fs af='sarEna,n,any,sg,3,,0,0'>'>
+1.3	AhAraM	NN	<fs af='AhAraM,n,any,sg,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

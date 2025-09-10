@@ -1,0 +1,9 @@
+<Sentence id="5980">
+1.1	A	DEM	<fs af='A,avy,,,,,,'>
+1.2	boVmma	NN	<fs af='boVmma,n,any,sg,3,,0,0'>
+1.3	gisinaMxuke	VM	<fs af='gisinaMxuke,unk,,,,,,'>
+1.4	Ayanaku	PRP	<fs af='Ayana,pn,m,sg,3,,ki,ki'>
+1.5	nimoniyA	NNP	<fs af='nimoniyA,n,any,sg,3,,0,0'>
+1.6	vacciMxi	VM	<fs af='vaccu,v,fn,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

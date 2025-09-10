@@ -1,0 +1,12 @@
+<Sentence id="679">
+1.1	xIni	PRP	<fs af='ixi,pn,fn,sg,3,,obl,obl'>
+1.2	peVMpakAniki	NN	<fs af='peVMpakaM,n,any,sg,3,,ki,ki'>
+1.3	5	QC	<fs af='5,num,,,,,,'>
+1.4	seVMtlu	NN	<fs af='seVMt,n,any,pl,3,,0,0'>
+1.5	BUmilo	NN	<fs af='BUmi,n,any,sg,3,,lo,lo'>
+1.6	reVMdunnara	QC	<fs af='reVMdu,num,any,any,any,,unnara,unnara'>
+1.7	kilola	NN	<fs af='kilola,unk,,,,,,'>
+1.8	giMjalu	NN	<fs af='giMja,n,any,pl,3,,0,0'>
+1.9	callAli	VM	<fs af='callu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="1156">
+1.1	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.2	akkadaku	NST	<fs af='akkadaku,unk,,,,,,'>
+1.3	wIsukupoVMdi	VM	<fs af='wIsukupoVMdi,unk,,,,,,'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	aMxi	VM	<fs af='anu,v,fn,sg,3,,A,A'>
+1.6	kAMwamma	NNP	<fs af='kAMwamma,n,any,sg,3,,0,0'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

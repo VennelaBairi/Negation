@@ -1,0 +1,5 @@
+<Sentence id="9503">
+1.1	Ayanaku	PRP	<fs af='Ayana,pn,m,sg,3,,ki,ki'>
+1.2	wagilinAyi	VM	<fs af='wagulu,v,n,pl,3,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

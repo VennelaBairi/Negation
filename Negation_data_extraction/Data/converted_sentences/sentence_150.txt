@@ -1,0 +1,5 @@
+<Sentence id="150">
+1.1	Ewe	CC	<fs af='avvu,v,any,any,any,,we,we'>
+1.2	pacciwAgubowu	NN	<fs af='pacciwAgubowu,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

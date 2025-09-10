@@ -1,0 +1,10 @@
+<Sentence id="7047">
+1.1	sahaja	JJ	<fs af='sahajaM,n,any,sg,3,,obl,obl'>'>
+1.2	prakqwi	NN	<fs af='prakqwi,n,any,sg,3,,0,0'>
+1.3	nASanaM	NN	<fs af='nASanaM,n,any,sg,3,,0,0'>
+1.4	avuwoMxigAni	VM	<fs af='avuwoMxigAni,unk,,,,,,'>
+1.5	aBivqxXi	NN	<fs af='aBivqxXi,n,any,sg,3,,0,0'>
+1.6	ceVMxadaM	VM	<fs af='ceVMxu,v,any,any,any,,adaM,adaM'>
+1.7	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

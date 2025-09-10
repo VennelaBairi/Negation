@@ -1,0 +1,9 @@
+<Sentence id="9851">
+1.1	maniRi	NN	<fs af='maniRi,unk,,,,,,'>
+1.2	kqwrimajFAnaM	NN	<fs af='kqwrimajFAnaM,unk,,,,,,'>
+1.3	vqxXi	NN	<fs af='vqxXi,n,any,sg,3,,0,0'>
+1.4	cesi	VM	<fs af='ceVyyi,v,any,any,any,,i,i'>
+1.5	pAdE	VM	<fs af='pAdavvu,v,any,any,any,,i,i'>
+1.6	powunnAdu	VM	<fs af='po,v,m,sg,3,,wunn,wunn'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,10 @@
+<Sentence id="8710">
+1.1	iMwasepU	NST	<fs af='iMwasepU,unk,,,,,,'>
+1.2	sEnikulu	NN	<fs af='sEnik,n,any,pl,3,,0,0'>
+1.3	cuttU	NST	<fs af='cuttu,n,any,sg,3,,0,0_V'>
+1.4	wupAkulu	NN	<fs af='wupAki,n,any,pl,3,,0,0'>
+1.5	wayArugA	RB	<fs af='wayAru,n,any,sg,3,,gA,gA'>
+1.6	peVttukoVni	VM	<fs af='peVttukoVni,unk,,,,,,'>
+1.7	kUrcunnAru	VM	<fs af='kUrco,v,any,pl,2,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

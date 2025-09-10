@@ -1,0 +1,6 @@
+<Sentence id="2437">
+1.1	somulu	NNP	<fs af='somu,n,any,pl,3,,0,0'>
+1.2	korika	NN	<fs af='korika,n,any,sg,3,,0,0'>
+1.3	wIralexu	VM	<fs af='wIru,v,any,any,any,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

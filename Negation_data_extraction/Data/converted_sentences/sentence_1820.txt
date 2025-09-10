@@ -1,0 +1,5 @@
+<Sentence id="1820">
+1.1	laboxibomaMxi	VM	<fs af='laboxibomaMxi,unk,,,,,,'>
+1.2	cIrakoVnnAvida	VM	<fs af='cIrakoVnnAvida,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

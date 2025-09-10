@@ -1,0 +1,15 @@
+<Sentence id="2523">
+1.1	vItilo	PRP	<fs af='ixi,pn,fn,pl,3,,lo,lo'>
+1.2	reVkkalleni	VM	<fs af='reVkkalleni,unk,,,,,,'>
+1.3	purugulu	NN	<fs af='purugu,n,any,pl,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	nallati	JJ	<fs af='nalla,adj,any,any,any,,ti_adj,ti_adj'>
+1.6	reVkkala	NN	<fs af='reVkka,n,any,pl,3,,obl,obl'>
+1.7	purugulu	NN	<fs af='purugu,n,any,pl,3,,0,0'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	raMgula	NN	<fs af='raMg,n,any,pl,3,,obl,obl'>
+1.10	nalli	NN	<fs af='nalli,n,any,sg,3,,0,0'>
+1.11	moVxalEnavi	NN	<fs af='moVxalEnavi,avy,,,,,,'>'>
+1.12	muKyamayinavi	NN	<fs af='muKyamayinavi,unk,,,,,,'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

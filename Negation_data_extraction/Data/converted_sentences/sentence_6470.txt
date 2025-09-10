@@ -1,0 +1,11 @@
+<Sentence id="6470">
+1.1	vaswUne	VM	<fs af='vaccu,v,any,any,any,,wU,wU_e'>
+1.2	rAmU	NNP	<fs af='rAmu,n,any,sg,3,,0,0_V'>
+1.3	oVka	QC	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.4	ceVyyi	NN	<fs af='ceVyyi,n,any,sg,3,,0,0'>
+1.5	vaMkaragA	RB	<fs af='vaMkara,adj,any,any,any,,gA_adj,gA_adj'>'>
+1.6	uMdatAnni	VM	<fs af='uMdataM,n,any,sg,3,,ni,ni'>'>
+1.7	vAlYlu	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0'>
+1.8	gamaniMcAru	VM	<fs af='gamaniMcu,v,any,pl,2,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

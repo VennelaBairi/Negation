@@ -1,0 +1,13 @@
+<Sentence id="7849">
+1.1	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.2	poVruguna	NN	<fs af='poVrugu,n,any,sg,3,,na,na'>
+1.3	calapawi	NNP	<fs af='calapawi,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	kamala	NNP	<fs af='kamala,n,any,sg,3,,0,0'>
+1.6	uMtAru	VM	<fs af='uMdu,v,any,pl,2,,wA,wA'>
+1.7	kamala	NNP	<fs af='kamala,n,any,sg,3,,0,0'>
+1.8	paxo	QO	<fs af='paxi,n,any,sg,3,,0,0_o'>
+1.9	waragawi	NN	<fs af='waragawi,n,any,sg,3,,0,0'>
+1.10	caxiviMxi	VM	<fs af='caxuvu,v,fn,sg,3,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

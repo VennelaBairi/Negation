@@ -1,0 +1,13 @@
+<Sentence id="9317">
+1.1	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.2	exo	WQ	<fs af='exi,pn,fn,sg,3,,0,0_o'>
+1.3	wIsuku	VM	<fs af='wIsuku,unk,,,,,,'>
+1.4	vacci	VAUX	<fs af='vaccu,v,any,any,any,,i,i'>
+1.5	snAnAla	NN	<fs af='snAnaM,n,any,pl,3,,obl,obl'>
+1.6	gaxiki	NN	<fs af='gaxi,n,any,sg,3,,ki,ki'>
+1.7	nAlugu	QC	<fs af='nAlugu,n,any,sg,3,,0,0'>
+1.8	vepulA	NN	<fs af='vepulA,unk,,,,,,'>
+1.9	addAlu	NN	<fs af='addaM,n,any,pl,3,,0,0'>
+1.10	kattAru	VM	<fs af='kattu,v,any,pl,2,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

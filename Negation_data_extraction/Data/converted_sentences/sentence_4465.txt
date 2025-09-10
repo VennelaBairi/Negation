@@ -1,0 +1,8 @@
+<Sentence id="4465">
+1.1	ceyiMci	VM	<fs af='ceyiMcu,v,any,any,any,,i,i'>
+1.2	paxmaku	NNP	<fs af='paxma,n,any,sg,3,,ki,ki'>
+1.3	icceyAli	VM	<fs af='icceVyyi,v,any,any,any,,Ali,Ali'>
+1.4	'	SYM	<fs af=',punc,,,,,,'>
+1.5	anukunnAru	VM	<fs af='anukunnAru,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

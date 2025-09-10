@@ -1,0 +1,8 @@
+<Sentence id="9435">
+1.1	mari	RP	<fs af='mari,avy,,,,,,'>
+1.2	nA	PRP	<fs af='nenu,pn,any,sg,1,,obl,obl'>
+1.3	svAwaMwryaM	NN	<fs af='svAwaMwryaM,n,any,sg,3,,0,0'>
+1.4	emi	WQ	<fs af='emi,avy,,,,,,'>
+1.5	kAvaleV	VM	<fs af='kAvaleV,unk,,,,,,'>
+1.6	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

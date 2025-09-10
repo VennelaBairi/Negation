@@ -1,0 +1,6 @@
+<Sentence id="4212">
+1.1	ani	UT	<fs af='ani,avy,,,,,,'>
+1.2	BImudu	NNP	<fs af='BImudu,n,any,sg,3,,0,0'>
+1.3	cApAdu	VM	<fs af='cApu,v,m,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="3160">
+1.1	AmeV	PRP	<fs af='AmeV,pn,f,sg,3,,0,0'>
+1.2	nedo	NN	<fs af='nedu,n,any,sg,3,,0,0_o'>
+1.3	repo	NN	<fs af='repu,v,any,any,any,,i,i_o'>
+1.4	kanetatlu	VM	<fs af='kanu,v,any,any,any,,e_atlu,e_atlu'>
+1.5	uMxi	VAUX	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

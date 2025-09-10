@@ -1,0 +1,13 @@
+<Sentence id="8605">
+1.1	kaxiliMxanna	VM	<fs af='kaxiliMxanna,unk,,,,,,'>
+1.2	vArwa	NN	<fs af='vArwa,n,any,sg,3,,0,0'>
+1.3	kannu	NN	<fs af='kannu,n,any,sg,3,,0,0'>
+1.4	mUsi	VM	<fs af='muyyi,v,any,any,any,,i,i'>
+1.5	kannu	NN	<fs af='kannu,n,any,sg,3,,0,0'>
+1.6	weVricetappatiki	VM	<fs af='weVricetappatiki,unk,,,,,,'>
+1.7	laMdan	NNP	<fs af='laMdan,n,any,sg,3,,0,0'>
+1.8	laMdan	RDP	<fs af='laMdan,n,any,sg,3,,0,0'>'>
+1.9	aMwA	QF	<fs af='aMwa,pn,any,pl,3,,0,0_A'>'>
+1.10	weVlisipoyiMxi	VM	<fs af='weVlisipo,v,fn,sg,3,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

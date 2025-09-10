@@ -1,0 +1,6 @@
+<Sentence id="1462">
+1.1	pillalaMte	NN	<fs af='pilla,n,any,pl,3,,aMte,aMte'>
+1.2	AmeVkeVMwo	PRP	<fs af='AmeVkeVMwo,unk,,,,,,'>
+1.3	iRtaM	NN	<fs af='iRtaM,n,any,sg,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

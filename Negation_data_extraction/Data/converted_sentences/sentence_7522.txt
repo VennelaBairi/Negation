@@ -1,0 +1,5 @@
+<Sentence id="7522">
+1.1	sAr_ki	NN	<fs af='sAr_ki,,,,,,,'>
+1.2	siggesexi	VM	<fs af='siggeVyyi,v,any,any,any,,e_axi,e_axi'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

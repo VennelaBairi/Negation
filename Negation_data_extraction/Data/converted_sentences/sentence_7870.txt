@@ -1,0 +1,6 @@
+<Sentence id="7870">
+1.1	evo	WQ	<fs af='exi,pn,fn,pl,3,,0,0_o'>
+1.2	sAmAnulu	NN	<fs af='sAmAnu,n,any,pl,3,,0,0'>
+1.3	koVnexi	VM	<fs af='koVnu,v,any,any,any,,e_axi,e_axi'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="1468">
+1.1	AmeVki	PRP	<fs af='AmeV,pn,f,sg,3,,ki,ki'>
+1.2	18	QC	<fs af='18,num,,,,,,'>
+1.3	elYle	NN	<fs af='edu,n,any,pl,3,,0,0_e'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

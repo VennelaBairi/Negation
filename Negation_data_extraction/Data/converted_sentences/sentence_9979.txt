@@ -1,0 +1,10 @@
+<Sentence id="9979">
+1.1	panimaniRi	NN	<fs af='panimaniRi,unk,,,,,,'>
+1.2	ceVwwa	NN	<fs af='ceVwwa,n,any,sg,3,,0,0'>
+1.3	kuppalo	NN	<fs af='kuppa,n,any,sg,3,,lo,lo'>
+1.4	veVxiki	VM	<fs af='veVxuku,v,any,any,any,,i,i'>
+1.5	palYleVM	NN	<fs af='palYleVM,n,any,sg,3,,0,0'>
+1.6	ivawaliki	NST	<fs af='ivawali,n,any,sg,3,,ki,ki'>
+1.7	wIsiMxi	VM	<fs af='wiyyi,v,fn,sg,3,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,11 @@
+<Sentence id="8885">
+1.1	awanu	PRP	<fs af='awanu,pn,m,sg,3,,0,0'>
+1.2	XariMcutaku	VM	<fs af='XariMcutaku,unk,,,,,,'>
+1.3	awani	PRP	<fs af='awanu,pn,m,sg,3,,obl,obl'>
+1.4	parimANaM	NN	<fs af='parimANaM,n,any,sg,3,,0,0'>
+1.5	anusariMci	VM	<fs af='anusariMcu,v,any,any,any,,i,i'>
+1.6	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.7	sUtlu	NN	<fs af='sUtu,n,any,pl,3,,0,0'>
+1.8	kuttiMcAru	VM	<fs af='kuttiMcu,v,any,pl,2,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

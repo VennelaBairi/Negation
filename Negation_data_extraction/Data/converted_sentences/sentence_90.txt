@@ -1,0 +1,8 @@
+<Sentence id="90">
+1.1	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.2	wammudu	NN	<fs af='wammudu,n,any,sg,3,,0,0'>
+1.3	edo	QO	<fs af='edu,n,any,sg,3,,0,0_o'>
+1.4	waragawiki	NN	<fs af='waragawi,n,any,sg,3,,ki,ki'>
+1.5	vaccAdu	VM	<fs af='vaccu,v,m,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

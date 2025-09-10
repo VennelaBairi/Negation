@@ -1,0 +1,6 @@
+<Sentence id="1759">
+1.1	ayinA	CC	<fs af='avvu,v,any,any,any,,inA,inA'>
+1.2	ivannI	PRP	<fs af='ivannI,avy,,,,,,'>
+1.3	mIkeVMxuku	PRP	<fs af='mIkeVMxuku,unk,,,,,,'>
+1.4	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

@@ -1,0 +1,5 @@
+<Sentence id="4092">
+1.1	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.2	veVlYlAli	VM	<fs af='veVlYlu,v,any,any,any,,Ali,Ali'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

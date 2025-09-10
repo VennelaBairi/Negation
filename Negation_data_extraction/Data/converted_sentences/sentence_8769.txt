@@ -1,0 +1,8 @@
+<Sentence id="8769">
+1.1	mqgaM	NN	<fs af='mqgaM,n,any,sg,3,,0,0'>
+1.2	alA	RB	<fs af='alA,avy,,,,,,'>
+1.3	vaxxani	NN	<fs af='vaxxa,adv,any,any,any,,nu_adv,nu_adv'>
+1.4	cewiwo	NN	<fs af='ceyi,n,any,sg,3,,wo,wo'>
+1.5	sEgacesiMxi	VM	<fs af='sEgacesiMxi,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

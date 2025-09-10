@@ -1,0 +1,6 @@
+<Sentence id="1139">
+1.1	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.2	rojuluMdi	NN	<fs af='rojuluMdi,unk,,,,,,'>
+1.3	xigipowuMxi	VM	<fs af='xigipo,v,fn,sg,3,,a,a'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

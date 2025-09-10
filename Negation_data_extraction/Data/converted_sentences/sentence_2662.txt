@@ -1,0 +1,5 @@
+<Sentence id="2662">
+1.1	avunu	VM	<fs af='avvu,v,any,sg,3,,uxu,uxu'>
+1.2	pilicAnu	VM	<fs af='piluvu,v,any,sg,1,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

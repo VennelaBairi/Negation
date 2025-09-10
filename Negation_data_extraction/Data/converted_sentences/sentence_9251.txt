@@ -1,0 +1,14 @@
+<Sentence id="9251">
+1.1	ixxaru	PRP	<fs af='ixxaru,pn,mf,pl,3,,0,0'>
+1.2	SAswravewwalU	NN	<fs af='SAswravewwa,n,any,pl,3,,I,I'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	ixxaru	PRP	<fs af='ixxaru,pn,mf,pl,3,,0,0'>
+1.5	dAktarlU	NN	<fs af='dAktar,n,any,pl,3,,I,I'>
+1.6	kUrcoVni	VM	<fs af='kUrco,v,any,any,any,,i,i'>
+1.7	waruvAwa	PSP	<fs af='waruvAwa,avy,,,,,,'>
+1.8	emi	WQ	<fs af='emi,avy,,,,,,'>
+1.9	ceyavalayuno	VM	<fs af='ceyavalayu,v,any,sg,3,,uxu,uxu_o'>
+1.10	AlociMca	VM	<fs af='AlociMcu,v,any,any,any,,an,an'>
+1.11	moVxalupeVttAru	VM	<fs af='moVxalupeVttu,v,any,pl,2,,A,A'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

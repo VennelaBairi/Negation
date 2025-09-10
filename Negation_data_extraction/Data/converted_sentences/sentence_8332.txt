@@ -1,0 +1,7 @@
+<Sentence id="8332">
+1.1	adavulu	NN	<fs af='adavi,n,any,pl,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	1561	QC	<fs af='1561,num,,,,,,'>
+1.4	ca	NN	<fs af='ca,avy,,,,,,'>'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

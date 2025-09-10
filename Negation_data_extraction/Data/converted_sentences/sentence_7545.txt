@@ -1,0 +1,9 @@
+<Sentence id="7545">
+1.1	pApaM	INJ	<fs af='pApu,v,any,pl,1,,a,a'>'>
+1.2	!	SYM	<fs af='!,punc,,,,,,'>
+1.3	avi	PRP	<fs af='axi,pn,fn,pl,3,,0,0'>
+1.4	tapatapA	RB	<fs af='tapatapA,unk,,,,,,'>
+1.5	koVttukuMtU	VM	<fs af='koVttukuMtU,unk,,,,,,'>
+1.6	caccipoyevi	VM	<fs af='caccipoyevi,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

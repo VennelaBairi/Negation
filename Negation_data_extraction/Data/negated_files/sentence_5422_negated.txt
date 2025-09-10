@@ -1,0 +1,9 @@
+<Sentence id="5422">
+1.1	jigurugA	RB	<fs af='jiguru,n,any,sg,3,,gA,gA'>
+1.2	unna	VM	<fs af='uMdu,v,any,any,any,,ani,ani'>
+1.3	I	DEM	<fs af='I,avy,,,,,,'>
+1.4	piMdini	NN	<fs af='piMdi,n,any,sg,3,,ni,ni'>
+1.5	walaku	NN	<fs af='wala,n,any,sg,3,,ki,ki'>
+1.6	pattiMcAli	VM	<fs af='pattiMcu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

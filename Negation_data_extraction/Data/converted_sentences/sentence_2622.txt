@@ -1,0 +1,6 @@
+<Sentence id="2622">
+1.1	pidikeVdu	QF	<fs af='pidikeVdu,n,any,sg,3,,0,0'>
+1.2	kUdA	PSP	<fs af='kUdA,avy,,,,,,'>'>
+1.3	veyalexu	VM	<fs af='veVyyi,v,any,any,any,,a_lexu,a_lexu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

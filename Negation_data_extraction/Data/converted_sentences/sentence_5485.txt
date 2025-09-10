@@ -1,0 +1,8 @@
+<Sentence id="5485">
+1.1	UlYlo	NST	<fs af='Uru,n,any,sg,3,,lo,lo'>
+1.2	eVvariki	WQ	<fs af='eVvaru,pn,mf,pl,3,,ki,ki'>
+1.3	kaRtaM	NN	<fs af='kaRtaM,n,any,sg,3,,0,0'>
+1.4	vaccinA	VM	<fs af='vaccu,v,any,any,any,,inA,inA'>
+1.5	AxukonevAru	VM	<fs af='AxukonevAru,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

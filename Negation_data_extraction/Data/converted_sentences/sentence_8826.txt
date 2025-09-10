@@ -1,0 +1,4 @@
+<Sentence id="8826">
+1.1	oVkAyana	PRP	<fs af='oVkAyana,pn,m,sg,3,,0,0'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

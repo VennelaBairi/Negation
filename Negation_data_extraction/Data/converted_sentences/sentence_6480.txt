@@ -1,0 +1,9 @@
+<Sentence id="6480">
+1.1	pEna	NST	<fs af='pEna,unk,,,,,,'>
+1.2	exo	WQ	<fs af='exi,pn,fn,sg,3,,0,0_o'>
+1.3	maMxu	NN	<fs af='maMxu,n,any,sg,3,,0,0'>
+1.4	rAsi	VM	<fs af='rAyi,v,any,any,any,,i,i'>
+1.5	cewiki	NN	<fs af='ceyi,n,any,sg,3,,ki,ki'>
+1.6	kattukattAdu	VM	<fs af='kattukattu,v,m,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

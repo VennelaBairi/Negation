@@ -1,0 +1,9 @@
+<Sentence id="9269">
+1.1	hqxayaM	NN	<fs af='hqxayaM,n,any,sg,3,,0,0'>
+1.2	gAnI	CC	<fs af='gAnI,avy,,,,,,'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	nAdi	NN	<fs af='nAdi,n,any,sg,3,,0,0'>
+1.5	gAnI	CC	<fs af='gAnI,avy,,,,,,'>
+1.6	kaxalavu	VM	<fs af='kaxulu,v,any,sg,2,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

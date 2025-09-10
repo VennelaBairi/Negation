@@ -1,0 +1,9 @@
+<Sentence id="2171">
+1.1	munaga	NN	<fs af='munaga,n,any,sg,3,,0,0'>
+1.2	cese	VM	<fs af='ceVyyi,v,any,any,any,,e,e'>
+1.3	melu	NN	<fs af='melu,n,any,sg,3,,0,0'>
+1.4	manalo	PRP	<fs af='manaM,pn,any,pl,1,,lo,lo'>
+1.5	cAlAmaMxiki	CL	<fs af='cAlAmaMxi,n,any,sg,3,,ki,ki'>
+1.6	weVliyaxu	VM	<fs af='weVliyu,v,fn,sg,3,,a,a'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

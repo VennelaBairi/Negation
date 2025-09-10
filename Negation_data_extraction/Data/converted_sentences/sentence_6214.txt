@@ -1,0 +1,11 @@
+<Sentence id="6214">
+1.1	xUraMlo	NN	<fs af='xUraM,n,any,sg,3,,lo,lo'>
+1.2	SrI	NNP	<fs af='SrI,n,any,sg,3,,0,0'>
+1.3	sUryanArAyaNa	NNP	<fs af='sUryanArAyaNa,n,any,sg,3,,0,0'>
+1.4	svAmi	NNP	<fs af='svAmi,n,any,sg,3,,0,0'>
+1.5	svAmi	RDP	<fs af='svAmi,n,any,sg,3,,0,0'>'>
+1.6	xevAlayaM	NN	<fs af='xevAlayaM,n,any,sg,3,,0,0'>
+1.7	awyaMwa	INTF	<fs af='awyaMwa,avy,,,,,,'>
+1.8	purAwanamEnaxi	NN	<fs af='purAwana,adj,any,any,any,,xEnaxi_na_adj,xEnaxi_na_adj'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

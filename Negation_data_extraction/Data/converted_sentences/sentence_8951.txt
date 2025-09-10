@@ -1,0 +1,8 @@
+<Sentence id="8951">
+1.1	nI	PRP	<fs af='nIvu,pn,any,sg,2,,obl,obl'>
+1.2	peru	NN	<fs af='peru,n,any,sg,3,,0,0'>
+1.3	hAhA	NNP	<fs af='hAhA,unk,,,,,,'>
+1.4	hUhe	NNP	<fs af='hUhe,unk,,,,,,'>
+1.5	kaxA	RP	<fs af='kaxA,avy,,,,,,'>
+1.6	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

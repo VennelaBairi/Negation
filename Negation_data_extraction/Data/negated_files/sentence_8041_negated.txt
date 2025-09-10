@@ -1,0 +1,8 @@
+<Sentence id="8041">
+1.1	opikanu	NN	<fs af='opika,n,any,sg,3,,ni,ni'>
+1.2	batti	PSP	<fs af='batti,unk,,,,,,'>
+1.3	eVnni	WQ	<fs af='eVnni,pn,any,pl,3,,0,0'>
+1.4	UnitlayinA	NN	<fs af='UnitlayinA,unk,,,,,,'>
+1.5	peVttavaccu	VM	<fs af='peVttu,v,any,any,any,,a_rAxu,a_rAxu'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

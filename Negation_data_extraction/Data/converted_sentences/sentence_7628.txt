@@ -1,0 +1,6 @@
+<Sentence id="7628">
+1.1	itukalawo	NN	<fs af='ituka,n,any,pl,3,,wo,wo'>
+1.2	kattina	VM	<fs af='kattu,v,any,any,any,,ina,ina'>
+1.3	godalu	NN	<fs af='goda,n,any,pl,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,11 @@
+<Sentence id="5641">
+1.1	xeSaM	NN	<fs af='xeSaM,n,any,sg,3,,0,0'>
+1.2	aMwatA	NST	<fs af='aMwata,adv,any,any,any,,0_A_adv,0_A_adv'>
+1.3	saMvawsarAniki	NN	<fs af='saMvawsaraM,n,any,sg,3,,ki,ki'>
+1.4	lakRala	QC	<fs af='lakRa,n,any,pl,3,,obl,obl'>
+1.5	tannula	NN	<fs af='tannu,n,any,pl,3,,obl,obl'>
+1.6	katteVlu	NN	<fs af='katteV,n,any,pl,3,,0,0'>
+1.7	AxA	NN	<fs af='Axi,n,any,sg,3,,0,0_A'>
+1.8	avuwAyi	VM	<fs af='avvu,v,n,pl,3,,a,a'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

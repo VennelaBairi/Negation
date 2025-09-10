@@ -1,0 +1,11 @@
+<Sentence id="9853">
+1.1	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.2	mammalni	PRP	<fs af='memu,pn,any,pl,1,,ni,ni'>
+1.3	mIru	PRP	<fs af='mIru,pn,any,pl,2,,0,0'>
+1.4	emi	WQ	<fs af='emi,avy,,,,,,'>
+1.5	anukoVMtunnAru	VM	<fs af='anukoVMtunnAru,unk,,,,,,'>
+1.6	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.7	ani	UT	<fs af='ani,avy,,,,,,'>
+1.8	adigAdu	VM	<fs af='adigAdu,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

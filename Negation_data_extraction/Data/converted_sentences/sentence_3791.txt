@@ -1,0 +1,16 @@
+<Sentence id="3791">
+1.1	axemaMte	PRP	<fs af='axemaMte,unk,,,,,,'>
+1.2	_	SYM	<fs af='<'>
+1.3	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.4	sAr	NN	<fs af='sAr,unk,,,,,,'>'>
+1.5	25	QC	<fs af='25,num,,,,,,'>
+1.6	saMvawsarAlu	NN	<fs af='saMvawsaraM,n,any,pl,3,,0,0'>
+1.7	pani	NN	<fs af='pani,n,any,sg,3,,0,0'>
+1.8	ceswe	VM	<fs af='ceVyyi,v,any,any,any,,we,we'>
+1.9	praBuwvaM	NN	<fs af='praBuwvaM,n,any,sg,3,,0,0'>
+1.10	uxyogaswulaku	NN	<fs af='uxyogaswudu,n,any,pl,3,,ki,ki'>
+1.11	piMCanu	NN	<fs af='piMCanu,unk,,,,,,'>
+1.12	iswArani	VM	<fs af='ivvu,v,any,pl,2,,wA_ani,wA_ani'>
+1.13	vinnAnu	VM	<fs af='vinu,v,any,sg,1,,A,A'>
+1.14	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

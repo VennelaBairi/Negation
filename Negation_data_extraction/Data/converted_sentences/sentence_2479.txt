@@ -1,0 +1,14 @@
+<Sentence id="2479">
+1.1	paricayaM	NN	<fs af='paricayaM,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	_	SYM	<fs af='<'>
+1.4	mana	PRP	<fs af='manaM,pn,any,pl,1,,obl,obl'>
+1.5	xeSaMlo	NN	<fs af='xeSaM,n,any,sg,3,,lo,lo'>
+1.6	paMdiswunna	VM	<fs af='paMdiMcu,v,any,any,any,,wunna,wunna'>
+1.7	nUneV	NN	<fs af='nUneV,n,any,sg,3,,0,0'>
+1.8	giMjala	NN	<fs af='giMja,n,any,pl,3,,obl,obl'>
+1.9	paMtalalo	NN	<fs af='paMta,n,any,pl,3,,lo,lo'>
+1.10	AvAlu	NN	<fs af='AvaM,n,any,pl,3,,0,0'>
+1.11	reVMdavaxi	NN	<fs af='reVMdu,num,any,any,any,,avaxi,avaxi'>'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

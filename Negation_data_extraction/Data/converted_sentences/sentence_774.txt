@@ -1,0 +1,9 @@
+<Sentence id="774">
+1.1	pakodIllo	NN	<fs af='pakodIllo,unk,,,,,,'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	cArulo	NN	<fs af='cAru,n,any,sg,3,,lo,lo'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	sAMbArulo	NN	<fs af='sAMbAr,n,any,sg,3,,lo,lo'>
+1.6	vesukuMtAru	VM	<fs af='vesukuMtAru,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

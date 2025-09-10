@@ -1,0 +1,19 @@
+<Sentence id="352">
+1.1	AdavAlYla	NN	<fs af='AdavAlYla,unk,,,,,,'>
+1.2	ArogyaM	NN	<fs af='ArogyaM,n,any,sg,3,,0,0'>
+1.3	anniMtA	NN	<fs af='anniMtA,unk,,,,,,'>
+1.4	AdavAlYlu	NN	<fs af='AdavAlYlu,n,any,sg,3,,0,0'>
+1.5	magavAlYlawo	NN	<fs af='magavAlYlawo,unk,,,,,,'>
+1.6	samAnaMgA	RB	<fs af='samAnaM,n,any,sg,3,,gA,gA'>
+1.7	uMtene	VM	<fs af='uMdu,v,any,any,any,,we,we_e'>
+1.8	sAXyaM	NN	<fs af='sAXyaM,n,any,sg,3,,0,0'>
+1.9	AdavAlYlaku	NN	<fs af='AdavAlYlaku,unk,,,,,,'>
+1.10	magavAlYlawo	NN	<fs af='magavAlYlawo,unk,,,,,,'>
+1.11	pAtu	PSP	<fs af='pAtu,n,any,sg,3,,0,0'>'>
+1.12	samAnaMgA	RB	<fs af='samAnaM,n,any,sg,3,,gA,gA'>
+1.13	kUcuni	VM	<fs af='kUcuni,unk,,,,,,'>
+1.14	wine	VM	<fs af='winu,v,any,any,any,,e,e'>
+1.15	hakku	NN	<fs af='hakku,n,any,sg,3,,0,0'>
+1.16	uMdAli	VM	<fs af='uMdu,v,any,any,any,,Ali,Ali'>
+1.17	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="4980">
+1.1	rohuni	NNP	<fs af='rohuni,unk,,,,,,'>
+1.2	lebiyorohitA	NNP	<fs af='lebiyorohitA,unk,,,,,,'>
+1.3	aMtAru	VM	<fs af='anu,v,any,pl,2,,a,a'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,5 @@
+<Sentence id="1115">
+1.1	gAreVlu	NN	<fs af='gAreV,n,any,pl,3,,0,0'>
+1.2	winnAdu	VM	<fs af='winu,v,m,sg,3,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

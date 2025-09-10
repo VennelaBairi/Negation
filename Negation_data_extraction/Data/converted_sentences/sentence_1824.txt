@@ -1,0 +1,14 @@
+<Sentence id="1824">
+1.1	rElu	NN	<fs af='rElu,n,any,sg,3,,0,0'>
+1.2	kAvali	NNP	<fs af='kAvali,n,any,sg,3,,0,0'>
+1.3	steRanulo	NN	<fs af='steRan,n,any,sg,3,,lo,lo'>
+1.4	AgagAne	VM	<fs af='Agu,v,any,any,any,,a_gAne,a_gAne'>
+1.5	vANi	NNP	<fs af='vANi,n,any,sg,3,,0,0'>
+1.6	wanu	PRP	<fs af='wAnu,pn,mf,sg,3,,0,0'>
+1.7	kUrcunna	VM	<fs af='kUrco,v,any,any,any,,ina,ina'>
+1.8	peVtteVlo	NN	<fs af='peVtteV,n,any,sg,3,,lo,lo'>
+1.9	nuMci	PSP	<fs af='nuMci,avy,,,,,,'>
+1.10	kiMxiki	NST	<fs af='kiMxiki,unk,,,,,,'>
+1.11	xigiMxi	VM	<fs af='xigu,v,fn,sg,3,,A,A'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

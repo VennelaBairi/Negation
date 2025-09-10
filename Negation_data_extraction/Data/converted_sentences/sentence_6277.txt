@@ -1,0 +1,17 @@
+<Sentence id="6277">
+1.1	1979	QC	<fs af='1979,num,,,,,,'>
+1.2	jUn	NN	<fs af='jUn,unk,,,,,,'>
+1.3	1va	QO	<fs af='1va,,,,,,,'>
+1.4	wArIKuna	NN	<fs af='wArIKu,n,any,sg,3,,na,na'>
+1.5	SrIkAkulYaM	NNP	<fs af='SrIkAkulYaM,n,any,sg,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	viSAKa	NNP	<fs af='viSAKa,n,any,sg,3,,0,0'>
+1.8	jillAloni	NN	<fs af='jillA,n,any,sg,3,,loni,loni'>
+1.9	koVMwa	QF	<fs af='koVMwa,pn,any,sg,3,,0,0'>
+1.10	prAMwAnni	NN	<fs af='prAMwaM,n,any,sg,3,,ni,ni'>
+1.11	vidaxIyagA	VM	<fs af='vidaxiyyi,v,any,any,any,,a_gA,a_gA'>
+1.12	vijayanagaraM	NNP	<fs af='vijayanagaraM,n,any,sg,3,,0,0'>
+1.13	jillAgA	RB	<fs af='jillA,n,any,sg,3,,gA,gA'>
+1.14	rUpoVMxiMcabadiMxi	VM	<fs af='rUpoVMxiMcabadu,v,fn,sg,3,,A,A'>
+1.15	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

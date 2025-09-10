@@ -1,0 +1,8 @@
+<Sentence id="9015">
+1.1	manuRyuni	NN	<fs af='manuRyudu,n,any,sg,3,,obl,obl'>
+1.2	wala	NN	<fs af='wala,n,any,sg,3,,0,0'>
+1.3	iMwa	QF	<fs af='iMwa,n,any,sg,3,,0,0'>
+1.4	dippa	NN	<fs af='dippa,n,any,sg,3,,0,0'>
+1.5	kalaxi	VM	<fs af='kala,n,any,sg,3,,xi,xi'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

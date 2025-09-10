@@ -1,0 +1,6 @@
+<Sentence id="3246">
+1.1	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.2	wala	NN	<fs af='wala,n,any,sg,3,,0,0'>
+1.3	wineswAru	VM	<fs af='wineVyyi,v,any,pl,2,,wA,wA'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

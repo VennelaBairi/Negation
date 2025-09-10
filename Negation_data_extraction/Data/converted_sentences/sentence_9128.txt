@@ -1,0 +1,10 @@
+<Sentence id="9128">
+1.1	paMdi	NN	<fs af='paMdu,v,any,any,any,,i,i'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	A	DEM	<fs af='A,avy,,,,,,'>
+1.4	saMgawiki	NN	<fs af='saMgawi,n,any,sg,3,,ki,ki'>
+1.5	ikkada	NST	<fs af='ikkada,adv,any,any,any,,0_adv,0_adv'>
+1.6	prasakwi	NN	<fs af='prasakwi,n,any,sg,3,,0,0'>
+1.7	kalugaxu	VM	<fs af='kalugaxu,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

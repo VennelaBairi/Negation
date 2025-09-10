@@ -1,0 +1,14 @@
+<Sentence id="3515">
+1.1	prawisAri	NN	<fs af='prawisAri,unk,,,,,,'>
+1.2	viduxalayi	VM	<fs af='viduxalayi,unk,,,,,,'>
+1.3	bayatiki	NST	<fs af='bayata,adv,any,any,any,,ku_adv,ku_adv'>
+1.4	rAgAne	VM	<fs af='vaccu,v,any,any,any,,a_gAne,a_gAne'>
+1.5	axe	PRP	<fs af='axi,pn,fn,sg,3,,0,0_e'>
+1.6	viXamEna	JJ	<fs af='viXaM,n,any,sg,3,,Ena,Ena'>
+1.7	neraM	NN	<fs af='neraM,n,any,sg,3,,0,0'>
+1.8	cesi	VM	<fs af='ceVyyi,v,any,any,any,,i,i'>
+1.9	wirigi	VM	<fs af='wirugu,v,any,any,any,,i,i'>
+1.10	jEluki	NN	<fs af='jElu,n,any,sg,3,,ki,ki'>
+1.11	vaccevAdu	VM	<fs af='vaccu,v,any,any,any,,e_vAdu,e_vAdu'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

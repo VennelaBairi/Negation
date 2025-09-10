@@ -1,0 +1,6 @@
+<Sentence id="8278">
+1.1	kanuka	CC	<fs af='kanuka,avy,,,,,,'>
+1.2	muMxujAgrawwa	NN	<fs af='muMxujAgrawwa,unk,,,,,,'>
+1.3	avasaraM	NN	<fs af='avasaraM,n,any,sg,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

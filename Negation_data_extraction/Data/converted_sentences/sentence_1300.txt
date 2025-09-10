@@ -1,0 +1,6 @@
+<Sentence id="1300">
+1.1	paxi	QC	<fs af='paxi,n,any,sg,3,,0,0'>
+1.2	neVlala	NN	<fs af='neVla,n,any,pl,3,,obl,obl'>
+1.3	pasivAdu	NN	<fs af='pasi,n,any,sg,3,,vAdu,vAdu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

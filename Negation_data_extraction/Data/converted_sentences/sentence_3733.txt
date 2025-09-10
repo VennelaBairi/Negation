@@ -1,0 +1,19 @@
+<Sentence id="3733">
+1.1	eVMxukaMte	WQ	<fs af='eVMxukaMte,avy,,,,,,'>
+1.2	bEjU	NNP	<fs af='bEjU,unk,,,,,,'>
+1.3	mAmayya	NN	<fs af='mAmayya,n,any,sg,3,,0,0'>
+1.4	eVlAgEnA	WQ	<fs af='eVlAgEnA,avy,,,,,,'>
+1.5	wirigi	VM	<fs af='wirugu,v,any,any,any,,i,i'>
+1.6	jEluki	NN	<fs af='jElu,n,any,sg,3,,ki,ki'>
+1.7	veVlYli	VM	<fs af='veVlYlu,v,any,any,any,,i,i'>
+1.8	povAlane	VM	<fs af='po,v,any,any,any,,Ali_ane,Ali_ane'>
+1.9	korikawo	NN	<fs af='korika,n,any,sg,3,,wo,wo'>
+1.10	kAvAlani	VM	<fs af='avvu,v,any,any,any,,Ali_ani,Ali_ani'>
+1.11	xoVMganawaM	NN	<fs af='xoVMganawaM,unk,,,,,,'>
+1.12	cesi	VM	<fs af='ceVyyi,v,any,any,any,,i,i'>
+1.13	wanakE	PRP	<fs af='wAnu,pn,mf,sg,3,,kosaM,kosaM'>
+1.14	wAne	PRP	<fs af='wanu,pn,mf,sg,3,,0,0_e'>
+1.15	pattupadettu	VM	<fs af='pattupadettu,unk,,,,,,'>
+1.16	cesukunnAdu	VM	<fs af='cesukunnAdu,unk,,,,,,'>
+1.17	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

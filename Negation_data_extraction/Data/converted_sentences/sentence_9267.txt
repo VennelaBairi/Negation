@@ -1,0 +1,12 @@
+<Sentence id="9267">
+1.1	hqxaya	NN	<fs af='hqxayaM,n,any,sg,3,,obl,obl'>
+1.2	spaMxanAnni	NN	<fs af='spaMxanaM,n,any,sg,3,,ni,ni'>
+1.3	batti	PSP	<fs af='batti,unk,,,,,,'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	nAdi	NN	<fs af='nAdi,n,any,sg,3,,0,0'>
+1.6	kaxalikanubatti	NN	<fs af='kaxalika,n,any,sg,3,,batti,batti'>
+1.7	prANaM	NN	<fs af='prANaM,n,any,sg,3,,0,0'>
+1.8	uMdatAnni	VM	<fs af='uMdataM,n,any,sg,3,,ni,ni'>'>
+1.9	gurwiswAM	VM	<fs af='gurwiMcu,v,any,pl,1,,wA,wA'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

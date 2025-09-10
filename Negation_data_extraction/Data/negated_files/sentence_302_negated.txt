@@ -1,0 +1,18 @@
+<Sentence id="302">
+1.1	wirupawilo	NNP	<fs af='wirupawi,n,any,sg,3,,lo,lo'>
+1.2	murugu	NN	<fs af='murugu,n,any,sg,3,,0,0'>
+1.3	kAlvalo	NN	<fs af='kAlva,n,any,sg,3,,lo,lo'>
+1.4	xoVrikina	VM	<fs af='xoVruku,v,any,any,any,,ani,ani'>
+1.5	Adapilla	NN	<fs af='Adapilla,n,any,sg,3,,0,0'>
+1.6	SavaM	NN	<fs af='SavaM,n,any,sg,3,,0,0'>
+1.7	gudi	NN	<fs af='gudi,n,any,sg,3,,0,0'>
+1.8	meVtla	NN	<fs af='meVttu,n,any,pl,3,,obl,obl'>
+1.9	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.10	anAXa	NN	<fs af='anAXa,n,any,sg,3,,0,0'>
+1.11	AdaSiSuvu	NN	<fs af='AdaSiSuvu,unk,,,,,,'>
+1.12	ceVwwa	NN	<fs af='ceVwwa,n,any,sg,3,,0,0'>
+1.13	kuppallo	NN	<fs af='kuppa,n,any,pl,3,,lo,lo'>
+1.14	pasi	JJ	<fs af='pasi,adj,any,any,any,,0_adj,0_adj'>
+1.15	pApa	NN	<fs af='pApa,n,any,sg,3,,0,0'>
+1.16	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

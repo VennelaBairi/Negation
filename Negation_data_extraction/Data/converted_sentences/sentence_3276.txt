@@ -1,0 +1,6 @@
+<Sentence id="3276">
+1.1	tikkeVtlu	NN	<fs af='tikkeVt,n,any,pl,3,,0,0'>
+1.2	koVttAlA	VM	<fs af='koVttu,v,any,any,any,,Ali,Ali_A'>
+1.3	vaxxA	VAUX	<fs af='vaxxA,unk,,,,,,'>
+1.4	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

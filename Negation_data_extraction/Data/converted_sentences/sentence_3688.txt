@@ -1,0 +1,13 @@
+<Sentence id="3688">
+1.1	5	QC	<fs af='5,num,,,,,,'>
+1.2	oVkasAri	NN	<fs af='oVkasAri,n,any,sg,3,,0,0'>
+1.3	bEjU	NNP	<fs af='bEjU,unk,,,,,,'>
+1.4	mAmayya	NN	<fs af='mAmayya,n,any,sg,3,,0,0'>
+1.5	viduxala	NN	<fs af='viduxala,n,any,sg,3,,0,0'>
+1.6	roje	VM	<fs af='roju,v,any,any,any,,e,e'>
+1.7	holI	NN	<fs af='holI,unk,,,,,,'>
+1.8	paMduga	NN	<fs af='paMduga,n,any,sg,3,,0,0'>
+1.9	kUdA	PSP	<fs af='kUdA,avy,,,,,,'>'>
+1.10	vacciMxi	VM	<fs af='vaccu,v,fn,sg,3,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

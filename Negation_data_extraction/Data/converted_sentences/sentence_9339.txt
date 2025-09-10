@@ -1,0 +1,16 @@
+<Sentence id="9339">
+1.1	poyi	VM	<fs af='po,v,any,any,any,,i,i'>
+1.2	Ayanaku	PRP	<fs af='Ayana,pn,m,sg,3,,ki,ki'>
+1.3	koVMwa	QF	<fs af='koVMwa,pn,any,sg,3,,0,0'>
+1.4	xUraMlo	NN	<fs af='xUraM,n,any,sg,3,,lo,lo'>
+1.5	kUrcunnAru	VM	<fs af='kUrco,v,any,pl,2,,A,A'>
+1.6	Ayana	PRP	<fs af='Ayana,pn,m,sg,3,,0,0'>
+1.7	reVMdo	QO	<fs af='reVMdu,n,any,sg,3,,0,0_o'>
+1.8	SAluvA	NN	<fs af='SAluva,n,any,sg,3,,0,0_A'>
+1.9	kUdA	CC	<fs af='kUdA,avy,,,,,,'>
+1.10	wIsukoVni	VM	<fs af='wIsukoVni,unk,,,,,,'>
+1.11	oVlYlu	NN	<fs af='oVllu,n,any,pl,3,,0,0'>
+1.12	aMwA	QF	<fs af='aMwa,pn,any,pl,3,,0,0_A'>'>
+1.13	kappukunnAdu	VM	<fs af='kappukunnAdu,unk,,,,,,'>
+1.14	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

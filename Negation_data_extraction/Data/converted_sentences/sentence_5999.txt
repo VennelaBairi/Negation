@@ -1,0 +1,10 @@
+<Sentence id="5999">
+1.1	nicceVna	NN	<fs af='nicceVna,n,any,sg,3,,0,0'>
+1.2	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.3	nilabadi	VM	<fs af='nilabadu,v,any,any,any,,i,i'>
+1.4	goda	NN	<fs af='goda,n,any,sg,3,,0,0'>
+1.5	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.6	boVmma	NN	<fs af='boVmma,n,any,sg,3,,0,0'>
+1.7	gISAru	VM	<fs af='giyyi,v,any,pl,2,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

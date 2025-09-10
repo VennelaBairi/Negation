@@ -1,0 +1,7 @@
+<Sentence id="3094">
+1.1	manU	NNP	<fs af='manU,unk,,,,,,'>
+1.2	parisWiwi	NN	<fs af='parisWiwi,n,any,sg,3,,0,0'>
+1.3	aMwA	QF	<fs af='aMwa,pn,any,pl,3,,0,0_A'>'>
+1.4	bAgAlexu	VM	<fs af='bAgAlexu,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

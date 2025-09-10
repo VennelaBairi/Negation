@@ -1,0 +1,7 @@
+<Sentence id="775">
+1.1	suvAsana	NN	<fs af='suvAsana,n,any,sg,3,,0,0'>
+1.2	koVraku	PSP	<fs af='koVra,n,any,sg,3,,ki,ki'>
+1.3	ilA	RB	<fs af='ilA,avy,,,,,,'>'>
+1.4	veswAru	VM	<fs af='veVyyi,v,any,pl,2,,a,a'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

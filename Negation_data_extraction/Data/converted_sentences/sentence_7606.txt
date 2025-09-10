@@ -1,0 +1,6 @@
+<Sentence id="7606">
+1.1	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.2	mIxaku	NST	<fs af='mIxa,n,any,sg,3,,ki,ki'>
+1.3	vaxuluwAdA	VM	<fs af='vaxuluwAdA,unk,,,,,,'>
+1.4	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

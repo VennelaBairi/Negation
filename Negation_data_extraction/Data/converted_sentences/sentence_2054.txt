@@ -1,0 +1,10 @@
+<Sentence id="2054">
+1.1	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.2	rojula	NN	<fs af='roju,n,any,pl,3,,obl,obl'>
+1.3	pAtu	NN	<fs af='pAtu,n,any,sg,3,,0,0'>
+1.4	viBUwi	NN	<fs af='viBUwi,n,any,sg,3,,0,0'>
+1.5	uMdalni	NN	<fs af='uMdalni,unk,,,,,,'>
+1.6	eVMdalo	NN	<fs af='eVMda,n,any,sg,3,,lo,lo'>
+1.7	peVttaMdi	VM	<fs af='peVttu,v,any,pl,2,,AjFArWa,AjFArWa'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

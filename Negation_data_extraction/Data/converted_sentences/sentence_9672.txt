@@ -1,0 +1,11 @@
+<Sentence id="9672">
+1.1	awadu	PRP	<fs af='awadu,unk,,,,,,'>
+1.2	naxilonuMci	NN	<fs af='naxi,n,any,sg,3,,lonuMdi,lonuMdi'>
+1.3	bayataku	NST	<fs af='bayataku,unk,,,,,,'>
+1.4	vaccetattu	VM	<fs af='vaccu,v,any,any,any,,e_atlu,e_atlu'>
+1.5	ceyadaM	VM	<fs af='ceVyyi,v,any,any,any,,adaM,adaM'>
+1.6	eVtlAgo	RB	<fs af='eVtlAgo,unk,,,,,,'>
+1.7	weVliya	VM	<fs af='weVliyu,v,any,any,any,,an,an'>
+1.8	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

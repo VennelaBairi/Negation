@@ -1,0 +1,8 @@
+<Sentence id="7469">
+1.1	appu	NN	<fs af='appu,n,any,sg,3,,0,0'>
+1.2	_	SYM	<fs af='<'>
+1.3	muppu	NN	<fs af='muppu,n,any,sg,3,,0,0'>
+1.4	appu	NN	<fs af='appu,n,any,sg,3,,0,0'>
+1.5	ceyanela	VM	<fs af='ceyanela,unk,,,,,,'>
+1.6	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="4397">
+1.1	Ada	NN	<fs af='Ada,n,any,sg,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	maga	NN	<fs af='maga,n,any,sg,3,,0,0'>
+1.4	jaMtagA	RB	<fs af='jaMtu,v,any,any,any,,a_gA,a_gA'>'>
+1.5	dAnsu	NN	<fs af='dAns,n,any,sg,3,,0,0'>
+1.6	ceswAru	VM	<fs af='ceVyyi,v,any,pl,2,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

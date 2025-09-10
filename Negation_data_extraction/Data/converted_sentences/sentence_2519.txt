@@ -1,0 +1,22 @@
+<Sentence id="2519">
+1.1	paMta	NN	<fs af='paMta,n,any,sg,3,,0,0'>
+1.2	rakRaNa	NN	<fs af='rakRaNa,n,any,sg,3,,0,0'>
+1.3	:	SYM	<fs af=':,punc,,,,,,'>
+1.4	weVllati	JJ	<fs af='weVlla,adj,any,any,any,,ti_adj,ti_adj'>
+1.5	wuppu	NN	<fs af='wuppu,n,any,sg,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	weVlupu	NN	<fs af='weVlupu,n,any,sg,3,,0,0'>
+1.8	rogaM	NN	<fs af='rogaM,n,any,sg,3,,0,0'>
+1.9	,	SYM	<fs af=',,punc,,,,,,'>
+1.10	bUdixa	NN	<fs af='bUdixa,n,any,sg,3,,0,0'>
+1.11	weVgulu	NN	<fs af='weVgulu,unk,,,,,,'>
+1.12	,	SYM	<fs af=',,punc,,,,,,'>
+1.13	nallamacca	NN	<fs af='nallamacca,n,any,sg,3,,0,0'>
+1.14	weVgulu	NN	<fs af='weVgulu,unk,,,,,,'>
+1.15	Ava	NN	<fs af='AvaM,n,any,sg,3,,obl,obl'>
+1.16	paMtaku	NN	<fs af='paMta,n,any,sg,3,,ki,ki'>
+1.17	vacce	VM	<fs af='vaccu,v,any,any,any,,e,e'>
+1.18	muKyamEna	JJ	<fs af='muKya,adj,any,any,any,,xEna_na_adj,xEna_na_adj'>
+1.19	rogAlu	NN	<fs af='rogaM,n,any,pl,3,,0,0'>
+1.20	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

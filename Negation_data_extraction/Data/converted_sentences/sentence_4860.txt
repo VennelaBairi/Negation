@@ -1,0 +1,5 @@
+<Sentence id="4860">
+1.1	aMte	UT	<fs af='aMte,avy,,,,,,'>
+1.2	15	QC	<fs af='15,num,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

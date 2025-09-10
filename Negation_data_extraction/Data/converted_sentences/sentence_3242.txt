@@ -1,0 +1,5 @@
+<Sentence id="3242">
+1.1	aMwatiwo	NN	<fs af='aMwa,pn,any,sg,3,,wo,wo'>'>
+1.2	Urukolexu	VM	<fs af='Urukolexu,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

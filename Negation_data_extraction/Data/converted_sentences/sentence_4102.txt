@@ -1,0 +1,5 @@
+<Sentence id="4102">
+1.1	wamaru	PRP	<fs af='wamaru,pn,mf,sg,3,,0,0'>
+1.2	manniMcAli	VM	<fs af='manniMcu,v,any,any,any,,Ali,Ali'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

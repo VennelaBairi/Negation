@@ -1,0 +1,9 @@
+<Sentence id="264">
+1.1	anniMtA	NN	<fs af='anniMtA,unk,,,,,,'>
+1.2	muMxunna	NST	<fs af='muMxuMdu,v,any,any,any,,ina,ina'>
+1.3	xeSAllonU	NN	<fs af='xeSAllonU,unk,,,,,,'>
+1.4	itlA	RB	<fs af='itlA,avy,,,,,,'>
+1.5	jaragadaM	VM	<fs af='jaragu,v,any,any,any,,adaM,adaM'>
+1.6	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

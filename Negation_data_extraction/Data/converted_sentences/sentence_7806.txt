@@ -1,0 +1,13 @@
+<Sentence id="7806">
+1.1	mAku	PRP	<fs af='memu,pn,any,pl,1,,ki,ki'>
+1.2	kAru	NN	<fs af='kAru,n,any,sg,3,,0,0'>
+1.3	lexugA	VM	<fs af='lexugA,avy,,,,,,'>
+1.4	!	SYM	<fs af='!,punc,,,,,,'>
+1.5	aMxukani	CC	<fs af='aMxukani,avy,,,,,,'>
+1.6	xAni	PRP	<fs af='axi,pn,fn,sg,3,,obl,obl'>
+1.7	walapu	NN	<fs af='walaM,n,any,sg,3,,obl,obl'>
+1.8	eVppudU	WQ	<fs af='eVppudU,avy,,,,,,'>
+1.9	mUse	VM	<fs af='muyyi,v,any,any,any,,e,e'>
+1.10	uMdexi	VAUX	<fs af='uMdu,v,any,any,any,,e_axi,e_axi'>'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,11 @@
+<Sentence id="1864">
+1.1	vAlYlu	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0'>
+1.2	mugguru	NN	<fs af='mUdu,num,any,any,any,,ru,ru'>
+1.3	mUdu	QC	<fs af='mUdu,n,any,sg,3,,0,0'>
+1.4	kalarlu	NN	<fs af='kalar,n,any,pl,3,,0,0'>
+1.5	wAgi	VM	<fs af='wAgu,v,any,any,any,,i,i'>
+1.6	1_50	QC	<fs af='1_50,,,,,,,'>
+1.7	pEsalu	NN	<fs af='pEsa,n,any,pl,3,,0,0'>
+1.8	iccAru	VM	<fs af='ivvu,v,any,pl,2,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

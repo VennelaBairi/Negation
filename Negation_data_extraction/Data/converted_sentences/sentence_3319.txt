@@ -1,0 +1,7 @@
+<Sentence id="3319">
+1.1	wAgamani	VM	<fs af='wAgu,v,any,pl,1,,a_ani,a_ani'>
+1.2	marI	INTF	<fs af='marI,avy,,,,,,'>
+1.3	marI	RDP	<fs af='marI,avy,,,,,,'>
+1.4	ceVppAdu	VM	<fs af='ceVppu,v,m,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

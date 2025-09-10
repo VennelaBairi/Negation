@@ -1,0 +1,7 @@
+<Sentence id="3937">
+1.1	bidda	NN	<fs af='bidda,n,any,sg,3,,0,0'>
+1.2	sarigA	RB	<fs af='sariga,n,any,sg,3,,0,0_A'>'>
+1.3	bayataku	NST	<fs af='bayataku,unk,,,,,,'>
+1.4	rAxu	VM	<fs af='vaccu,v,fn,sg,3,,a,a'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

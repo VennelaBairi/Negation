@@ -1,0 +1,6 @@
+<Sentence id="2680">
+1.1	exo	WQ	<fs af='exi,pn,fn,sg,3,,0,0_o'>
+1.2	oVkati	QC	<fs af='oVkati,n,any,sg,3,,0,0'>
+1.3	adigevAdu	VM	<fs af='adigevAdu,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,18 @@
+<Sentence id="6209">
+1.1	paMtalu	NN	<fs af='paMta,n,any,pl,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	vari	NN	<fs af='vari,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	sajjalu	NN	<fs af='sajja,n,any,pl,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	rAgulu	NN	<fs af='rAgi,n,any,pl,3,,0,0'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	peVsalu	NN	<fs af='peVsalu,unk,,,,,,'>
+1.10	,	SYM	<fs af=',,punc,,,,,,'>
+1.11	veruSeVnaga	NN	<fs af='veruSeVnaga,n,any,sg,3,,0,0'>
+1.12	,	SYM	<fs af=',,punc,,,,,,'>
+1.13	nuvvulu	NN	<fs af='nuvvu,n,any,pl,3,,0,0'>
+1.14	,	SYM	<fs af=',,punc,,,,,,'>
+1.15	jIdimAmidi	NN	<fs af='jIdimAmidi,unk,,,,,,'>
+1.16	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

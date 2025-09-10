@@ -1,0 +1,9 @@
+<Sentence id="653">
+1.1	purugu	NN	<fs af='purugu,n,any,sg,3,,0,0'>
+1.2	maMxula	NN	<fs af='maMxu,n,any,pl,3,,obl,obl'>
+1.3	vAdakaM	NN	<fs af='vAdakaM,n,any,sg,3,,0,0'>
+1.4	avasaraM	NN	<fs af='avasaraM,n,any,sg,3,,0,0'>
+1.5	eVkkuvagA	RB	<fs af='eVkkuva,adj,any,any,any,,gA_adj,gA_adj'>
+1.6	uMdaxu	VM	<fs af='uMdu,v,fn,sg,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

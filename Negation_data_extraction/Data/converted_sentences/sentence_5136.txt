@@ -1,0 +1,9 @@
+<Sentence id="5136">
+1.1	eVMwamaMxi	CL	<fs af='eVMwamaMxi,n,any,sg,3,,0,0'>'>
+1.2	lAMti	JJ	<fs af='lAMti,avy,,,,,,'>
+1.3	parugula	NN	<fs af='parugu,n,any,pl,3,,obl,obl'>
+1.4	rANula	NN	<fs af='rANi,n,any,pl,3,,obl,obl'>
+1.5	kAlYlu	NN	<fs af='kAlu,n,any,pl,3,,0,0'>
+1.6	caccupaduwunnAyo	VM	<fs af='caccupaduwunnAyo,unk,,,,,,'>
+1.7	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

@@ -1,0 +1,4 @@
+<Sentence id="3995">
+1.1	maMdipaddAdu	VM	<fs af='maMdipadu,v,m,sg,3,,A,A'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

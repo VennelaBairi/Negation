@@ -1,0 +1,4 @@
+<Sentence id="116">
+1.1	AdukoVMtAnu	VM	<fs af='AdukoVMtAnu,unk,,,,,,'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

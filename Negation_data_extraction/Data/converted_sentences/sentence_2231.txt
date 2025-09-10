@@ -1,0 +1,10 @@
+<Sentence id="2231">
+1.1	manaM	PRP	<fs af='manaM,pn,any,pl,1,,0,0'>
+1.2	vAdukune	VM	<fs af='vAdukune,unk,,,,,,'>
+1.3	nIlYlu	NN	<fs af='nIru,n,any,pl,3,,0,0'>
+1.4	ceVttuku	NN	<fs af='ceVttu,n,any,sg,3,,ki,ki'>
+1.5	aMxetattu	VM	<fs af='aMxetattu,unk,,,,,,'>
+1.6	cesukuMte	VM	<fs af='cesukuMte,unk,,,,,,'>
+1.7	cAlu	VAUX	<fs af='cAlu,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

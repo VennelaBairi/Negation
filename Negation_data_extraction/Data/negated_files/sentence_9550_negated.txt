@@ -1,0 +1,16 @@
+<Sentence id="9550">
+1.1	BUmi	NN	<fs af='BUmi,n,any,sg,3,,0,0'>
+1.2	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.3	manuRyulu	NN	<fs af='manuRyudu,n,any,pl,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	mqgAlu	NN	<fs af='mqgaM,n,any,pl,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	pakRulu	NN	<fs af='pakRi,n,any,pl,3,,0,0'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	vAti	PRP	<fs af='axi,pn,fn,pl,3,,obl,obl'>
+1.10	lakRaNAlu	NN	<fs af='lakRaNaM,n,any,pl,3,,0,0'>
+1.11	veru	NN	<fs af='veru,n,any,sg,3,,0,0'>
+1.12	verugA	RB	<fs af='veru,n,any,sg,3,,gA,gA'>
+1.13	vuMtAyi	VM	<fs af='vuMdu,v,n,pl,3,,a,a'>
+1.14	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

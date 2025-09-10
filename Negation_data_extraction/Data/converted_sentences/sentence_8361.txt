@@ -1,0 +1,11 @@
+<Sentence id="8361">
+1.1	SrISEla	NNP	<fs af='SrISElaM,n,any,sg,3,,obl,obl'>
+1.2	liMgAMSaM	NN	<fs af='liMgAMSaM,unk,,,,,,'>
+1.3	kaligiyuMdi	VM	<fs af='kaligiyuMdi,unk,,,,,,'>
+1.4	jyowirliMgamula	NNP	<fs af='jyowirliMgaM,n,any,pl,3,,obl,obl'>
+1.5	mahima	NN	<fs af='mahima,n,any,sg,3,,0,0'>
+1.6	iMxu	PRP	<fs af='iMxu,unk,,,,,,'>
+1.7	neVlakoVMxani	VM	<fs af='neVlakoVnu,v,fn,sg,3,,A_ani,A_ani'>
+1.8	prawIwi	NN	<fs af='prawIwi,n,any,sg,3,,0,0'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

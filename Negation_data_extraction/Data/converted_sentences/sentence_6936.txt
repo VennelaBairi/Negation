@@ -1,0 +1,9 @@
+<Sentence id="6936">
+1.1	yuriyet	NN	<fs af='yuriyet,unk,,,,,,'>
+1.2	AP	NN	<fs af='AP,unk,,,,,,'>
+1.3	poVtAR	NN	<fs af='poVtAR,n,any,sg,3,,0,0'>
+1.4	cOdu	NN	<fs af='cOdu,n,any,sg,3,,0,0'>
+1.5	nelalaku	NN	<fs af='nela,n,any,pl,3,,ki,ki'>
+1.6	panikirAvu	VM	<fs af='panikivaccu,v,any,sg,2,,a,a'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

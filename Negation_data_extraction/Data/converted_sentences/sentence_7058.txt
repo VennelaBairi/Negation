@@ -1,0 +1,12 @@
+<Sentence id="7058">
+1.1	appativarakU	NST	<fs af='appudu,adv,any,any,any,,varaku_V_adv,varaku_V_adv'>
+1.2	puttukala	NN	<fs af='puttuka,n,any,pl,3,,obl,obl'>
+1.3	retukI	NN	<fs af='retukI,unk,,,,,,'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	maraNAla	NN	<fs af='maraNaM,n,any,pl,3,,obl,obl'>
+1.6	retukI	NN	<fs af='retukI,unk,,,,,,'>
+1.7	wedAlu	NN	<fs af='wedA,n,any,pl,3,,0,0'>
+1.8	uMdevi	VM	<fs af='uMdexi,pn,any,pl,3,,0,0'>
+1.9	kAvu	VAUX	<fs af='avvu,v,any,sg,2,,a,a'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="3825">
+1.1	nAgulu	NNP	<fs af='nAgu,n,any,pl,3,,0,0'>
+1.2	Aravawaragawiki	NN	<fs af='Aravawaragawiki,unk,,,,,,'>
+1.3	cerAdu	VM	<fs af='ceru,v,m,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

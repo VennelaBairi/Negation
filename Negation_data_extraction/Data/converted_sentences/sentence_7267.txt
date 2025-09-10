@@ -1,0 +1,5 @@
+<Sentence id="7267">
+1.1	ani	UT	<fs af='ani,avy,,,,,,'>
+1.2	nilaxIsAdu	VM	<fs af='nilaxiyyi,v,m,sg,3,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

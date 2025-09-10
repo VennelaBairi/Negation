@@ -1,0 +1,6 @@
+<Sentence id="7324">
+1.1	pApaM	INJ	<fs af='pApu,v,any,pl,1,,a,a'>'>
+1.2	vAdu	PRP	<fs af='vAdu,pn,m,sg,3,,0,0'>
+1.3	padipoyAdu	VM	<fs af='padipo,v,m,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

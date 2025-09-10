@@ -1,0 +1,9 @@
+<Sentence id="2730">
+1.1	poVrugUri	NN	<fs af='poVrugUru,n,any,sg,3,,obl,obl'>
+1.2	RAvukAru	NN	<fs af='RAvukAru,n,any,sg,3,,0,0'>
+1.3	baMgArayya	NNP	<fs af='baMgArayya,n,any,sg,3,,0,0'>
+1.4	rAmayyaku	NNP	<fs af='rAmayya,n,any,sg,3,,ki,ki'>
+1.5	baMgArayya	NNP	<fs af='baMgArayya,n,any,sg,3,,0,0'>
+1.6	appiccAdu	VM	<fs af='appivvu,v,m,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

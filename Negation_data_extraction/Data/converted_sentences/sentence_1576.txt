@@ -1,0 +1,11 @@
+<Sentence id="1576">
+1.1	ippudu	NST	<fs af='ippudu,adv,any,any,any,,0_adv,0_adv'>
+1.2	piMdAnni	NN	<fs af='piMdaM,n,any,sg,3,,ni,ni'>
+1.3	parIkRiMci	VM	<fs af='parIkRiMcu,v,any,any,any,,i,i'>
+1.4	Ado	NN	<fs af='Ada,n,any,sg,3,,0,0_o'>
+1.5	mago	NN	<fs af='maga,n,any,sg,3,,0,0_o'>
+1.6	ceVppe	VM	<fs af='ceVppu,v,any,any,any,,e,e'>
+1.7	rojulu	NN	<fs af='roju,n,any,pl,3,,0,0'>
+1.8	vaccAyi	VM	<fs af='vaccu,v,n,pl,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

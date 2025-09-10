@@ -1,0 +1,5 @@
+<Sentence id="1190">
+1.1	muMxe	NST	<fs af='muMxe,unk,,,,,,'>
+1.2	wIsukurAvalisiMxi	VM	<fs af='wIsukurAvalisiMxi,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

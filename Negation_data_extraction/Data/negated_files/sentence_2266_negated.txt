@@ -1,0 +1,5 @@
+<Sentence id="2266">
+1.1	kadupulo	NN	<fs af='kadupu,n,any,sg,3,,lo,lo'>
+1.2	cerawAyi	VM	<fs af='ceru,v,n,pl,3,,a,a'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

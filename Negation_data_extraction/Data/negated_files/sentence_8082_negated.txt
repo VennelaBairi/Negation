@@ -1,0 +1,4 @@
+<Sentence id="8082">
+1.1	callabaduwuMxi	VM	<fs af='callabadu,v,fn,sg,3,,a,a'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

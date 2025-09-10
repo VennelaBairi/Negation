@@ -1,0 +1,8 @@
+<Sentence id="7474">
+1.1	Baviwaku	NN	<fs af='Baviwaku,unk,,,,,,'>
+1.2	baMgAru	NN	<fs af='baMgAru,n,any,sg,3,,0,0'>
+1.3	bAta	NN	<fs af='bAta,n,any,sg,3,,0,0'>
+1.4	SramajIvanamani	NN	<fs af='SramajIvanamani,unk,,,,,,'>
+1.5	eVrugavA	VM	<fs af='eVrugavA,unk,,,,,,'>
+1.6	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

@@ -1,0 +1,10 @@
+<Sentence id="5074">
+1.1	21	QC	<fs af='21,num,,,,,,'>
+1.2	elYlu	NN	<fs af='edu,n,any,pl,3,,0,0'>
+1.3	niMdanixe	VM	<fs af='niMdanixe,unk,,,,,,'>
+1.4	maga	JJ	<fs af='maga,adj,any,any,any,,0_adj,0_adj'>
+1.5	pillavAdiki	NN	<fs af='pillavAdu,n,any,sg,3,,ki,ki'>
+1.6	peVlYli	NN	<fs af='peVlYli,n,any,sg,3,,0,0'>
+1.7	ceyakUdaxu	VM	<fs af='ceVyyi,v,any,any,any,,a_kUdaxu,a_kUdaxu'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

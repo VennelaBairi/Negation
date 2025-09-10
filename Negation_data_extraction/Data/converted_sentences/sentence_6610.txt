@@ -1,0 +1,14 @@
+<Sentence id="6610">
+1.1	iMtlone	NN	<fs af='illu,n,any,sg,3,,lo,lo_e'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	xoVrike	VM	<fs af='xoVruku,v,any,any,any,,e,e'>
+1.4	karra	NN	<fs af='karra,n,any,sg,3,,0,0'>
+1.5	ceVkka	NN	<fs af='ceVkka,n,any,sg,3,,0,0'>
+1.6	baxxIlu	NN	<fs af='baxxIlu,unk,,,,,,'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	pattIlu	NN	<fs af='pattIlu,unk,,,,,,'>
+1.9	lAMtivi	NN	<fs af='lAMtivi,unk,,,,,,'>
+1.10	xInikE	PRP	<fs af='ixi,pn,fn,sg,3,,kosaM,kosaM'>
+1.11	upayogiMcavaccu	VM	<fs af='upayogiMcu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

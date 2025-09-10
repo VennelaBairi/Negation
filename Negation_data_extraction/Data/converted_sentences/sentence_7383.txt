@@ -1,0 +1,5 @@
+<Sentence id="7383">
+1.1	akkadane	NST	<fs af='akkada,adv,any,any,any,,0_e_adv,0_e_adv'>
+1.2	canipoyAdu	VM	<fs af='canipo,v,m,sg,3,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

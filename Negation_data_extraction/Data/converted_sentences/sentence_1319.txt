@@ -1,0 +1,7 @@
+<Sentence id="1319">
+1.1	nijAniki	NN	<fs af='nijaM,n,any,sg,3,,ki,ki'>
+1.2	pasipillalaku	NN	<fs af='pasipilla,n,any,pl,3,,ki,ki'>
+1.3	wallipAle	NN	<fs af='wallipAle,unk,,,,,,'>
+1.4	maMcivi	NN	<fs af='maMcivi,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

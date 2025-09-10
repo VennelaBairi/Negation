@@ -1,0 +1,23 @@
+<Sentence id="3593">
+1.1	axemaMte	PRP	<fs af='axemaMte,unk,,,,,,'>
+1.2	_	SYM	<fs af='<'>
+1.3	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.4	I	DEM	<fs af='I,avy,,,,,,'>
+1.5	eVxxullo	NN	<fs af='eVxxullo,unk,,,,,,'>
+1.6	nuMdi	PSP	<fs af='nuMdi,avy,,,,,,'>
+1.7	oVkaxAnni	NN	<fs af='oVkaxAnni,unk,,,,,,'>
+1.8	I	DEM	<fs af='I,avy,,,,,,'>
+1.9	rAwriki	NN	<fs af='rAwri,n,any,sg,3,,ki,ki'>
+1.10	wolukupowe	VM	<fs af='wolukupowe,unk,,,,,,'>
+1.11	emavuwuMxi	WQ	<fs af='emavvu,v,fn,sg,3,,wA,wA'>'>
+1.12	!	SYM	<fs af='!,punc,,,,,,'>
+1.13	eVxxuku	NN	<fs af='eVxxu,n,any,sg,3,,ki,ki'>
+1.14	eVxxU	NN	<fs af='eVxxu,n,any,sg,3,,0,0_V'>
+1.15	xoVrukuwuMxi	VM	<fs af='xoVruku,v,fn,sg,3,,wA,wA'>
+1.16	,	SYM	<fs af=',,punc,,,,,,'>
+1.17	appu	NN	<fs af='appu,n,any,sg,3,,0,0'>
+1.18	nuMdi	PSP	<fs af='nuMdi,avy,,,,,,'>
+1.19	bayatA	NST	<fs af='bayata,adv,any,any,any,,0_A_adv,0_A_adv'>
+1.20	padavaccu	VM	<fs af='padu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.21	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

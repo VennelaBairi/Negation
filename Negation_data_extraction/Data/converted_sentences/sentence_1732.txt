@@ -1,0 +1,8 @@
+<Sentence id="1732">
+1.1	mUta	NN	<fs af='mUta,n,any,sg,3,,0,0'>
+1.2	vippi	VM	<fs af='vippu,v,any,any,any,,i,i'>
+1.3	cIrala	NN	<fs af='cIra,n,any,pl,3,,obl,obl'>
+1.4	leVkka	NN	<fs af='leVkka,n,any,sg,3,,0,0'>
+1.5	cUsukoVMtunnAdu	VM	<fs af='cUsukoVMtunnAdu,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

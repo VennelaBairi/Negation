@@ -1,0 +1,18 @@
+<Sentence id="8348">
+1.1	uMdavalli	NNP	<fs af='uMdavalli,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	kqRNA	NNP	<fs af='kqRNa,n,any,sg,3,,0,0_A'>
+1.4	byArejiki	NN	<fs af='byAreji,n,any,sg,3,,ki,ki'>
+1.5	2	QC	<fs af='2,num,,,,,,'>
+1.6	ki	NN	<fs af='ki,avy,,,,,,'>'>
+1.7			
+1.8			
+1.9	mI	NN	<fs af='mIru,pn,any,pl,2,,obl,obl'>
+1.10	xUraMlo	NN	<fs af='xUraM,n,any,sg,3,,lo,lo'>
+1.11	kqRNA	NNP	<fs af='kqRNa,n,any,sg,3,,0,0_A'>
+1.12	naxi	NN	<fs af='naxi,n,any,sg,3,,0,0'>
+1.13	oVdduna	NN	<fs af='oVddu,n,any,sg,3,,na,na'>
+1.14	uMdavalli	NNP	<fs af='uMdavalli,n,any,sg,3,,0,0'>
+1.15	grAmamuMxi	VM	<fs af='grAmamuMxi,unk,,,,,,'>
+1.16	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,13 @@
+<Sentence id="2014">
+1.1	'	SYM	<fs af=',punc,,,,,,'>
+1.2	malYlI	RB	<fs af='malYlu,v,any,any,any,,i,i_V'>
+1.3	nimmakAyanu	NN	<fs af='nimmakAya,n,any,sg,3,,ni,ni'>
+1.4	puttiswAnu	VM	<fs af='puttiMcu,v,any,sg,1,,wA,wA'>
+1.5	'	SYM	<fs af=',punc,,,,,,'>
+1.6	aMtU	UT	<fs af='aMtU,avy,,,,,,'>
+1.7	cewini	NN	<fs af='ceyi,n,any,sg,3,,ni,ni'>
+1.8	vaxulucesi	VM	<fs af='vaxulucesi,unk,,,,,,'>
+1.9	kiMxiki	NST	<fs af='kiMxiki,unk,,,,,,'>
+1.10	vaxilipeVdawAdu	VM	<fs af='vaxilipeVttu,v,m,sg,3,,wA,wA'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

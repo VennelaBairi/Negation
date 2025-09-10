@@ -1,0 +1,13 @@
+<Sentence id="3746">
+1.1	awadu	PRP	<fs af='awadu,unk,,,,,,'>
+1.2	wana	PRP	<fs af='wAnu,pn,mf,sg,3,,obl,obl'>
+1.3	kosamE	PSP	<fs af='kosamE,unk,,,,,,'>
+1.4	wIsi	VM	<fs af='wiyyi,v,any,any,any,,i,i'>
+1.5	xAcivuMcukunna	VM	<fs af='xAcivuMcukunna,unk,,,,,,'>
+1.6	appAlu	NN	<fs af='appaM,n,any,pl,3,,0,0'>
+1.7	wIsukoVcci	VM	<fs af='wIsukoVcci,unk,,,,,,'>
+1.8	mAmayyaki	NN	<fs af='mAmayya,n,any,sg,3,,ki,ki'>
+1.9	winamani	VM	<fs af='winu,v,any,pl,1,,a_ani,a_ani'>
+1.10	iccAdu	VM	<fs af='ivvu,v,m,sg,3,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

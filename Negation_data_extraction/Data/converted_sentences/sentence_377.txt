@@ -1,0 +1,6 @@
+<Sentence id="377">
+1.1	exo	PRP	<fs af='exi,pn,fn,sg,3,,0,0_o'>
+1.2	saMci	NN	<fs af='saMci,n,any,sg,3,,0,0'>
+1.3	weVccevAdu	VM	<fs af='we,v,any,any,any,,e_vAdu,e_vAdu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

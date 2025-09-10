@@ -1,0 +1,7 @@
+<Sentence id="4541">
+1.1	cesina	VM	<fs af='ceVyyi,v,any,any,any,,ina,ina'>
+1.2	appulu	NN	<fs af='appu,n,any,pl,3,,0,0'>
+1.3	appatikigAni	NST	<fs af='appatikigAni,unk,,,,,,'>
+1.4	wIralexu	VM	<fs af='wIru,v,any,any,any,,a_lexu,a_lexu'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

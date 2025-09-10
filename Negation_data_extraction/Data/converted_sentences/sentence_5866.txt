@@ -1,0 +1,5 @@
+<Sentence id="5866">
+1.1	nixralone	NN	<fs af='nixra,n,any,sg,3,,lo,lo_e'>
+1.2	palavariswoMxi	VM	<fs af='palavariMcu,v,fn,sg,3,,wunn,wunn'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

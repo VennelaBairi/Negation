@@ -1,0 +1,8 @@
+<Sentence id="8084">
+1.1	navaMbaru	NNP	<fs af='navaMbar,n,any,sg,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	diSaMbaru	NNP	<fs af='diSaMbar,n,any,sg,3,,0,0'>
+1.4	mUdava	QO	<fs af='mUdu,num,any,any,any,,ava,ava'>
+1.5	kAlaM	NN	<fs af='kAlaM,n,any,sg,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="38">
+1.1	vAdu	PRP	<fs af='vAdu,pn,m,sg,3,,0,0'>
+1.2	poVyyi	NN	<fs af='poVyyi,n,any,sg,3,,0,0'>
+1.3	xaggariki	NST	<fs af='xaggara,adv,any,any,any,,ku_adv,ku_adv'>
+1.4	pokuMdA	VM	<fs af='po,v,any,any,any,,akuMdA,akuMdA'>
+1.5	cUdAli	VAUX	<fs af='cUdu,v,any,any,any,,Ali,Ali'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

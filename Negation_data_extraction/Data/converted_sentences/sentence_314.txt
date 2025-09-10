@@ -1,0 +1,9 @@
+<Sentence id="314">
+1.1	aMwamAwrAna	PRP	<fs af='aMwamAwraM,n,any,sg,3,,na,na'>
+1.2	AdavAlYlu	NN	<fs af='AdavAlYlu,n,any,sg,3,,0,0'>
+1.3	kevalaM	PSP	<fs af='keva,n,any,pl,3,,ni_agr,ni_agr'>'>
+1.4	biddalni	NN	<fs af='bidda,n,any,pl,3,,ni,ni'>
+1.5	kane	VM	<fs af='kanu,v,any,any,any,,e,e'>
+1.6	yaMwrAlA	NN	<fs af='yaMwraM,n,any,pl,3,,0,0_A'>
+1.7	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

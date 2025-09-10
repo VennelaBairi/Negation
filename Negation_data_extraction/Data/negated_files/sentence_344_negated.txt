@@ -1,0 +1,8 @@
+<Sentence id="344">
+1.1	Eran	NN	<fs af='Eran,n,any,sg,3,,0,0'>
+1.2	mAwralawo	NN	<fs af='mAwra,n,any,pl,3,,wo,wo'>
+1.3	aMwA	QF	<fs af='aMwa,pn,any,pl,3,,0,0_A'>'>
+1.4	annI	QF	<fs af='anni,pn,any,pl,3,,0,0_V'>
+1.5	kuxutapadavu	VM	<fs af='kuxutapadu,v,any,sg,2,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

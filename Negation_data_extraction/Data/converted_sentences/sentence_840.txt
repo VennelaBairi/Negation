@@ -1,0 +1,10 @@
+<Sentence id="840">
+1.1	moVkkalanu	NN	<fs af='moVkka,n,any,pl,3,,ni,ni'>
+1.2	veruwo	NN	<fs af='veru,n,any,sg,3,,wo,wo'>
+1.3	sahA	RP	<fs af='sahA,unk,,,,,,'>
+1.4	pIki	VM	<fs af='pIku,v,any,any,any,,i,i'>
+1.5	kattalu	NN	<fs af='katta,n,any,pl,3,,0,0'>
+1.6	katti	VM	<fs af='kattu,v,any,any,any,,i,i'>
+1.7	ammuwAru	VM	<fs af='ammu,v,any,pl,2,,wA,wA'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,12 @@
+<Sentence id="8903">
+1.1	kAnI	CC	<fs af='kAnI,avy,,,,,,'>
+1.2	kramaMgA	RB	<fs af='kramaM,n,any,sg,3,,gA,gA'>
+1.3	ixi	PRP	<fs af='ixi,pn,fn,sg,3,,0,0'>
+1.4	oVkamoswaru	NN	<fs af='oVkamoswaru,unk,,,,,,'>
+1.5	prAkqwaM	NNP	<fs af='prAkqwaM,n,any,sg,3,,0,0'>
+1.6	ani	UT	<fs af='ani,avy,,,,,,'>
+1.7	arWaM	NN	<fs af='arWaM,n,any,sg,3,,0,0'>
+1.8	cesukovadaM	VM	<fs af='cesukovadaM,unk,,,,,,'>
+1.9	moVxalupeVttiMxi	VM	<fs af='moVxalupeVttu,v,fn,sg,3,,A,A'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

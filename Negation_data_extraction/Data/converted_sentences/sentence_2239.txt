@@ -1,0 +1,20 @@
+<Sentence id="2239">
+1.1	iMwakaMte	PRP	<fs af='iMwa,pn,any,sg,3,,kaMteV,kaMteV'>
+1.2	sulaBamEna	JJ	<fs af='sulaBaM,n,any,sg,3,,Ena,Ena'>
+1.3	saMpAxana	NN	<fs af='saMpAxana,n,any,sg,3,,0,0'>
+1.4	uMtuMxA	VM	<fs af='uMdu,v,fn,sg,3,,wA,wA_A'>
+1.5	!	SYM	<fs af='!,punc,,,,,,'>
+1.6	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.7	koVbbari	NN	<fs af='koVbbari,n,any,sg,3,,0,0'>
+1.8	moVlakalu	NN	<fs af='moVlaka,n,any,pl,3,,0,0'>
+1.9	nAtaMdi	VM	<fs af='nAtu,v,any,pl,2,,AjFArWa,AjFArWa'>
+1.10	cAlu	VAUX	<fs af='cAlu,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.11	!	SYM	<fs af='!,punc,,,,,,'>
+1.12	*	SYM	<fs af='*,punc,,,,,,'>
+1.13	*	SYM	<fs af='*,punc,,,,,,'>
+1.14	*	SYM	<fs af='*,punc,,,,,,'>
+1.15	*	SYM	<fs af='*,punc,,,,,,'>
+1.16	*	SYM	<fs af='*,punc,,,,,,'>
+1.17	*	SYM	<fs af='*,punc,,,,,,'>
+1.18	*	SYM	<fs af='*,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="115">
+1.1	barreVlu	NN	<fs af='barreV,n,any,pl,3,,0,0'>
+1.2	mepadAnikEnA	VM	<fs af='mepadAnikEnA,unk,,,,,,'>
+1.3	illu	NN	<fs af='illu,n,any,sg,3,,0,0'>
+1.4	vaxili	VM	<fs af='vaxulu,v,any,any,any,,i,i'>
+1.5	powAnu	VAUX	<fs af='po,v,any,sg,1,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

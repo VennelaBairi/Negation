@@ -1,0 +1,9 @@
+<Sentence id="6195">
+1.1	calikAlaMlo	NN	<fs af='calikAlaM,n,any,sg,3,,lo,lo'>
+1.2	16	QC	<fs af='16,num,,,,,,'>
+1.3	-	SYM	<fs af='<'>
+1.4	20	QC	<fs af='20,num,,,,,,'>
+1.5	maXya	NST	<fs af='maXya,n,any,sg,3,,0,0'>
+1.6	uMtuMxi	VM	<fs af='uMdu,v,fn,sg,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

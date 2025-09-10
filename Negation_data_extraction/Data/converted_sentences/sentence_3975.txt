@@ -1,0 +1,13 @@
+<Sentence id="3975">
+1.1	*	SYM	<fs af='*,punc,,,,,,'>
+1.2	*	SYM	<fs af='*,punc,,,,,,'>
+1.3	*	SYM	<fs af='*,punc,,,,,,'>
+1.4	*	SYM	<fs af='*,punc,,,,,,'>
+1.5	*	SYM	<fs af='*,punc,,,,,,'>
+1.6	*	SYM	<fs af='*,punc,,,,,,'>
+1.7	*	SYM	<fs af='*,punc,,,,,,'>
+1.8	eVvari	WQ	<fs af='eVvari,avy,,,,,,'>
+1.9	moVhaM	NN	<fs af='moVhaM,n,any,sg,3,,0,0'>
+1.10	ceVddaxi	NN	<fs af='ceVdu,v,any,any,any,,ina_axi,ina_axi'>'>
+1.11	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

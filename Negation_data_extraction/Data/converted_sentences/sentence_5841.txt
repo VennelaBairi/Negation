@@ -1,0 +1,6 @@
+<Sentence id="5841">
+1.1	jAnaki	NNP	<fs af='jAna,n,any,sg,3,,ki,ki'>
+1.2	neVmmaxiMca	VM	<fs af='neVmmaxiMcu,v,any,any,any,,an,an'>
+1.3	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

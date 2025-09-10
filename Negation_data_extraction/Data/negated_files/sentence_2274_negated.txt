@@ -1,0 +1,7 @@
+<Sentence id="2274">
+1.1	kuMkudu	NN	<fs af='kuMkudu,n,any,sg,3,,0,0'>
+1.2	kAyalaMwa	NN	<fs af='kAyalaMwa,unk,,,,,,'>
+1.3	uMdalu	NN	<fs af='uMdalu,unk,,,,,,'>
+1.4	ceyAli	VM	<fs af='ceVyyi,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

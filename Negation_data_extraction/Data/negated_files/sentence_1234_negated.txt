@@ -1,0 +1,10 @@
+<Sentence id="1234">
+1.1	ixi	PRP	<fs af='ixi,pn,fn,sg,3,,0,0'>
+1.2	veswe	VM	<fs af='veVyyi,v,any,any,any,,akapowe,akapowe'>
+1.3	tIbi	NN	<fs af='tIbi,unk,,,,,,'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	aMte	UT	<fs af='aMte,avy,,,,,,'>
+1.6	kRaya	NN	<fs af='kRaya,n,any,sg,3,,0,0'>
+1.7	rAxu	VM	<fs af='vaccu,v,fn,sg,3,,wA,wA'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

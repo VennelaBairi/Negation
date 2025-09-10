@@ -1,0 +1,11 @@
+<Sentence id="6888">
+1.1	*	SYM	<fs af='*,punc,,,,,,'>
+1.2	reVMdava	QO	<fs af='reVMdu,num,any,any,any,,ava,ava'>
+1.3	xaPA	NN	<fs af='xaPA,n,any,sg,3,,0,0'>
+1.4	vari	NN	<fs af='vari,n,any,sg,3,,0,0'>
+1.5	veVnnu	NN	<fs af='veVn,n,any,sg,3,,ni,ni'>
+1.6	peVtte	VM	<fs af='peVttu,v,any,any,any,,e,e'>
+1.7	samayaMlo	NN	<fs af='samayaM,n,any,sg,3,,lo,lo'>
+1.8	veVyyAli	VM	<fs af='veVyyi,v,any,any,any,,Ali,Ali'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

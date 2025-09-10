@@ -1,0 +1,5 @@
+<Sentence id="7252">
+1.1	wAwAcAri	NNP	<fs af='wAwAcAri,n,any,sg,3,,0,0'>
+1.2	ixemiti	WQ	<fs af='ixemiti,unk,,,,,,'>
+1.3	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

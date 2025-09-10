@@ -1,0 +1,8 @@
+<Sentence id="1991">
+1.1	velYlu	NN	<fs af='velu,n,any,pl,3,,0,0'>
+1.2	pIkkoVni	VM	<fs af='pIkkoVni,unk,,,,,,'>
+1.3	veVlYlamani	VM	<fs af='veVlYlu,v,any,pl,1,,a_ani,a_ani'>
+1.4	SInayyaku	NNP	<fs af='SInayya,n,any,sg,3,,ki,ki'>
+1.5	ceVppAdu	VM	<fs af='ceVppu,v,m,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,23 @@
+<Sentence id="3737">
+1.1	mAmayya	NN	<fs af='mAmayya,n,any,sg,3,,0,0'>
+1.2	nerugA	RB	<fs af='neru,n,any,sg,3,,gA,gA'>'>
+1.3	awani	PRP	<fs af='awanu,pn,m,sg,3,,obl,obl'>
+1.4	sAti	JJ	<fs af='sAti,n,any,sg,3,,0,0'>'>
+1.5	KExI	NN	<fs af='KExi,n,any,sg,3,,0,0_V'>
+1.6	xaggariki	NST	<fs af='xaggara,adv,any,any,any,,ku_adv,ku_adv'>
+1.7	veVlYli	VM	<fs af='veVlYlu,v,any,any,any,,i,i'>
+1.8	_	SYM	<fs af='<'>
+1.9	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.10	exI	WQ	<fs af='exi,pn,fn,sg,3,,0,0_V'>
+1.11	nAkosaM	PRP	<fs af='nenu,pn,any,sg,1,,kosaM,kosaM'>
+1.12	wIsi	VM	<fs af='wiyyi,v,any,any,any,,i,i'>
+1.13	xAci	VM	<fs af='xAcu,v,any,any,any,,i,i'>
+1.14	peVttamannAnu	VM	<fs af='peVttamannAnu,unk,,,,,,'>
+1.15	kaxA	RP	<fs af='kaxA,avy,,,,,,'>
+1.16	appAlu	NN	<fs af='appaM,n,any,pl,3,,0,0'>
+1.17	,	SYM	<fs af=',,punc,,,,,,'>
+1.18	avi	PRP	<fs af='axi,pn,fn,pl,3,,0,0'>
+1.19	wIsukurammani	VM	<fs af='wIsukurammani,unk,,,,,,'>
+1.20	adigAdu	VM	<fs af='adigAdu,unk,,,,,,'>
+1.21	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

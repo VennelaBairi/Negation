@@ -1,0 +1,11 @@
+<Sentence id="8929">
+1.1	gu	NN	<fs af='gu,unk,,,,,,'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	Az	INTJ	<fs af='Az,avy,,,,,,'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	Az	INTJ	<fs af='Az,avy,,,,,,'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	jFApakaM	NN	<fs af='jFApakaM,n,any,sg,3,,0,0'>
+1.8	vaswoMxi	VM	<fs af='vaccu,v,fn,sg,3,,wunn,wunn'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

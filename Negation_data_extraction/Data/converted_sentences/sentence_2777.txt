@@ -1,0 +1,6 @@
+<Sentence id="2777">
+1.1	xAni	PRP	<fs af='axi,pn,fn,sg,3,,obl,obl'>
+1.2	kAlu	NN	<fs af='kAlu,n,any,sg,3,,0,0'>
+1.3	virigiMxi	VM	<fs af='virugu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

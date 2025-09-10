@@ -1,0 +1,5 @@
+<Sentence id="2038">
+1.1	xAMwo	PRP	<fs af='axi,pn,fn,sg,3,,wo,wo'>
+1.2	parIkRiMcAru	VM	<fs af='parIkRiMcu,v,any,pl,2,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

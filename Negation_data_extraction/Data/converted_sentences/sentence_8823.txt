@@ -1,0 +1,19 @@
+<Sentence id="8823">
+1.1	A	DEM	<fs af='A,avy,,,,,,'>
+1.2	jaMwuvunu	NN	<fs af='jaMwuvu,n,any,sg,3,,ni,ni'>
+1.3	naxiki	NN	<fs af='naxi,n,any,sg,3,,ki,ki'>
+1.4	wIsukupoyi	VM	<fs af='wIsukupoyi,unk,,,,,,'>
+1.5	snAnaM	NN	<fs af='snAnaM,n,any,sg,3,,0,0'>
+1.6	ceyiMcavaccunA	VM	<fs af='ceyiMcavaccu,v,any,sg,3,,uxu,uxu_A'>
+1.7	kUdaxA	VM	<fs af='kUdu,v,fn,sg,3,,a,a_A'>
+1.8	ani	UT	<fs af='ani,avy,,,,,,'>
+1.9	,	SYM	<fs af=',,punc,,,,,,'>
+1.10	asalu	NN	<fs af='asalu,n,any,sg,3,,0,0'>
+1.11	snAnaM	NN	<fs af='snAnaM,n,any,sg,3,,0,0'>
+1.12	ceyiMcadaM	VM	<fs af='ceyiMcu,v,any,any,any,,adaM,adaM'>
+1.13	eVtlA	WQ	<fs af='eVtlA,unk,,,,,,'>
+1.14	anna	UT	<fs af='anna,avy,,,,,,'>
+1.15	praSna	NN	<fs af='praSna,n,any,sg,3,,0,0'>
+1.16	puttiMxi	VM	<fs af='puttu,v,fn,sg,3,,A,A'>
+1.17	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,12 @@
+<Sentence id="2978">
+1.1	vAlYlalo	PRP	<fs af='vAlYlu,pn,mf,pl,3,,lo,lo'>
+1.2	oVkkarikEnA	NN	<fs af='oVkkarikEnA,unk,,,,,,'>
+1.3	vaMti	NN	<fs af='vaMti,adj,any,any,any,,0_adj,0_adj'>
+1.4	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.5	coVkkA	NN	<fs af='coVkkA,n,any,sg,3,,0,0'>
+1.6	lenaMwavarakU	VM	<fs af='lenaMwavarakU,unk,,,,,,'>
+1.7	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.8	eVlA	WQ	<fs af='eVlA,avy,,,,,,'>
+1.9	XariMcagalanu	VM	<fs af='XariMcagala,v,any,sg,1,,wA,wA'>
+1.10	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

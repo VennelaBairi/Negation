@@ -1,0 +1,7 @@
+<Sentence id="4248">
+1.1	ayinA	CC	<fs af='avvu,v,any,any,any,,inA,inA'>
+1.2	puwwadi	JJ	<fs af='puwwadi,n,any,sg,3,,0,0'>'>
+1.3	boVmmalA	NN	<fs af='boVmma,n,any,sg,3,,lA,lA'>
+1.4	uMtuMxi	VM	<fs af='uMdu,v,fn,sg,3,,a,a'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

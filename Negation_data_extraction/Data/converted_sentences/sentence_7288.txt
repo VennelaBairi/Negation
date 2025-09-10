@@ -1,0 +1,11 @@
+<Sentence id="7288">
+1.1	alAMtivAdu	NN	<fs af='alAMti,adj,any,any,any,,vAdu_adj,vAdu_adj'>
+1.2	weliggA	RB	<fs af='weliggA,unk,,,,,,'>
+1.3	xoVrukuwAdA	VM	<fs af='xoVrukuwAdA,unk,,,,,,'>
+1.4	!	SYM	<fs af='!,punc,,,,,,'>
+1.5	wirigi	VM	<fs af='wirugu,v,any,any,any,,i,i'>
+1.6	wirigi	RDP	<fs af='wirigi,avy,,,,,,'>'>
+1.7	ceVppulu	NN	<fs af='ceVppu,n,any,pl,3,,0,0'>
+1.8	arigipoyAyi	VM	<fs af='arigipo,v,n,pl,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

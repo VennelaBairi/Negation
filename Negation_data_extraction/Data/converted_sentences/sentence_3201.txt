@@ -1,0 +1,5 @@
+<Sentence id="3201">
+1.1	bassuloki	NN	<fs af='bassu,n,any,sg,3,,lopalaki,lopalaki'>
+1.2	xUruwunnAru	VM	<fs af='xUru,v,any,pl,2,,wunn,wunn'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

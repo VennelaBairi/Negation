@@ -1,0 +1,9 @@
+<Sentence id="745">
+1.1	baccali	NN	<fs af='baccali,n,any,sg,3,,0,0'>
+1.2	kUra	NN	<fs af='kUra,n,any,sg,3,,0,0'>
+1.3	iMxulo	PRP	<fs af='iMxulo,avy,,,,,,'>
+1.4	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.5	rakAlu	NN	<fs af='rakaM,n,any,pl,3,,0,0'>
+1.6	unnavi	VM	<fs af='unnaxi,pn,any,pl,3,,0,0'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,14 @@
+<Sentence id="6749">
+1.1	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.2	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.3	plAstarlo	NN	<fs af='plAstar,n,any,sg,3,,lo,lo'>
+1.4	mI	PRP	<fs af='mIru,pn,any,pl,2,,obl,obl'>
+1.5	iRtaM	NN	<fs af='iRtaM,n,any,sg,3,,0,0'>
+1.6	vaccinappudu	VM	<fs af='vaccu,v,any,any,any,,ina_appudu,ina_appudu'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	iRtaM	NN	<fs af='iRtaM,n,any,sg,3,,0,0'>
+1.9	vaccina	VM	<fs af='vaccu,v,any,any,any,,ina,ina'>
+1.10	cota	NN	<fs af='cota,adv,any,any,any,,0_adv,0_adv'>
+1.11	kawwiriMcakUdaxu	VM	<fs af='kawwiriMcu,v,any,any,any,,a_kUdaxu,a_kUdaxu'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

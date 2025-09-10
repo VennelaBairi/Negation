@@ -1,0 +1,9 @@
+<Sentence id="1708">
+1.1	xInivalla	PRP	<fs af='ixi,pn,fn,sg,3,,valana,valana'>
+1.2	AdavAlYla	NN	<fs af='AdavAlYla,unk,,,,,,'>
+1.3	Sakwi	NN	<fs af='Sakwi,n,any,sg,3,,0,0'>
+1.4	e	WQ	<fs af='e,avy,,,,,,'>
+1.5	mAwraM	PSP	<fs af='mAwraM,avy,,,,,,'>
+1.6	waggaxu	VM	<fs af='waggu,v,fn,sg,3,,a,a'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

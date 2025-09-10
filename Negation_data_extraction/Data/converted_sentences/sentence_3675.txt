@@ -1,0 +1,7 @@
+<Sentence id="3675">
+1.1	mAmidi	NN	<fs af='mAmidi,n,any,sg,3,,0,0'>
+1.2	koVmmalni	NN	<fs af='koVmma,n,any,pl,3,,ni,ni'>
+1.3	eVvarEnA	WQ	<fs af='eVvarEnA,unk,,,,,,'>
+1.4	viriceSAremo	VM	<fs af='viriceSAremo,unk,,,,,,'>
+1.5	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

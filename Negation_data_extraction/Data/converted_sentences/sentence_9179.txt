@@ -1,0 +1,9 @@
+<Sentence id="9179">
+1.1	Ayana	PRP	<fs af='Ayana,pn,m,sg,3,,0,0'>
+1.2	nivasiMce	VM	<fs af='nivasiMcu,v,any,any,any,,e,e'>
+1.3	gqhaM	NN	<fs af='gqhaM,n,any,sg,3,,0,0'>
+1.4	moVttamoVxata	NST	<fs af='moVttamoVxata,adv,any,any,any,,0_adv,0_adv'>
+1.5	pariSIliMcAli	VM	<fs af='pariSIliMcu,v,any,any,any,,Ali,Ali'>
+1.6	anukoVnnAru	VM	<fs af='anukoVnnAru,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

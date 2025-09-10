@@ -1,0 +1,7 @@
+<Sentence id="4261">
+1.1	avi	PRP	<fs af='axi,pn,fn,pl,3,,0,0'>
+1.2	wIre	VM	<fs af='wIru,v,any,any,any,,e,e'>
+1.3	xAri	NN	<fs af='xAri,n,any,sg,3,,0,0'>
+1.4	exi	WQ	<fs af='exi,pn,fn,sg,3,,0,0'>
+1.5	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

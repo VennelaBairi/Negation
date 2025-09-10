@@ -1,0 +1,5 @@
+<Sentence id="3822">
+1.1	buvva	NN	<fs af='buvva,n,any,sg,3,,0,0'>
+1.2	winipiMcAnu	VM	<fs af='winipiMcu,v,any,sg,1,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

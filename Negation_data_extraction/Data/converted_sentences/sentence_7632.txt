@@ -1,0 +1,11 @@
+<Sentence id="7632">
+1.1	iMti	NN	<fs af='illu,n,any,sg,3,,obl,obl'>
+1.2	bayata	NST	<fs af='bayata,adv,any,any,any,,0_adv,0_adv'>
+1.3	boleVdaMwa	QF	<fs af='boleVdaMwa,unk,,,,,,'>
+1.4	KAlYI	NN	<fs af='KAlYi,n,any,sg,3,,0,0_V'>
+1.5	sWalaM	NN	<fs af='sWalaM,n,any,sg,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	ceVttU	NN	<fs af='ceVttu,n,any,sg,3,,0,0_V'>
+1.8	cemalu	NN	<fs af='cema,n,any,pl,3,,0,0'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

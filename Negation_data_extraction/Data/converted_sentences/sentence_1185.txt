@@ -1,0 +1,9 @@
+<Sentence id="1185">
+1.1	xArilo	NN	<fs af='xAri,n,any,sg,3,,lo,lo'>
+1.2	unna	VM	<fs af='uMdu,v,any,any,any,,ina,ina'>
+1.3	Asupawri	NN	<fs af='Asupawri,n,any,sg,3,,0,0'>
+1.4	xaggara	NST	<fs af='xaggara,adv,any,any,any,,0_adv,0_adv'>
+1.5	bassu	NN	<fs af='bassu,n,any,sg,3,,0,0'>
+1.6	AgiMxi	VM	<fs af='Agu,v,fn,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

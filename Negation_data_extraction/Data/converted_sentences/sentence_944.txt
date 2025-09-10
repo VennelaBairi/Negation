@@ -1,0 +1,7 @@
+<Sentence id="944">
+1.1	malli	NNP	<fs af='malli,n,any,sg,3,,0,0'>
+1.2	BayaMwo	NN	<fs af='BayaM,n,any,sg,3,,wo,wo'>
+1.3	kekalu	NN	<fs af='keka,n,any,pl,3,,0,0'>
+1.4	vesiMxi	VM	<fs af='veVyyi,v,fn,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

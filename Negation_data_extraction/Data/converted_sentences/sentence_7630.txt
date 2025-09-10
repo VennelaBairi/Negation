@@ -1,0 +1,5 @@
+<Sentence id="7630">
+1.1	gaccu	NN	<fs af='gaccu,n,any,sg,3,,0,0'>
+1.2	nela	NN	<fs af='nela,n,any,sg,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

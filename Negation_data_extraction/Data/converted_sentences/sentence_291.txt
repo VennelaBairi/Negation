@@ -1,0 +1,6 @@
+<Sentence id="291">
+1.1	ImeVnu	PRP	<fs af='ImeV,pn,f,sg,3,,ni,ni'>
+1.2	eVlA	WQ	<fs af='eVlA,avy,,,,,,'>
+1.3	parIkRiMcexi	VM	<fs af='parIkRiMcu,v,any,any,any,,e_axi,e_axi'>
+1.4	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="4337">
+1.1	bosimeVdawo	NN	<fs af='bosimeVdawo,unk,,,,,,'>
+1.2	vAlYla	NN	<fs af='vAlYlu,pn,mf,pl,3,,obl,obl'>
+1.3	maXyaku	NST	<fs af='maXya,n,any,sg,3,,ki,ki'>
+1.4	eVlA	WQ	<fs af='eVlA,avy,,,,,,'>
+1.5	rAvAli	VM	<fs af='vaccu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.6	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

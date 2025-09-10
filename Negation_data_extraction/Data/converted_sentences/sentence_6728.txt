@@ -1,0 +1,8 @@
+<Sentence id="6728">
+1.1	alA	RB	<fs af='alA,avy,,,,,,'>
+1.2	kAkapowe	CC	<fs af='avvu,v,any,any,any,,akapowe,akapowe'>'>
+1.3	nAku	PRP	<fs af='nenu,pn,any,sg,1,,ki,ki'>
+1.4	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.5	cUpiMcaMdi	VM	<fs af='cUpiMcu,v,any,pl,2,,AjFArWa,AjFArWa'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

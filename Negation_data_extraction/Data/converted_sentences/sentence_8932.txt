@@ -1,0 +1,8 @@
+<Sentence id="8932">
+1.1	gu	NN	<fs af='gu,unk,,,,,,'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	eVlA	WQ	<fs af='eVlA,avy,,,,,,'>
+1.4	vaccexi	VM	<fs af='vaccu,v,any,any,any,,e_axi,e_axi'>
+1.5	emiti	WQ	<fs af='emiti,avy,,,,,,'>
+1.6	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

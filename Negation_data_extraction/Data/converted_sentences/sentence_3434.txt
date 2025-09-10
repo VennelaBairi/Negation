@@ -1,0 +1,6 @@
+<Sentence id="3434">
+1.1	bawukammanu	NNP	<fs af='bawukammanu,unk,,,,,,'>
+1.2	peruswU	VM	<fs af='peruvu,v,any,any,any,,wU,wU'>
+1.3	kUrcuMxi	VM	<fs af='kUrco,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,14 @@
+<Sentence id="6294">
+1.1	10	QC	<fs af='10,num,,,,,,'>
+1.2	lakRala	QC	<fs af='lakRa,n,any,pl,3,,obl,obl'>
+1.3	saMvawsaramula	NN	<fs af='saMvawsaraM,n,any,pl,3,,obl,obl'>
+1.4	kriwaM	NST	<fs af='kriwaM,adv,any,any,any,,0_adv,0_adv'>
+1.5	stAlasEt	NN	<fs af='stAlasEt,unk,,,,,,'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	stAlamEt	NN	<fs af='stAlamEt,unk,,,,,,'>
+1.8	Kanijamulawo	NN	<fs af='KanijaM,n,any,pl,3,,wo,wo'>
+1.9	erpadina	VM	<fs af='erpadu,v,any,any,any,,ina,ina'>
+1.10	guhalu	NN	<fs af='guha,n,any,pl,3,,0,0'>
+1.11	cUdaxaginavi	VM	<fs af='cUdaxaginavi,unk,,,,,,'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

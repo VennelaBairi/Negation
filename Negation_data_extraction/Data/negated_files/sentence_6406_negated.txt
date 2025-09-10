@@ -1,0 +1,4 @@
+<Sentence id="6406">
+1.1	koswAmu	VM	<fs af='koVyyi,v,any,pl,1,,a,a'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

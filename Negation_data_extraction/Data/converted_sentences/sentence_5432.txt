@@ -1,0 +1,11 @@
+<Sentence id="5432">
+1.1	rojU	NN	<fs af='roju,n,any,sg,3,,0,0_V'>
+1.2	guppeVdu	QF	<fs af='guppeVdu,n,any,sg,3,,0,0'>
+1.3	wulasAkula	NNP	<fs af='wulasAkula,unk,,,,,,'>
+1.4	rasaM	NN	<fs af='rasaM,n,any,sg,3,,0,0'>
+1.5	wIsi	VM	<fs af='wiyyi,v,any,any,any,,i,i'>
+1.6	weneVlo	NN	<fs af='weneV,n,any,sg,3,,lo,lo'>
+1.7	kalipi	VM	<fs af='kalupu,v,any,any,any,,i,i'>
+1.8	wAgAli	VM	<fs af='wAgu,v,any,any,any,,Ali,Ali'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

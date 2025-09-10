@@ -1,0 +1,8 @@
+<Sentence id="5171">
+1.1	magavAdiwo	PRP	<fs af='magavAdiwo,unk,,,,,,'>
+1.2	BujaM	NN	<fs af='BujaM,n,any,sg,3,,0,0'>
+1.3	BujaM	RDP	<fs af='BujaM,n,any,sg,3,,0,0'>
+1.4	kalipi	VM	<fs af='kalupu,v,any,any,any,,i,i'>
+1.5	naduswuMxi	VM	<fs af='naduvu,v,fn,sg,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

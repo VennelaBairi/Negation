@@ -1,0 +1,7 @@
+<Sentence id="932">
+1.1	xArilo	NN	<fs af='xAri,n,any,sg,3,,lo,lo'>
+1.2	koya	NN	<fs af='koya,n,any,sg,3,,0,0'>
+1.3	laccanna	NNP	<fs af='laccanna,n,any,sg,3,,0,0'>
+1.4	kanipiMcAdu	VM	<fs af='kanipiMcu,v,m,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,7 @@
+<Sentence id="6227">
+1.1	SrImuKaliMgaM	NNP	<fs af='SrImuKaliMgaM,n,any,sg,3,,0,0'>
+1.2	SrimuKaliMgeSvara	NNP	<fs af='SrimuKaliMgeSvara,unk,,,,,,'>
+1.3	AlayAniki	NN	<fs af='AlayaM,n,any,sg,3,,ki,ki'>
+1.4	prasixXi	NN	<fs af='prasixXi,n,any,sg,3,,0,0'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

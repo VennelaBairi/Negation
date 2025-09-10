@@ -1,0 +1,9 @@
+<Sentence id="8786">
+1.1	aMxulo	PRP	<fs af='aMxulo,avy,,,,,,'>
+1.2	oVkAyana	PRP	<fs af='oVkAyana,pn,m,sg,3,,0,0'>
+1.3	laMdanu	NNP	<fs af='laMdan,n,any,sg,3,,0,0'>
+1.4	yUnivarsitIlo	NN	<fs af='yUnivarsitIlo,unk,,,,,,'>
+1.5	saMskqwa	NNP	<fs af='saMskqwaM,n,any,sg,3,,obl,obl'>
+1.6	paMdiwudu	NN	<fs af='paMdiwudu,n,any,sg,3,,0,0'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

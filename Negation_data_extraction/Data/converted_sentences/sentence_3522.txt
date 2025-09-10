@@ -1,0 +1,4 @@
+<Sentence id="3522">
+1.1	xoVMgawanamA	NN	<fs af='xoVMgawanaM,n,any,sg,3,,0,0_A'>
+1.2	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

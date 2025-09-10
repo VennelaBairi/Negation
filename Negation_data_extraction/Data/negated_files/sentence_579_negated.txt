@@ -1,0 +1,5 @@
+<Sentence id="579">
+1.1	akkadiki	NST	<fs af='akkada,adv,any,any,any,,ku_adv,ku_adv'>
+1.2	poleM	VM	<fs af='pogala,v,any,pl,1,,wA,wA'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

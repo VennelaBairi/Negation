@@ -1,0 +1,7 @@
+<Sentence id="4">
+1.1	nA	PRP	<fs af='nenu,pn,any,sg,1,,obl,obl'>
+1.2	kaXa	NN	<fs af='kaXa,n,any,sg,3,,0,0'>
+1.3	ceVbuwAnu	VM	<fs af='ceVppu,v,any,sg,1,,wA,wA'>
+1.4	vinaMdi	VM	<fs af='vinu,v,any,pl,2,,AjFArWa,AjFArWa'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

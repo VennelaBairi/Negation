@@ -1,0 +1,9 @@
+<Sentence id="305">
+1.1	ixigo	PRP	<fs af='ixigo,unk,,,,,,'>
+1.2	mIraMwA	PRP	<fs af='mIraMwA,unk,,,,,,'>
+1.3	Arogya	NN	<fs af='ArogyaM,n,any,sg,3,,obl,obl'>
+1.4	kAryakarwalu	NN	<fs af='kAryakarwa,n,any,pl,3,,0,0'>
+1.5	jIwAlu	NN	<fs af='jIwaM,n,any,pl,3,,0,0'>
+1.6	wiMtunnAru	VM	<fs af='winu,v,any,pl,2,,wunn,wunn'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

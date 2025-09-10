@@ -1,0 +1,8 @@
+<Sentence id="2174">
+1.1	munagAku	NN	<fs af='munagAku,unk,,,,,,'>
+1.2	kUra	VM	<fs af='kUru,v,any,any,any,,an,an'>
+1.3	kalYlaku	NN	<fs af='kannu,n,any,pl,3,,ki,ki'>
+1.4	eVMwo	INTF	<fs af='eVMwa,pn,any,pl,3,,0,0_o'>
+1.5	maMcixi	NN	<fs af='maMci,adj,any,any,any,,xi_adj,xi_adj'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

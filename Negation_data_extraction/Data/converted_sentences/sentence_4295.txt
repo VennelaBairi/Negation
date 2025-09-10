@@ -1,0 +1,10 @@
+<Sentence id="4295">
+1.1	Ewe	VM	<fs af='avvu,v,any,any,any,,we,we'>
+1.2	reNuka	NNP	<fs af='reNuka,n,any,sg,3,,0,0'>
+1.3	A	DEM	<fs af='A,avy,,,,,,'>
+1.4	kavarunu	NN	<fs af='kavar,n,any,sg,3,,ni,ni'>
+1.5	awani	PRP	<fs af='awanu,pn,m,sg,3,,obl,obl'>
+1.6	pEke	NST	<fs af='pEke,unk,,,,,,'>
+1.7	visiresiMxi	VM	<fs af='visireVyyi,v,fn,sg,3,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

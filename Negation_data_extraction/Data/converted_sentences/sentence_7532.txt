@@ -1,0 +1,8 @@
+<Sentence id="7532">
+1.1	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.2	waragawilo	NN	<fs af='waragawi,n,any,sg,3,,lo,lo'>
+1.3	iMko	RP	<fs af='iMku,v,any,any,any,,i,i_o'>
+1.4	kurrAvAdu	NN	<fs af='kurrAvAdu,unk,,,,,,'>
+1.5	uMdevAdu	VM	<fs af='uMdu,v,any,any,any,,e_vAdu,e_vAdu'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="164">
+1.1	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.2	tIcaramma	NN	<fs af='tIcaramma,n,any,sg,3,,0,0'>
+1.3	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.4	iMtiki	NN	<fs af='illu,n,any,sg,3,,ki,ki'>
+1.5	vacciMxi	VM	<fs af='vaccu,v,fn,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

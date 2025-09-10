@@ -1,0 +1,9 @@
+<Sentence id="9708">
+1.1	iwara	JJ	<fs af='iwara,n,any,sg,3,,0,0'>'>
+1.2	xeSAlu	NN	<fs af='xeSaM,n,any,pl,3,,0,0'>
+1.3	evI	WQ	<fs af='exi,pn,fn,pl,3,,0,0_V'>
+1.4	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.5	cUdanakkara	VM	<fs af='cUdu,v,any,any,any,,an_akkara,an_akkara'>
+1.6	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

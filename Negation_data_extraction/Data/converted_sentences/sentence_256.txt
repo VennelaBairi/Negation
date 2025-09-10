@@ -1,0 +1,16 @@
+<Sentence id="256">
+1.1	cAlA	QF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.2	cotla	NN	<fs af='cotu,n,any,pl,3,,obl,obl'>
+1.3	1000	QC	<fs af='1000,num,,,,,,'>
+1.4	maMxi	CL	<fs af='maMxi,n,any,sg,3,,0,0'>'>
+1.5	magavAlYlaku	NN	<fs af='magavAlYlaku,unk,,,,,,'>
+1.6	932	QC	<fs af='932,num,,,,,,'>
+1.7	maMxi	CL	<fs af='maMxi,n,any,sg,3,,0,0'>'>
+1.8	AdavAlYle	NN	<fs af='AdavAlYlu,n,any,sg,3,,0,0_e'>
+1.9	unnAru	VM	<fs af='uMdu,v,any,pl,2,,A,A'>
+1.10	!	SYM	<fs af='!,punc,,,,,,'>
+1.11	itlA	RB	<fs af='itlA,avy,,,,,,'>
+1.12	eVMxuku	WQ	<fs af='eVMxuku,avy,,,,,,'>
+1.13	jaruguwoMxi	VM	<fs af='jarugu,v,fn,sg,3,,wunn,wunn'>
+1.14	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="9422">
+1.1	vaMxa	QC	<fs af='vaMxa,n,any,sg,3,,0,0'>
+1.2	eMdlu	NN	<fs af='eMdlu,n,any,sg,3,,0,0'>
+1.3	kUdA	CC	<fs af='kUdA,avy,,,,,,'>
+1.4	sarigA	RB	<fs af='sariga,n,any,sg,3,,0,0_A'>'>
+1.5	brawakarata	VM	<fs af='brawuku,v,any,pl,2,,a_ata,a_ata'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

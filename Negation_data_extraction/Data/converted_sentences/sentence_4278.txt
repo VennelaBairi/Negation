@@ -1,0 +1,5 @@
+<Sentence id="4278">
+1.1	citapatalAduwU	VM	<fs af='citapatalAdu,v,any,any,any,,wU,wU'>
+1.2	uMdexi	VM	<fs af='uMdu,v,any,any,any,,e_axi,e_axi'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

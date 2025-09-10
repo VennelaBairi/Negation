@@ -1,0 +1,9 @@
+<Sentence id="9340">
+1.1	Ayana	PRP	<fs af='Ayana,pn,m,sg,3,,0,0'>
+1.2	moVKaM	NN	<fs af='moVKaM,n,any,sg,3,,0,0'>
+1.3	wappa	RP	<fs af='wappu,v,any,any,any,,an,an'>'>
+1.4	iMkemI	RP	<fs af='iMkemI,unk,,,,,,'>
+1.5	kanipiMcadaM	VM	<fs af='kanipiMcu,v,any,any,any,,adaM,adaM'>
+1.6	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

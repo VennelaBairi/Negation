@@ -1,0 +1,12 @@
+<Sentence id="7163">
+1.1	pillavAdiki	NN	<fs af='pillavAdu,n,any,sg,3,,ki,ki'>
+1.2	pAlu	NN	<fs af='paM,n,any,pl,3,,0,0'>
+1.3	ivvAlo	VM	<fs af='ivvu,v,any,any,any,,Ali,Ali_o'>
+1.4	ivvakUdaxo	VM	<fs af='ivvakUdu,v,fn,sg,3,,a,a_o'>
+1.5	eVxuriMti	NN	<fs af='eVxurillu,n,any,sg,3,,obl,obl'>
+1.6	paMwulammanu	NN	<fs af='paMwulamma,n,any,sg,3,,ni,ni'>
+1.7	adugu	VM	<fs af='adugu,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.8	annAdu	VM	<fs af='anu,v,m,sg,3,,A,A'>
+1.9	goviMxu	NNP	<fs af='goviMx,n,any,sg,3,,0,0'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

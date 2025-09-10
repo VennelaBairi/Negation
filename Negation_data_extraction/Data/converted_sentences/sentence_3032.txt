@@ -1,0 +1,14 @@
+<Sentence id="3032">
+1.1	EnA	CC	<fs af='EnA,avy,,,,,,'>
+1.2	leVkkaceyakuMdA	VM	<fs af='leVkkaceVyyi,v,any,any,any,,akuMdA,akuMdA'>
+1.3	AmeV	PRP	<fs af='AmeV,pn,f,sg,3,,0,0'>
+1.4	vAlYlawo	PRP	<fs af='vAlYlu,pn,mf,pl,3,,wo,wo'>
+1.5	potlAdi	VM	<fs af='potlAdu,v,any,any,any,,i,i'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	xeVbbalAdi	VM	<fs af='xeVbbalAdu,v,any,any,any,,i,i'>
+1.8	eVlAgo	WQ	<fs af='eVlAgo,avy,,,,,,'>
+1.9	gAMXIjI	NNP	<fs af='gAMXIjI,unk,,,,,,'>
+1.10	xaggaraku	NST	<fs af='xaggaraku,unk,,,,,,'>
+1.11	cerukuMxi	VM	<fs af='cerukuMxi,unk,,,,,,'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

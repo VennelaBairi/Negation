@@ -1,0 +1,12 @@
+<Sentence id="9438">
+1.1	nIvu	PRP	<fs af='nIvu,pn,any,sg,2,,0,0'>
+1.2	mqgaM	NN	<fs af='mqgaM,n,any,sg,3,,0,0'>
+1.3	avunu	VM	<fs af='avvu,v,any,sg,3,,uxu,uxu'>
+1.4	kAvuna	RP	<fs af='kAvuna,avy,,,,,,'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	A	DEM	<fs af='A,avy,,,,,,'>
+1.7	svAwaMwryaM	NN	<fs af='svAwaMwryaM,n,any,sg,3,,0,0'>
+1.8	nIku	PRP	<fs af='nIvu,pn,any,sg,2,,ki,ki'>
+1.9	pattaxu	VM	<fs af='pattu,v,fn,sg,3,,a,a'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

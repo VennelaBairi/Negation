@@ -1,0 +1,5 @@
+<Sentence id="5978">
+1.1	ceVppinatle	VM	<fs af='ceVppinatle,unk,,,,,,'>
+1.2	ceSAru	VM	<fs af='ceVyyi,v,any,pl,2,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

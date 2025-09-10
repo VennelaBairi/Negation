@@ -1,0 +1,7 @@
+<Sentence id="2599">
+1.1	eVxuru	NN	<fs af='eVxuru,n,any,sg,3,,0,0'>
+1.2	javAbulu	NN	<fs af='javAbu,n,any,pl,3,,0,0'>
+1.3	bAgA	RB	<fs af='bAgA,avy,,,,,,'>
+1.4	weVlusu	VM	<fs af='weVlusu,avy,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

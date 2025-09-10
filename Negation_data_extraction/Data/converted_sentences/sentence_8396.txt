@@ -1,0 +1,10 @@
+<Sentence id="8396">
+1.1	kumArAxripE	NNP	<fs af='kumArAxripE,unk,,,,,,'>
+1.2	veVlasina	VM	<fs af='veVlasina,unk,,,,,,'>
+1.3	wripurAMwakeSvaruni	NNP	<fs af='wripurAMwakeSvaruni,unk,,,,,,'>
+1.4	AlayaM	NN	<fs af='AlayaM,n,any,sg,3,,0,0'>
+1.5	SEva	NN	<fs af='SEvaM,n,any,sg,3,,obl,obl'>
+1.6	kRewrAlalo	NN	<fs af='kRewraM,n,any,pl,3,,lo,lo'>
+1.7	pramuKamEnaxi	NN	<fs af='pramuKa,adj,any,any,any,,xEnaxi_na_adj,xEnaxi_na_adj'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

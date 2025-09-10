@@ -1,0 +1,6 @@
+<Sentence id="3166">
+1.1	wanalo	PRP	<fs af='wAnu,pn,mf,sg,3,,lo,lo'>
+1.2	wAne	PRP	<fs af='wanu,pn,mf,sg,3,,0,0_e'>
+1.3	navkukuMtunnAru	VM	<fs af='navkukuMtunnAru,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

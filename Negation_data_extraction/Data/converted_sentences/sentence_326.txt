@@ -1,0 +1,17 @@
+<Sentence id="326">
+1.1	atlA	RB	<fs af='attu,n,any,pl,3,,0,0_A'>
+1.2	kAkuMdA	VM	<fs af='avvu,v,any,any,any,,akuMdA,akuMdA'>
+1.3	AkalI	NN	<fs af='Akali,n,any,pl,3,,Ena,Ena'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	goVddu	NN	<fs af='goVddu,n,any,sg,3,,0,0'>
+1.6	cAkiriwo	NN	<fs af='cAkiri,n,any,sg,3,,wo,wo'>
+1.7	sawamawaM	NN	<fs af='sawamawaM,n,any,sg,3,,0,0'>
+1.8	avuwuMte	VM	<fs af='avvu,v,any,any,any,,wuMte,wuMte'>
+1.9	!	SYM	<fs af='!,punc,,,,,,'>
+1.10	AmeVku	PRP	<fs af='AmeV,pn,f,sg,3,,ki,ki'>
+1.11	garBavawi	NN	<fs af='garBavawi,n,any,sg,3,,0,0'>
+1.12	kAvadaM	VM	<fs af='avvu,v,any,any,any,,adaM,adaM'>
+1.13	BAraMgAka	NN	<fs af='BAraMgAka,unk,,,,,,'>
+1.14	emavuwuMxi	VM	<fs af='emavvu,v,fn,sg,3,,wA,wA'>
+1.15	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="7305">
+1.1	subbArAyudu	NNP	<fs af='subbArAyudu,n,any,sg,3,,0,0'>
+1.2	xayagalamArAju	NN	<fs af='xayagalamArAju,unk,,,,,,'>
+1.3	ani	UT	<fs af='ani,avy,,,,,,'>
+1.4	aMxarU	PRP	<fs af='aMxaru,pn,mf,pl,3,,0,0_V'>
+1.5	poVgidAru	VM	<fs af='poVgudu,v,any,pl,2,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

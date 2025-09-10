@@ -1,0 +1,6 @@
+<Sentence id="5022">
+1.1	xIMwo	PRP	<fs af='xIMwo,unk,,,,,,'>
+1.2	giMjalanu	NN	<fs af='giMja,n,any,pl,3,,ni,ni'>
+1.3	kApAdukovaccu	VM	<fs af='kApAdukovaccu,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

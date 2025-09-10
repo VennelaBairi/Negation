@@ -1,0 +1,8 @@
+<Sentence id="4155">
+1.1	vexayya	NNP	<fs af='vexayya,n,any,sg,3,,0,0'>
+1.2	pata	NN	<fs af='pataM,n,any,sg,3,,obl,obl'>
+1.3	patamani	VM	<fs af='patamani,unk,,,,,,'>
+1.4	vakka	NN	<fs af='vakka,n,any,sg,3,,0,0'>
+1.5	koVrikAdu	VM	<fs af='koVrikAdu,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

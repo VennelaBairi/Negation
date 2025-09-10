@@ -1,0 +1,5 @@
+<Sentence id="2665">
+1.1	nene	PRP	<fs af='nenu,pn,any,sg,1,,0,0_e'>
+1.2	anAli	VM	<fs af='anu,v,any,any,any,,Ali,Ali'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

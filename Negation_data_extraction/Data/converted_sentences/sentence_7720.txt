@@ -1,0 +1,7 @@
+<Sentence id="7720">
+1.1	koVMceVMsepati	NST	<fs af='koVMceVMsepu,adv,any,any,any,,yoVkka_adv,yoVkka_adv'>
+1.2	xAkA	PSP	<fs af='xAka,n,any,sg,3,,0,0_A'>'>
+1.3	Urike	RB	<fs af='Urike,avy,,,,,,'>'>
+1.4	nilabadipoyAdu	VM	<fs af='nilabadipo,v,m,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

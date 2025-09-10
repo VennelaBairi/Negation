@@ -1,0 +1,8 @@
+<Sentence id="8428">
+1.1	cIrAla	NNP	<fs af='cIraM,n,any,pl,3,,obl,obl'>
+1.2	perAla	NNP	<fs af='perAla,n,any,sg,3,,0,0'>
+1.3	uxyamaM	NN	<fs af='uxyamaM,n,any,sg,3,,0,0'>
+1.4	jarigina	VM	<fs af='jarugu,v,any,any,any,,ina,ina'>
+1.5	prAMwaM	NN	<fs af='prAMwaM,n,any,sg,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

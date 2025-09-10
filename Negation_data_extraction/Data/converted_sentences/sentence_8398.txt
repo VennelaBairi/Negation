@@ -1,0 +1,13 @@
+<Sentence id="8398">
+1.1	maXikeSvaraM	NNP	<fs af='maXikeSvaraM,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	oVMgoluku	NNP	<fs af='oVMgolu,n,any,sg,3,,ki,ki'>
+1.4	32	QC	<fs af='32,num,,,,,,'>
+1.5	ki	NN	<fs af='ki,avy,,,,,,'>'>
+1.6			
+1.7			
+1.8	mI	NN	<fs af='mIru,pn,any,pl,2,,obl,obl'>
+1.9	xUraMlo	NN	<fs af='xUraM,n,any,sg,3,,lo,lo'>
+1.10	kalaxu	VM	<fs af='kalaxu,unk,,,,,,'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

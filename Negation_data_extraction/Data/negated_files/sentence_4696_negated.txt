@@ -1,0 +1,8 @@
+<Sentence id="4696">
+1.1	caMxavA	NNP	<fs af='caMxavA,unk,,,,,,'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	xInni	PRP	<fs af='ixi,pn,fn,sg,3,,ni,ni'>
+1.4	veVnnacepa	NNP	<fs af='veVnnacepa,unk,,,,,,'>
+1.5	aMtAru	VM	<fs af='anu,v,any,pl,2,,a,a'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

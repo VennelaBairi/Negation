@@ -1,0 +1,7 @@
+<Sentence id="6175">
+1.1	tUrist	NN	<fs af='tUrist,n,any,sg,3,,0,0'>
+1.2	gEd	NN	<fs af='gEd,unk,,,,,,'>
+1.3	nirmiMcadaM	VM	<fs af='nirmiMcu,v,any,any,any,,adaM,adaM'>
+1.4	jarigiMxi	VM	<fs af='jarugu,v,fn,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

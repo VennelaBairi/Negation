@@ -1,0 +1,7 @@
+<Sentence id="7173">
+1.1	callArci	VM	<fs af='callArcu,v,any,any,any,,i,i'>
+1.2	mUwa	NN	<fs af='mUwa,n,any,sg,3,,0,0'>
+1.3	vesi	VM	<fs af='veVyyi,v,any,any,any,,i,i'>
+1.4	uMcAli	VAUX	<fs af='uMcu,v,any,any,any,,Ali,Ali'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

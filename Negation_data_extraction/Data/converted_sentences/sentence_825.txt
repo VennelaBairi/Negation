@@ -1,0 +1,6 @@
+<Sentence id="825">
+1.1	munaga	NN	<fs af='munaga,n,any,sg,3,,0,0'>
+1.2	kAyalu	NN	<fs af='kAya,n,any,pl,3,,0,0'>
+1.3	ammukovaccu	VM	<fs af='ammukovaccu,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

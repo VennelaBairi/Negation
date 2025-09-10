@@ -1,0 +1,6 @@
+<Sentence id="4624">
+1.1	cepalani	NN	<fs af='cepa,n,any,pl,3,,ni,ni'>
+1.2	kUragAyalulA	NN	<fs af='kUragAyalu,n,any,sg,3,,lA,lA'>
+1.3	peVMcuwunnAru	VM	<fs af='peVMcu,v,any,pl,2,,wunn,wunn'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

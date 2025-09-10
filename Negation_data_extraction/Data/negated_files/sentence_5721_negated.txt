@@ -1,0 +1,5 @@
+<Sentence id="5721">
+1.1	xenikI	PRP	<fs af='exi,pn,fn,sg,3,,ki,ki_V'>
+1.2	Bayapadaxu	VM	<fs af='Bayapadu,v,fn,sg,3,,wA,wA'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

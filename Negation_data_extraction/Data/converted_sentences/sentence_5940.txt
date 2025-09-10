@@ -1,0 +1,5 @@
+<Sentence id="5940">
+1.1	CI	INJ	<fs af='CI,avy,,,,,,'>
+1.2	CI	RDP	<fs af='CI,avy,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

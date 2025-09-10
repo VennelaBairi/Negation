@@ -1,0 +1,13 @@
+<Sentence id="3761">
+1.1	xiSa	NN	<fs af='xiSa,n,any,sg,3,,0,0'>
+1.2	_	SYM	<fs af='<'>
+1.3	mExAnaM	NN	<fs af='mExAnaM,n,any,sg,3,,0,0'>
+1.4	powUMdagA	VM	<fs af='powUMdagA,unk,,,,,,'>
+1.5	grAmaM	NN	<fs af='grAmaM,n,any,sg,3,,0,0'>
+1.6	veVlupala	NST	<fs af='veVlupala,unk,,,,,,'>
+1.7	paMdina	VM	<fs af='paMdu,v,any,any,any,,ina,ina'>
+1.8	mirapa	NN	<fs af='mirapa,n,any,sg,3,,0,0'>
+1.9	wota	NN	<fs af='wota,n,any,sg,3,,0,0'>
+1.10	kanipiMciMxi	VM	<fs af='kanipiMcu,v,fn,sg,3,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

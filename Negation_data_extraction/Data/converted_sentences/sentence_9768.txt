@@ -1,0 +1,5 @@
+<Sentence id="9768">
+1.1	memu	PRP	<fs af='memu,pn,any,pl,1,,0,0'>
+1.2	ceSAM	VM	<fs af='ceVyyi,v,any,pl,1,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

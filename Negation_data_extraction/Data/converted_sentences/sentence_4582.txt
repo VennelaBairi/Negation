@@ -1,0 +1,11 @@
+<Sentence id="4582">
+1.1	wana	PRP	<fs af='wAnu,pn,mf,sg,3,,obl,obl'>
+1.2	bawukuni	NN	<fs af='bawuku,n,any,sg,3,,ni,ni'>
+1.3	baMdalu	NN	<fs af='baMda,n,any,pl,3,,0,0'>
+1.4	cesiMxi	VM	<fs af='ceVyyi,v,fn,sg,3,,A,A'>
+1.5	_	SYM	<fs af='<'>
+1.6	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.7	kavariMgu	NN	<fs af='kavariMg,n,any,sg,3,,0,0'>
+1.8	nagA	NN	<fs af='nagu,n,any,sg,3,,0,0_A'>
+1.9	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

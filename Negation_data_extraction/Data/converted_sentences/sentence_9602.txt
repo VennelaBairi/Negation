@@ -1,0 +1,10 @@
+<Sentence id="9602">
+1.1	wIswe	VM	<fs af='wiyyi,v,any,any,any,,we,we'>
+1.2	gaxilo	NN	<fs af='gaxi,n,any,sg,3,,lo,lo'>
+1.3	A	DEM	<fs af='A,avy,,,,,,'>
+1.4	lArduki	NN	<fs af='lArd,n,any,sg,3,,ki,ki'>
+1.5	eVvarU	WQ	<fs af='eVvaru,pn,mf,pl,3,,0,0_V'>
+1.6	kanipiMca	VM	<fs af='kanipiMcu,v,any,any,any,,an,an'>
+1.7	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

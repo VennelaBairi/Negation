@@ -1,0 +1,7 @@
+<Sentence id="6834">
+1.1	*	SYM	<fs af='*,punc,,,,,,'>
+1.2	myuriyet	NNP	<fs af='myuriyet,n,any,sg,3,,0,0'>
+1.3	AP	NN	<fs af='AP,unk,,,,,,'>
+1.4	poVtAR	NNP	<fs af='poVtAR,n,any,sg,3,,0,0'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

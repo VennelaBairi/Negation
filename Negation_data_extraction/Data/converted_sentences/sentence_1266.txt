@@ -1,0 +1,9 @@
+<Sentence id="1266">
+1.1	ramaNamma	NNP	<fs af='ramaNamma,n,any,sg,3,,0,0'>
+1.2	I	DEM	<fs af='I,avy,,,,,,'>
+1.3	UlYlone	NN	<fs af='Uru,n,any,sg,3,,lo,lo_e'>
+1.4	paMwulamma	NN	<fs af='paMwulamma,n,any,sg,3,,0,0'>
+1.5	pani	NN	<fs af='pani,n,any,sg,3,,0,0'>
+1.6	ceswoMxi	VM	<fs af='ceVyyi,v,fn,sg,3,,wunn,wunn'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

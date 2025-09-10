@@ -1,0 +1,7 @@
+<Sentence id="8819">
+1.1	I	DEM	<fs af='I,avy,,,,,,'>
+1.2	mqgAnni	NN	<fs af='mqgaM,n,any,sg,3,,ni,ni'>
+1.3	wIsukuveVlYladaM	VM	<fs af='wIsukuveVlYlu,v,any,any,any,,adaM,adaM'>
+1.4	eVtlA	WQ	<fs af='eVtlA,unk,,,,,,'>
+1.5	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

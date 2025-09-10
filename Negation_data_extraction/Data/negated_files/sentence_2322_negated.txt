@@ -1,0 +1,9 @@
+<Sentence id="2322">
+1.1	ilA	RB	<fs af='ilA,avy,,,,,,'>'>
+1.2	rojuku	NN	<fs af='roju,n,any,sg,3,,ki,ki'>
+1.3	Exu	QC	<fs af='Exu,n,any,sg,3,,0,0'>
+1.4	Aru	QC	<fs af='Aru,n,any,sg,3,,0,0'>
+1.5	wadavalu	NN	<fs af='wadava,n,any,pl,3,,0,0'>
+1.6	ceyAli	VM	<fs af='ceVyyi,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

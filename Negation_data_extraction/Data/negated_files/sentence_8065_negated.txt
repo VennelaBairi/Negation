@@ -1,0 +1,4 @@
+<Sentence id="8065">
+1.1	wappaxu	VM	<fs af='wappu,v,fn,sg,3,,wA,wA'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

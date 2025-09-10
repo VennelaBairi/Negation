@@ -1,0 +1,6 @@
+<Sentence id="959">
+1.1	mIxi	NN	<fs af='mIxi,n,any,sg,3,,0,0'>
+1.2	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.3	bawukenA	NN	<fs af='bawukenA,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

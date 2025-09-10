@@ -1,0 +1,6 @@
+<Sentence id="8305">
+1.1	eVruvulo	NN	<fs af='eVruvu,n,any,sg,3,,lo,lo'>
+1.2	sUpar_PAsPet	NNP	<fs af='sUpar_PAsPet,,,,,,,'>
+1.3	kalapaMdi	VM	<fs af='kalapu,v,any,pl,2,,AjFArWa,AjFArWa'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

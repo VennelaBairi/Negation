@@ -1,0 +1,4 @@
+<Sentence id="9455">
+1.1	pa	NN	<fs af='paM,n,any,sg,3,,obl,obl'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

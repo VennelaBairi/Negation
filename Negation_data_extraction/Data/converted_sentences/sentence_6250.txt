@@ -1,0 +1,9 @@
+<Sentence id="6250">
+1.1	vaMSaXAra	NNP	<fs af='vaMSaXAra,n,any,sg,3,,0,0'>
+1.2	naxi	NN	<fs af='naxi,n,any,sg,3,,0,0'>
+1.3	sAgara	NN	<fs af='sAgaraM,n,any,sg,3,,obl,obl'>
+1.4	saMgamaM	NN	<fs af='saMgamaM,n,any,sg,3,,0,0'>
+1.5	prawyeka	JJ	<fs af='prawyekaM,n,any,sg,3,,obl,obl'>
+1.6	AkarRaNa	NN	<fs af='AkarRaNa,n,any,sg,3,,0,0'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

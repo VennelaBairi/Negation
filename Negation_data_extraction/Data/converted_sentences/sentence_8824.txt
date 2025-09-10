@@ -1,0 +1,7 @@
+<Sentence id="8824">
+1.1	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.2	eVtlAgo	WQ	<fs af='eVtlAgo,unk,,,,,,'>
+1.3	waruvAwa	PSP	<fs af='waruvAwa,avy,,,,,,'>
+1.4	vicArixxAmu	VM	<fs af='vicAriMcu,v,any,pl,2,,xA,xA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

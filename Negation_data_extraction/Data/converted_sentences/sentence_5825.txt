@@ -1,0 +1,6 @@
+<Sentence id="5825">
+1.1	iMkA	INTF	<fs af='iMkA,avy,,,,,,'>
+1.2	enimixe	QC	<fs af='enimixe,unk,,,,,,'>
+1.3	migilAyi	VM	<fs af='migulu,v,n,pl,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

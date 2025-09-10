@@ -1,0 +1,25 @@
+<Sentence id="8389">
+1.1	xInini	PRP	<fs af='ixi,pn,fn,sg,3,,nu,nu'>
+1.2	SAwavAhanulu	NNP	<fs af='SAwavAhanudu,n,any,pl,3,,0,0'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	ikRvAkulu	NNP	<fs af='ikRvAku,n,any,pl,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	pallavulu	NNP	<fs af='pallavi,n,any,pl,3,,0,0'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	cAlYukyulu	NNP	<fs af='cAlYukyudu,n,any,pl,3,,0,0'>
+1.9	,	SYM	<fs af=',,punc,,,,,,'>
+1.10	reVddirAjulu	NNP	<fs af='reVddirAju,n,any,pl,3,,0,0'>
+1.11	,	SYM	<fs af=',,punc,,,,,,'>
+1.12	vijayanagararAjulu	NNP	<fs af='vijayanagararAjulu,unk,,,,,,'>
+1.13	,	SYM	<fs af=',,punc,,,,,,'>
+1.14	karnAtaka	NNP	<fs af='karnAtaka,n,any,sg,3,,0,0'>
+1.15	navAbulu	NNP	<fs af='navAb,n,any,pl,3,,0,0'>
+1.16	pAliMcina	VM	<fs af='pAliMcu,v,any,any,any,,ina,ina'>
+1.17	praxeSaM	NN	<fs af='praxeSaM,n,any,sg,3,,0,0'>
+1.18	1978va	QO	<fs af='1978va,,,,,,,'>
+1.19	saM	<fs af='saM||lo,,,,,,,'>	
+1.20	prakASaM	NNP	<fs af='prakASaM,n,any,sg,3,,0,0'>
+1.21	jillAgA	RB	<fs af='jillA,n,any,sg,3,,gA,gA'>
+1.22	mArcAru	VM	<fs af='mArcu,v,any,pl,2,,A,A'>
+1.23	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

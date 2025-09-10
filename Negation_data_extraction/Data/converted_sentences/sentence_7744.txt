@@ -1,0 +1,8 @@
+<Sentence id="7744">
+1.1	neVmmaxigA	RB	<fs af='neVmmaxi,n,any,sg,3,,gA,gA'>
+1.2	eVgiri	VM	<fs af='eVguru,v,any,any,any,,i,i'>
+1.3	xUlaM	NN	<fs af='xUlaM,n,any,sg,3,,0,0'>
+1.4	mIxaku	NST	<fs af='mIxa,n,any,sg,3,,ki,ki'>
+1.5	xigiMxi	VM	<fs af='xigu,v,fn,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

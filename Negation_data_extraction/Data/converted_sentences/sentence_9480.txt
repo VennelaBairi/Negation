@@ -1,0 +1,10 @@
+<Sentence id="9480">
+1.1	kriMxa	NST	<fs af='kriMxa,adv,any,any,any,,0_adv,0_adv'>
+1.2	padda	VM	<fs af='padu,v,any,any,any,,ina,ina'>
+1.3	wUtAlu	NN	<fs af='wUtA,n,any,pl,3,,0,0'>
+1.4	pagili	VM	<fs af='pagulu,v,any,any,any,,i,i'>
+1.5	cuttU	NST	<fs af='cuttu,n,any,sg,3,,0,0_V'>
+1.6	maMdataM	VM	<fs af='maMdu,v,any,any,any,,adaM,adaM'>
+1.7	prAraMBiMcinAyi	VM	<fs af='prAraMBiMcu,v,n,pl,3,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

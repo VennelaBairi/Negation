@@ -1,0 +1,6 @@
+<Sentence id="252">
+1.1	axI	PRP	<fs af='axi,pn,fn,sg,3,,0,0_V'>
+1.2	Adapillake	NN	<fs af='Adapilla,n,any,sg,3,,ki,ki_e'>
+1.3	wallinavuwAnu	VM	<fs af='wallinavuwAnu,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

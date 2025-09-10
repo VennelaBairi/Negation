@@ -1,0 +1,7 @@
+<Sentence id="4521">
+1.1	Ame	PRP	<fs af='AmeV,pn,f,sg,3,,0,0_e'>
+1.2	anni	QF	<fs af='anni,pn,any,pl,3,,0,0'>
+1.3	aMgalYlU	NN	<fs af='aMgadi,n,any,pl,3,,0,0_V'>
+1.4	wirigexi	VM	<fs af='wirugu,v,any,any,any,,e_axi,e_axi'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

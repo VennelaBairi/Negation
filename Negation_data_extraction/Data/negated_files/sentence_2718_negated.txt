@@ -1,0 +1,7 @@
+<Sentence id="2718">
+1.1	aMxuke	RP	<fs af='aMxuke,avy,,,,,,'>
+1.2	awI	UNTF	<fs af='awI,unk,,,,,,'>
+1.3	ASa	NN	<fs af='ASa,n,any,sg,3,,0,0'>
+1.4	panikirAxu	VM	<fs af='panikivaccu,v,fn,sg,3,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="741">
+1.1	xIni	PRP	<fs af='ixi,pn,fn,sg,3,,obl,obl'>
+1.2	Akulu	NN	<fs af='Aku,n,any,pl,3,,0,0'>
+1.3	udikiMci	VM	<fs af='udikiMcu,v,any,any,any,,i,i'>
+1.4	kadiwe	VM	<fs af='kattu,v,any,any,any,,we,we'>
+1.5	vApulu	NN	<fs af='vApu,n,any,pl,3,,0,0'>
+1.6	wagguwAyi	VM	<fs af='waggu,v,n,pl,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

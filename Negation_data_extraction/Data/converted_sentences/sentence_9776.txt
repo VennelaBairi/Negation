@@ -1,0 +1,8 @@
+<Sentence id="9776">
+1.1	waruvAwa	PSP	<fs af='waruvAwa,avy,,,,,,'>
+1.2	hAhU	NNP	<fs af='hAhU,unk,,,,,,'>
+1.3	emiyu	WQ	<fs af='emiyu,unk,,,,,,'>
+1.4	mAtlAda	VM	<fs af='mAtlAdu,v,any,any,any,,an,an'>
+1.5	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

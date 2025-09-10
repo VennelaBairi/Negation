@@ -1,0 +1,19 @@
+<Sentence id="1423">
+1.1	rabI	NN	<fs af='rabI,unk,,,,,,'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	vesavi	NN	<fs af='vesavi,n,any,sg,3,,0,0'>
+1.4	paMtalaku	NN	<fs af='paMta,n,any,pl,3,,ki,ki'>
+1.5	xIpaM	NN	<fs af='xIpaM,n,any,sg,3,,0,0'>
+1.6	purugu	NN	<fs af='purugu,n,any,sg,3,,0,0'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	weVllaxoma	NN	<fs af='weVllaxoma,n,any,sg,3,,0,0'>
+1.9	vaMti	JJ	<fs af='vaMti,adj,any,any,any,,0_adj,0_adj'>
+1.10	rasaM	NN	<fs af='rasaM,n,any,sg,3,,0,0'>
+1.11	pIlce	VM	<fs af='pIlcu,v,any,any,any,,e,e'>
+1.12	purugulu	NN	<fs af='purugu,n,any,pl,3,,0,0'>
+1.13	viviXa	JJ	<fs af='viviXaM,n,any,sg,3,,obl,obl'>
+1.14	xaSallo	NN	<fs af='xaSa,n,any,pl,3,,lo,lo'>
+1.15	hAni	NN	<fs af='hAni,n,any,sg,3,,0,0'>
+1.16	kalgiMcavaccu	VM	<fs af='kalgiMcu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.17	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

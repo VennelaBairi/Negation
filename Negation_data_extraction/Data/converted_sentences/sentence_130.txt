@@ -1,0 +1,6 @@
+<Sentence id="130">
+1.1	avI	PRP	<fs af='axi,pn,fn,pl,3,,0,0_V'>
+1.2	ivI	PRP	<fs af='ixi,pn,fn,pl,3,,0,0_V'>
+1.3	winipiMcAru	VM	<fs af='winipiMcu,v,any,pl,2,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="1015">
+1.1	Apu	VM	<fs af='Apu,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.2	xevudini	NN	<fs af='xevudu,n,any,sg,3,,ni,ni'>
+1.3	walucuko	VM	<fs af='waluvu,v,any,any,any,,koVn,koVn'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

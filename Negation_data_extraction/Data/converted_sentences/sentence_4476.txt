@@ -1,0 +1,9 @@
+<Sentence id="4476">
+1.1	axiripaddAru	VM	<fs af='axiripadu,v,any,pl,2,,A,A'>
+1.2	!	SYM	<fs af='!,punc,,,,,,'>
+1.3	xAni	PRP	<fs af='axi,pn,fn,sg,3,,obl,obl'>
+1.4	Xara	NN	<fs af='Xara,n,any,sg,3,,0,0'>
+1.5	nalaBE	QC	<fs af='nalaBE,unk,,,,,,'>
+1.6	velA	QC	<fs af='velu,n,any,sg,3,,0,0_A'>
+1.7	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

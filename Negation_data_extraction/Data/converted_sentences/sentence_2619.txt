@@ -1,0 +1,7 @@
+<Sentence id="2619">
+1.1	koVMpa	NN	<fs af='koVMpa,n,any,sg,3,,0,0'>
+1.2	uMtuMxA	VM	<fs af='uMdu,v,fn,sg,3,,wA,wA_A'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	UduwuMxA	VM	<fs af='Udu,v,fn,sg,3,,wA,wA_A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

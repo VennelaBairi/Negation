@@ -1,0 +1,10 @@
+<Sentence id="2023">
+1.1	mari	RP	<fs af='mari,avy,,,,,,'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	buttalopala	NN	<fs af='butta,n,any,sg,3,,lo,lo'>
+1.4	xUrcina	VM	<fs af='xUrcu,v,any,any,any,,ina,ina'>
+1.5	kawwi	NN	<fs af='kawwi,n,any,sg,3,,0,0'>
+1.6	AmeVku	PRP	<fs af='AmeV,pn,f,sg,3,,ki,ki'>
+1.7	wagallexA	VM	<fs af='wagallexA,unk,,,,,,'>
+1.8	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

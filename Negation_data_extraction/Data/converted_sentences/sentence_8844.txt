@@ -1,0 +1,11 @@
+<Sentence id="8844">
+1.1	manaM	PRP	<fs af='manaM,pn,any,pl,1,,0,0'>
+1.2	nItilo	NN	<fs af='nIru,n,any,sg,3,,lo,lo'>
+1.3	xiganivvadamuwote	VM	<fs af='xiganivvadamuwote,unk,,,,,,'>
+1.4	iMka	RP	<fs af='iMku,v,any,any,any,,an,an'>
+1.5	munigi	VM	<fs af='munugu,v,any,any,any,,i,i'>
+1.6	manaku	PRP	<fs af='manaM,pn,any,pl,1,,ki,ki'>
+1.7	kanabadakuMdA	VM	<fs af='kanabadu,v,any,any,any,,akuMdA,akuMdA'>
+1.8	povaccu	VM	<fs af='po,v,any,any,any,,a_vaccu,a_vaccu'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

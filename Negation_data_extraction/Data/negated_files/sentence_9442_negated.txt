@@ -1,0 +1,8 @@
+<Sentence id="9442">
+1.1	vAti	PRP	<fs af='axi,pn,fn,pl,3,,obl,obl'>
+1.2	BexaM	NN	<fs af='BexaM,n,any,sg,3,,0,0'>
+1.3	jFAnaM	NN	<fs af='jFAnaM,n,any,sg,3,,0,0'>
+1.4	cewane	PSP	<fs af='cewane,unk,,,,,,'>
+1.5	nirNayiMpabaduwuMxi	VM	<fs af='nirNayiMpabadu,v,fn,sg,3,,a,a'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

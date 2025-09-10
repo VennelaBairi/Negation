@@ -1,0 +1,17 @@
+<Sentence id="9338">
+1.1	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.2	rojuna	NN	<fs af='roju,n,any,sg,3,,na,na'>
+1.3	maXyAhnaM	NN	<fs af='maXyAhnaM,n,any,sg,3,,0,0'>
+1.4	Exuguru	NN	<fs af='Exu,num,any,any,any,,ru,ru'>
+1.5	SAswrajFulu	NN	<fs af='SAswrajFudu,n,any,pl,3,,0,0'>
+1.6	Exuguru	NN	<fs af='Exu,num,any,any,any,,ru,ru'>
+1.7	dAktarlani	NN	<fs af='dAktar,n,any,pl,3,,ni,ni'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	ixxaru	NN	<fs af='ixxaru,pn,mf,pl,3,,0,0'>'>
+1.10	paMdiwulani	NN	<fs af='paMdiw,n,any,pl,3,,ni,ni'>
+1.11	veVMtabeVttukoVni	VM	<fs af='veVMtabeVttukoVnu,v,any,any,any,,i,i'>
+1.12	Ayana	PRP	<fs af='Ayana,pn,m,sg,3,,0,0'>
+1.13	xaggaraki	NST	<fs af='xaggaraki,unk,,,,,,'>
+1.14	veVlYlAru	VM	<fs af='veVlYlu,v,any,pl,2,,A,A'>
+1.15	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,12 @@
+<Sentence id="8460">
+1.1	SrIharikota	NNP	<fs af='SrIharikota,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	neVllUru	NNP	<fs af='neVllUru,n,any,sg,3,,0,0'>
+1.4	jillA	NN	<fs af='jillu,n,any,sg,3,,0,0_A'>
+1.5	sUlYlYUrupetaku	NNP	<fs af='sUlYlYUrupeta,n,any,sg,3,,ki,ki'>
+1.6	awi	INTF	<fs af='awi,avy,,,,,,'>
+1.7	ceruvalo	NN	<fs af='ceruvalo,unk,,,,,,'>
+1.8	gala	RP	<fs af='gala,v,any,any,any,,ina,ina'>'>
+1.9	xvIpamu	NN	<fs af='xvIpaM,n,any,sg,3,,0,0'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

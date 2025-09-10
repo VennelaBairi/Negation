@@ -1,0 +1,9 @@
+<Sentence id="9674">
+1.1	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.2	laMdanu	NNP	<fs af='laMdan,n,any,sg,3,,0,0'>
+1.3	kAvadaMcewa	VM	<fs af='kAvadaM,n,any,sg,3,,ce,ce'>
+1.4	maMcu	NN	<fs af='maMcu,n,any,sg,3,,0,0'>
+1.5	kuruswU	VM	<fs af='kuruvu,v,any,any,any,,wU,wU'>
+1.6	uMxi	VAUX	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

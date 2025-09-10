@@ -1,0 +1,7 @@
+<Sentence id="8125">
+1.1	cali	NN	<fs af='cali,n,any,sg,3,,0,0'>
+1.2	kAlaMlo	NN	<fs af='kAlaM,n,any,sg,3,,lo,lo'>
+1.3	veVMtrukalu	NN	<fs af='veVMtruka,n,any,pl,3,,0,0'>
+1.4	kawwiriMcarAxu	VM	<fs af='kawwiriMcu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

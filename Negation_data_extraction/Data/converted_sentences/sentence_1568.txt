@@ -1,0 +1,12 @@
+<Sentence id="1568">
+1.1	eVMwa	WQ	<fs af='eVMwa,pn,any,sg,3,,0,0'>
+1.2	jAgrawwagA	RB	<fs af='jAgrawwa,n,any,sg,3,,gA,gA'>
+1.3	cesinA	VM	<fs af='ceVyyi,v,any,any,any,,inA,inA'>
+1.4	aMwo	QF	<fs af='aMwa,pn,any,pl,3,,0,0_o'>
+1.5	iMwo	QF	<fs af='iMwi,n,any,sg,3,,0,0_o'>
+1.6	kaRtaM	NN	<fs af='kaRtaM,n,any,sg,3,,0,0'>
+1.7	walliki	NN	<fs af='walli,n,any,sg,3,,ki,ki'>
+1.8	uMdane	VM	<fs af='uMdu,v,any,sg,1,,a,a_e'>
+1.9	uMtuMxi	VAUX	<fs af='uMdu,v,fn,sg,3,,wA,wA'>'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

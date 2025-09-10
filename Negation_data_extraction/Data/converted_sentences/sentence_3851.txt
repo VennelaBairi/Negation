@@ -1,0 +1,4 @@
+<Sentence id="3851">
+1.1	mosagAdu	NN	<fs af='mosaM,n,any,sg,3,,gAdu,gAdu'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

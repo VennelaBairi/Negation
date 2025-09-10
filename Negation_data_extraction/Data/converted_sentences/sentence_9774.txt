@@ -1,0 +1,9 @@
+<Sentence id="9774">
+1.1	hAhU	NNP	<fs af='hAhU,unk,,,,,,'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	vAlYlu	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0'>
+1.4	ceVyyaxaginavi	VM	<fs af='ceVyyaxaginavi,unk,,,,,,'>
+1.5	vAlYlu	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0'>
+1.6	ceSAru	VM	<fs af='ceVyyi,v,any,pl,2,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

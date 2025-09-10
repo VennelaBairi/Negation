@@ -1,0 +1,12 @@
+<Sentence id="6566">
+1.1	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.2	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.3	eVmukalu	NN	<fs af='eVmuka,n,any,pl,3,,0,0'>
+1.4	puttina	VM	<fs af='puttu,v,any,any,any,,ina,ina'>
+1.5	xaggarinuMdi	NST	<fs af='xaggara,adv,any,any,any,,nuMdi_adv,nuMdi_adv'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	maraNiMcelogA	VM	<fs af='maraNiMcu,v,any,any,any,,e_lopala,e_lopala'>
+1.8	eVppudEnA	WQ	<fs af='eVppudEnA,unk,,,,,,'>
+1.9	viragavaccu	VM	<fs af='virugu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

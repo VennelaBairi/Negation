@@ -1,0 +1,5 @@
+<Sentence id="3628">
+1.1	KacciwaMgA	RB	<fs af='KacciwaM,n,any,sg,3,,gA,gA'>
+1.2	ceppavaccu	VM	<fs af='ceppavaccu,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

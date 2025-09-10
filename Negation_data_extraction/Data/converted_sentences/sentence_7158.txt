@@ -1,0 +1,8 @@
+<Sentence id="7158">
+1.1	virecanAlayye	VM	<fs af='virecanAlavvu,v,any,any,any,,e,e'>
+1.2	pillavAdiki	NN	<fs af='pillavAdu,n,any,sg,3,,ki,ki'>
+1.3	wAnu	PRP	<fs af='wAnu,pn,mf,sg,3,,0,0'>
+1.4	pAlu	NN	<fs af='paM,n,any,pl,3,,0,0'>
+1.5	ivvakUdaxemo	VM	<fs af='ivvakUdaxemo,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="6767">
+1.1	sAyaMwrAlaku	NN	<fs af='sAyaMwraM,n,any,pl,3,,ki,ki'>
+1.2	eVkkuvavataM	VM	<fs af='eVkkuvavvu,v,any,any,any,,adaM,adaM'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	uxayAniki	NN	<fs af='uxayaM,n,any,sg,3,,ki,ki'>
+1.5	waggataM	VM	<fs af='waggu,v,any,any,any,,adaM,adaM'>
+1.6	jaruguwuMxi	VM	<fs af='jarugu,v,fn,sg,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

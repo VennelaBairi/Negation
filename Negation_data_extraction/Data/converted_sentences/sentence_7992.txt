@@ -1,0 +1,7 @@
+<Sentence id="7992">
+1.1	kannappa	NNP	<fs af='kannappa,n,any,sg,3,,0,0'>
+1.2	iMti	NN	<fs af='illu,n,any,sg,3,,obl,obl'>
+1.3	pakkane	NST	<fs af='pakka,adv,any,any,any,,0_e_adv,0_e_adv'>
+1.4	uMtAru	VM	<fs af='uMdu,v,any,pl,2,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

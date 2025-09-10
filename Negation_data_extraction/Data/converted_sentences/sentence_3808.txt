@@ -1,0 +1,20 @@
+<Sentence id="3808">
+1.1	jadjI	NN	<fs af='jadj,n,any,sg,3,,ni,ni_V'>
+1.2	bAgA	INTF	<fs af='bAgA,avy,,,,,,'>
+1.3	caxuvukunnavAdu	VM	<fs af='caxuvukunnavAdu,unk,,,,,,'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	xayArxrahqxayudu	NN	<fs af='xayArxrahqxayudu,unk,,,,,,'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	kAni	RP	<fs af='kAni,avy,,,,,,'>
+1.8	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.9	nyAyamane	NN	<fs af='nyAyamane,unk,,,,,,'>
+1.10	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.11	cattAniki	NN	<fs af='cattaM,n,any,sg,3,,ki,ki'>
+1.12	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.13	xaya	NN	<fs af='xaya,n,any,sg,3,,0,0'>
+1.14	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.15	ane	UT	<fs af='ane,avy,,,,,,'>
+1.16	raMgu	NN	<fs af='raMg,n,any,sg,3,,0,0'>
+1.17	pulamaledu	VM	<fs af='pulamagala,v,m,sg,3,,a,a'>
+1.18	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

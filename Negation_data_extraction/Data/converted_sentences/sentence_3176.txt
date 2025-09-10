@@ -1,0 +1,8 @@
+<Sentence id="3176">
+1.1	ippati	NST	<fs af='ippudu,adv,any,any,any,,yoVkka_adv,yoVkka_adv'>
+1.2	janAniki	NN	<fs af='janaM,n,any,sg,3,,ki,ki'>
+1.3	nadice	VM	<fs af='naduvu,v,any,any,any,,e,e'>
+1.4	opika	NN	<fs af='opika,n,any,sg,3,,0,0'>
+1.5	lexu	VM	<fs af='gala,v,fn,sg,3,,a,a'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

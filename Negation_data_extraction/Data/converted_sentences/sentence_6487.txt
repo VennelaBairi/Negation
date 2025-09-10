@@ -1,0 +1,10 @@
+<Sentence id="6487">
+1.1	BojanaM	NN	<fs af='BojanaM,n,any,sg,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	mala	NN	<fs af='mala,n,any,sg,3,,0,0'>
+1.4	mUwrAlannI	NN	<fs af='mUwrAlannI,unk,,,,,,'>
+1.5	pakkalone	NN	<fs af='pakka,adv,any,any,any,,lo_e_adv,lo_e_adv'>
+1.6	ceyAlsi	VM	<fs af='ceVyyi,v,any,any,any,,Alasi,Alasi'>
+1.7	vacciMxi	VAUX	<fs af='vaccu,v,fn,sg,3,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

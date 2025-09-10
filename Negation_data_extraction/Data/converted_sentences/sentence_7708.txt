@@ -1,0 +1,5 @@
+<Sentence id="7708">
+1.1	pillalni	NN	<fs af='pilla,n,any,pl,3,,ni,ni'>
+1.2	caMpamanalexu	VM	<fs af='caMpamanalexu,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

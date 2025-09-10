@@ -1,0 +1,7 @@
+<Sentence id="9640">
+1.1	peVxxa	JJ	<fs af='peVxxa,adj,any,any,any,,0_adj,0_adj'>
+1.2	peVxxa	RDP	<fs af='peVxxa,adj,any,any,any,,0_adj,0_adj'>
+1.3	vIXulu	NN	<fs af='vIXi,n,any,pl,3,,0,0'>
+1.4	cUcAdu	VM	<fs af='cUcu,v,m,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

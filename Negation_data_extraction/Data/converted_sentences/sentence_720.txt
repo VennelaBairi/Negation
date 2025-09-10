@@ -1,0 +1,7 @@
+<Sentence id="720">
+1.1	xIni	PRP	<fs af='ixi,pn,fn,sg,3,,obl,obl'>
+1.2	moVkkalu	NN	<fs af='moVkka,n,any,pl,3,,0,0'>
+1.3	nitArugA	RB	<fs af='nitArugA,unk,,,,,,'>
+1.4	peVruguwAyi	VM	<fs af='peVrugu,v,n,pl,3,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

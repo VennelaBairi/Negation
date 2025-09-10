@@ -1,0 +1,9 @@
+<Sentence id="5325">
+1.1	eVrrati	JJ	<fs af='eVrrati,unk,,,,,,'>
+1.2	nippula	NN	<fs af='nippu,n,any,pl,3,,obl,obl'>
+1.3	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.4	pasupu	NNP	<fs af='pasupu,n,any,sg,3,,0,0'>
+1.5	poVdi	NN	<fs af='poVdi,n,any,sg,3,,0,0'>
+1.6	callAli	VM	<fs af='callu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="4736">
+1.1	annI	QF	<fs af='anni,pn,any,pl,3,,0,0_V'>
+1.2	paxxawi	NN	<fs af='paxxawi,n,any,sg,3,,0,0'>
+1.3	prakAraM	NN	<fs af='prakAraM,n,any,sg,3,,0,0'>
+1.4	AcaraNalo	NN	<fs af='AcaraNa,n,any,sg,3,,lo,lo'>
+1.5	peVttAli	VM	<fs af='peVttu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

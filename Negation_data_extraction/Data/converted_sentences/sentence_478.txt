@@ -1,0 +1,6 @@
+<Sentence id="478">
+1.1	xigipoyAka	VM	<fs af='xigipo,v,any,any,any,,ina_Aka,ina_Aka'>
+1.2	avi	PRP	<fs af='axi,pn,fn,pl,3,,0,0'>
+1.3	kanabadawAyi	VM	<fs af='kanabadu,v,n,pl,3,,wA,wA'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

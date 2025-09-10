@@ -1,0 +1,6 @@
+<Sentence id="5695">
+1.1	koVMdala	NN	<fs af='koVMda,n,any,pl,3,,obl,obl'>
+1.2	maXya	NST	<fs af='maXya,n,any,sg,3,,0,0'>
+1.3	Uru	NN	<fs af='Uru,n,any,sg,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

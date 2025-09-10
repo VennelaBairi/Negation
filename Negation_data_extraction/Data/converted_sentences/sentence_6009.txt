@@ -1,0 +1,8 @@
+<Sentence id="6009">
+1.1	!	SYM	<fs af='!,punc,,,,,,'>
+1.2	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.3	boVmma	NN	<fs af='boVmma,n,any,sg,3,,0,0'>
+1.4	AkA	NN	<fs af='Aku,n,any,sg,3,,0,0_A'>
+1.5	!	SYM	<fs af='!,punc,,,,,,'>
+1.6	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

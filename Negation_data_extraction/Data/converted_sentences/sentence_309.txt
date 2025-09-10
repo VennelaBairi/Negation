@@ -1,0 +1,12 @@
+<Sentence id="309">
+1.1	aMwe	RP	<fs af='aMwa,pn,any,pl,3,,0,0_e'>
+1.2	gAnI	RP	<fs af='gAnI,avy,,,,,,'>
+1.3	ApareRan	NN	<fs af='ApareRan,unk,,,,,,'>'>
+1.4	kesulu	NN	<fs af='kesu,n,any,pl,3,,0,0'>
+1.5	mAwraM	PSP	<fs af='mAwraM,avy,,,,,,'>
+1.6	waggeMxuku	VM	<fs af='waggu,v,any,any,any,,e_eMxuku,e_eMxuku'>
+1.7	vIlu	NN	<fs af='vIlu,n,any,sg,3,,0,0'>
+1.8	lexu	VM	<fs af='gala,v,fn,sg,3,,a,a'>
+1.9	sarenA	RP	<fs af='sarenA,unk,,,,,,'>
+1.10	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

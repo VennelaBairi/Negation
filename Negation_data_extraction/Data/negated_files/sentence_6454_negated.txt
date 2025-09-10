@@ -1,0 +1,5 @@
+<Sentence id="6454">
+1.1	bayata	NST	<fs af='bayata,adv,any,any,any,,0_adv,0_adv'>
+1.2	uMcakUdaxu	VM	<fs af='uMcu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

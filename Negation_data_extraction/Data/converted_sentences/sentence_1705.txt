@@ -1,0 +1,4 @@
+<Sentence id="1705">
+1.1	cinnaxe	NN	<fs af='cinnaxe,unk,,,,,,'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

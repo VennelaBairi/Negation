@@ -1,0 +1,9 @@
+<Sentence id="7181">
+1.1	virecanAlayiwe	VM	<fs af='virecanAlavvu,v,any,any,any,,akapowe,akapowe'>
+1.2	oVMtlo	NN	<fs af='oVllu,n,any,sg,3,,lo,lo'>
+1.3	nIru	NN	<fs af='nIru,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	lavaNAlu	NN	<fs af='lavaNaM,n,any,pl,3,,0,0'>
+1.6	powAyi	VM	<fs af='po,v,n,pl,3,,a,a'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

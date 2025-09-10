@@ -1,0 +1,12 @@
+<Sentence id="6793">
+1.1	ApareRan_lo	NN	<fs af='ApareRan_lo,,,,,,,'>
+1.2	eVmukalo	NN	<fs af='eVmuka,n,any,sg,3,,lo,lo'>
+1.3	virigina	VM	<fs af='virugu,v,any,any,any,,ina,ina'>
+1.4	BAgAnni	NN	<fs af='BAgaM,n,any,sg,3,,ni,ni'>
+1.5	lohapu	NN	<fs af='lohaM,n,any,sg,3,,obl,obl'>
+1.6	kaddI	NN	<fs af='kaddi,n,any,pl,3,,gA,gA'>
+1.7	leka	CC	<fs af='gala,v,any,any,any,,aka,aka'>
+1.8	rekuwo	NN	<fs af='reku,n,any,sg,3,,wo,wo'>
+1.9	awikiswAru	VM	<fs af='awikiMcu,v,any,pl,2,,wA,wA'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

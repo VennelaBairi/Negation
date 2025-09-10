@@ -1,0 +1,7 @@
+<Sentence id="1218">
+1.1	xaggi	VM	<fs af='xaggu,v,any,any,any,,i,i'>
+1.2	xaggi	RDP	<fs af='xaggu,v,any,any,any,,i,i'>
+1.3	vAMwi	NN	<fs af='vAMwi,n,any,sg,3,,0,0'>
+1.4	cesukunnAdu	VM	<fs af='cesukunnAdu,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

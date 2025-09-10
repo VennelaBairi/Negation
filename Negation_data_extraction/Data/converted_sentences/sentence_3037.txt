@@ -1,0 +1,11 @@
+<Sentence id="3037">
+1.1	Ayana	PRP	<fs af='Ayana,pn,m,sg,3,,0,0'>
+1.2	A	DEM	<fs af='A,avy,,,,,,'>
+1.3	xammidIni	NN	<fs af='xammidi,n,any,sg,3,,0,0_V'>
+1.4	caraKA	NN	<fs af='caraKA,n,any,sg,3,,0,0'>
+1.5	niXi	NN	<fs af='niXi,n,any,sg,3,,0,0'>
+1.6	KAwAlo	NN	<fs af='KAwA,n,any,sg,3,,lo,lo'>
+1.7	jama	NN	<fs af='jama,n,any,sg,3,,0,0'>
+1.8	rAyAlannAru	VM	<fs af='rAyAlannAru,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

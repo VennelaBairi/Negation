@@ -1,0 +1,8 @@
+<Sentence id="4086">
+1.1	memu	PRP	<fs af='memu,pn,any,pl,1,,0,0'>
+1.2	veVlYli	VM	<fs af='veVlYlu,v,any,any,any,,i,i'>
+1.3	A	DEM	<fs af='A,avy,,,,,,'>
+1.4	samAXiki	NN	<fs af='samAXi,n,any,sg,3,,ki,ki'>
+1.5	moVkkAli	VM	<fs af='moVkku,v,any,any,any,,Ali,Ali'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

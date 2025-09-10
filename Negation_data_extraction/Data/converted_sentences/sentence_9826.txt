@@ -1,0 +1,21 @@
+<Sentence id="9826">
+1.1	mUwi	NN	<fs af='mUwi,n,any,sg,3,,0,0'>
+1.2	sannati	JJ	<fs af='sanna,adj,any,any,any,,ti_adj,ti_adj'>
+1.3	kadavalonuMci	NN	<fs af='kadava,n,any,sg,3,,lonuMdi,lonuMdi'>
+1.4	niMdA	RB	<fs af='niMdu,v,any,any,any,,i,i_A'>'>
+1.5	vunna	VM	<fs af='vuMdu,v,any,any,any,,ina,ina'>
+1.6	nIlYlu	NN	<fs af='nIru,n,any,pl,3,,0,0'>
+1.7	oVlikiMcinatlu	VM	<fs af='oVlikiMcu,v,any,any,any,,ina_atlu,ina_atlu'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	parupugA	RB	<fs af='parupu,n,any,sg,3,,gA,gA'>
+1.10	unna	VM	<fs af='uMdu,v,any,any,any,,ina,ina'>
+1.11	rAwi	NN	<fs af='rAyi,n,any,sg,3,,obl,obl'>
+1.12	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.13	samuxra	NN	<fs af='samuxraM,n,any,sg,3,,obl,obl'>
+1.14	keVrataM	NN	<fs af='keVrataM,n,any,sg,3,,0,0'>
+1.15	jarruna	RB	<fs af='jarruna,unk,,,,,,'>
+1.16	koVttinatlu	VM	<fs af='koVttu,v,any,any,any,,ina_atlu,ina_atlu'>
+1.17	Xvanulu	NN	<fs af='Xvani,n,any,pl,3,,0,0'>
+1.18	veVllivirisinE	VM	<fs af='veVllivirisinE,unk,,,,,,'>
+1.19	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

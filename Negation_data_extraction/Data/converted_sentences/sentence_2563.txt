@@ -1,0 +1,8 @@
+<Sentence id="2563">
+1.1	aviseV	NN	<fs af='aviseV,n,any,sg,3,,0,0'>
+1.2	paMtanu	NN	<fs af='paMta,n,any,sg,3,,ni,ni'>
+1.3	cAlYlalo	NN	<fs af='cAdi,n,any,pl,3,,lo,lo'>
+1.4	veyavalasi	VM	<fs af='veyavalayu,v,any,any,any,,i,i'>
+1.5	uMtuMxi	VAUX	<fs af='uMdu,v,fn,sg,3,,wA,wA'>'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

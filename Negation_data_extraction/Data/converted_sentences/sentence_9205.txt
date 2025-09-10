@@ -1,0 +1,9 @@
+<Sentence id="9205">
+1.1	avi	PRP	<fs af='axi,pn,fn,pl,3,,0,0'>
+1.2	annI	QF	<fs af='anni,pn,any,pl,3,,0,0_V'>
+1.3	baliRTamEna	JJ	<fs af='baliRTa,adj,any,any,any,,xEna_na_adj,xEna_na_adj'>
+1.4	ukku	NN	<fs af='ukku,n,any,sg,3,,0,0'>
+1.5	mukkalawo	NN	<fs af='mukka,n,any,pl,3,,wo,wo'>
+1.6	ceyiMcAru	VM	<fs af='ceyiMcu,v,any,pl,2,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

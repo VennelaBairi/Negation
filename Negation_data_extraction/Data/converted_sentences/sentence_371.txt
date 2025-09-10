@@ -1,0 +1,9 @@
+<Sentence id="371">
+1.1	rojU	NN	<fs af='roju,n,any,sg,3,,0,0_V'>
+1.2	oVkasAri	NN	<fs af='oVkasAri,n,any,sg,3,,0,0'>
+1.3	gaMgulu	NNP	<fs af='gaMgulu,n,any,sg,3,,0,0'>
+1.4	A	DEM	<fs af='A,avy,,,,,,'>
+1.5	gaxiloki	NN	<fs af='gaxi,n,any,sg,3,,lopalaki,lopalaki'>
+1.6	powAdu	VM	<fs af='po,v,m,sg,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

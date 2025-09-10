@@ -1,0 +1,5 @@
+<Sentence id="446">
+1.1	pillala	NN	<fs af='pilla,n,any,pl,3,,obl,obl'>
+1.2	kaMtapadakUdaxu	VM	<fs af='kaMtapadu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

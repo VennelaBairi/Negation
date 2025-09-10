@@ -1,0 +1,9 @@
+<Sentence id="6447">
+1.1	oVkati	QC	<fs af='oVkati,n,any,sg,3,,0,0'>
+1.2	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.3	rojulu	NN	<fs af='roju,n,any,pl,3,,0,0'>
+1.4	eVlukalanu	NN	<fs af='eVluka,n,any,pl,3,,ni,ni'>
+1.5	maccika	NN	<fs af='maccika,n,any,sg,3,,0,0'>
+1.6	cesukovAli	VM	<fs af='cesukovAli,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

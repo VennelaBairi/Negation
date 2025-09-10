@@ -1,0 +1,8 @@
+<Sentence id="177">
+1.1	lokaM	NN	<fs af='lokaM,n,any,sg,3,,0,0'>
+1.2	mAripoyiMxi	VM	<fs af='mAripo,v,fn,sg,3,,A,A'>
+1.3	aMtU	UT	<fs af='aMtU,avy,,,,,,'>
+1.4	aMxarU	PRP	<fs af='aMxaru,pn,mf,pl,3,,0,0_V'>
+1.5	anukosAgAru	VM	<fs af='anukosAgAru,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

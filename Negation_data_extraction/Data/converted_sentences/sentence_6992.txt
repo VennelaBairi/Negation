@@ -1,0 +1,6 @@
+<Sentence id="6992">
+1.1	bAgA	INTF	<fs af='bAgA,avy,,,,,,'>
+1.2	eVMdagA	RB	<fs af='eVMdu,v,any,any,any,,a_gA,a_gA'>'>
+1.3	uMxi	VM	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

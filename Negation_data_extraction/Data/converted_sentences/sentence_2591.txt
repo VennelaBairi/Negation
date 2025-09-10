@@ -1,0 +1,6 @@
+<Sentence id="2591">
+1.1	Urakane	RP	<fs af='Urakane,avy,,,,,,'>
+1.2	mAtalu	NN	<fs af='mAta,n,any,pl,3,,0,0'>
+1.3	anexi	VM	<fs af='anu,v,any,any,any,,e_axi,e_axi'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

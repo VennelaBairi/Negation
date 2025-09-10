@@ -1,0 +1,12 @@
+<Sentence id="2890">
+1.1	ayinA	CC	<fs af='avvu,v,any,any,any,,inA,inA'>
+1.2	polak	NNP	<fs af='polak,unk,,,,,,'>
+1.3	_	SYM	<fs af='<'>
+1.4	gAriki	PRP	<fs af='gAru,pn,mf,pl,3,,ki,ki'>
+1.5	puswakamu	NN	<fs af='puswakaM,n,any,sg,3,,0,0'>
+1.6	weVccipeVttuwAnani	VM	<fs af='weVccipeVttuwAnani,unk,,,,,,'>
+1.7	mAta	NN	<fs af='mAta,n,any,sg,3,,0,0'>
+1.8	iccinAvu	VM	<fs af='ivvu,v,any,sg,2,,A,A'>
+1.9	kaxA	RP	<fs af='kaxA,avy,,,,,,'>
+1.10	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

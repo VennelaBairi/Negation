@@ -1,0 +1,8 @@
+<Sentence id="6493">
+1.1	kAnI	CC	<fs af='kAnI,avy,,,,,,'>
+1.2	xAnivallA	PRP	<fs af='xAnivallA,unk,,,,,,'>
+1.3	emI	WQ	<fs af='emI,avy,,,,,,'>
+1.4	prayojanaM	NN	<fs af='prayojanaM,n,any,sg,3,,0,0'>
+1.5	kanapadalexu	VM	<fs af='kanapadu,v,any,any,any,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

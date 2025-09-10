@@ -1,0 +1,12 @@
+<Sentence id="9705">
+1.1	iMkA	INTF	<fs af='iMkA,avy,,,,,,'>
+1.2	iwara	JJ	<fs af='iwara,n,any,sg,3,,0,0'>'>
+1.3	xeSAlu	NN	<fs af='xeSaM,n,any,pl,3,,0,0'>
+1.4	cUdavaleVnu	VM	<fs af='cUdavalayu,v,any,sg,3,,uxu,uxu'>
+1.5	ani	UT	<fs af='ani,avy,,,,,,'>
+1.6	mIku	PRP	<fs af='mIru,pn,any,pl,2,,ki,ki'>
+1.7	emEnA	WQ	<fs af='emEnA,unk,,,,,,'>
+1.8	vAMCa	NN	<fs af='vAMCa,n,any,sg,3,,0,0'>
+1.9	vunnaxi	VM	<fs af='vuMdu,v,any,any,any,,ina_axi,ina_axi'>
+1.10	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

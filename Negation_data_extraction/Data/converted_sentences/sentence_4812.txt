@@ -1,0 +1,8 @@
+<Sentence id="4812">
+1.1	waruvAwa	NST	<fs af='waruvAwa,avy,,,,,,'>
+1.2	xIni	PRP	<fs af='ixi,pn,fn,sg,3,,obl,obl'>
+1.3	peVruguxala	NN	<fs af='peVruguxala,n,any,sg,3,,0,0'>
+1.4	ilA	RB	<fs af='ilA,avy,,,,,,'>'>
+1.5	uMtuMxi	VM	<fs af='uMdu,v,fn,sg,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

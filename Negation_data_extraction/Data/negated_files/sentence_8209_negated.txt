@@ -1,0 +1,7 @@
+<Sentence id="8209">
+1.1	rojuku	NN	<fs af='roju,n,any,sg,3,,ki,ki'>
+1.2	eVnimixi	QC	<fs af='eVnimixi,n,any,sg,3,,0,0'>
+1.3	gaMtalEnA	NN	<fs af='gaMtalEnA,unk,,,,,,'>
+1.4	mepAli	VM	<fs af='mepu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

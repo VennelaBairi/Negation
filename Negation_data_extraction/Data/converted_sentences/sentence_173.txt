@@ -1,0 +1,8 @@
+<Sentence id="173">
+1.1	aMxuke	CC	<fs af='aMxuke,avy,,,,,,'>
+1.2	AyanakUdA	PRP	<fs af='Ayana,pn,m,sg,3,,kUdA,kUdA'>
+1.3	nAku	PRP	<fs af='nenu,pn,any,sg,1,,ki,ki'>
+1.4	addaM	NN	<fs af='addaM,n,any,sg,3,,0,0'>
+1.5	ceVppalexu	VM	<fs af='ceVppu,v,any,any,any,,a_lexu,a_lexu'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

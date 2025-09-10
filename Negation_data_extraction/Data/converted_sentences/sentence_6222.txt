@@ -1,0 +1,8 @@
+<Sentence id="6222">
+1.1	ituvaMti	JJ	<fs af='ituvaMti,avy,,,,,,'>
+1.2	xevAlayaM	NN	<fs af='xevAlayaM,n,any,sg,3,,0,0'>
+1.3	xeSaMlo	NN	<fs af='xeSaM,n,any,sg,3,,lo,lo'>
+1.4	mareVkkadA	NST	<fs af='mareVkkadA,n,any,sg,3,,0,0'>
+1.5	lexu	VM	<fs af='gala,v,fn,sg,3,,a,a'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

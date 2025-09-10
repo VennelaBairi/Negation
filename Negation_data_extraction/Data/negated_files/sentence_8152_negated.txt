@@ -1,0 +1,5 @@
+<Sentence id="8152">
+1.1	vegaMgA	RB	<fs af='vegaM,n,any,sg,3,,gA,gA'>
+1.2	nadavalevu	VM	<fs af='nadavagala,v,any,sg,2,,wA,wA'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

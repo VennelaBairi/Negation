@@ -1,0 +1,4 @@
+<Sentence id="7335">
+1.1	ceVppaMdi	VM	<fs af='ceVppu,v,any,pl,2,,AjFArWa,AjFArWa'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

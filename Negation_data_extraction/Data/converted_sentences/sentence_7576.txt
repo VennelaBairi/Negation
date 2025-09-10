@@ -1,0 +1,6 @@
+<Sentence id="7576">
+1.1	ceVyyi	NN	<fs af='ceVyyi,n,any,sg,3,,0,0'>
+1.2	gattigA	RB	<fs af='gatti,adj,any,any,any,,gA_adj,gA_adj'>
+1.3	koVrikesevAdu	VM	<fs af='koVrikeVyyi,v,any,any,any,,e_vAdu,e_vAdu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

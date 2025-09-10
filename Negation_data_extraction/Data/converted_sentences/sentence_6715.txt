@@ -1,0 +1,15 @@
+<Sentence id="6715">
+1.1	snAnaM	NN	<fs af='snAnaM,n,any,sg,3,,0,0'>
+1.2	cese	VM	<fs af='ceVyyi,v,any,any,any,,e,e'>
+1.3	samayaMlo	NN	<fs af='samayaM,n,any,sg,3,,lo,lo'>
+1.4	plAstar	NN	<fs af='plAstar,n,any,sg,3,,0,0'>
+1.5	vesina	VM	<fs af='veVyyi,v,any,any,any,,ina,ina'>
+1.6	BAgAnni	NN	<fs af='BAgaM,n,any,sg,3,,ni,ni'>
+1.7	plAstar	NN	<fs af='plAstar,n,any,sg,3,,0,0'>
+1.8	kavar	NN	<fs af='kavar,n,any,sg,3,,0,0'>
+1.9	lexA	CC	<fs af='lexA,avy,,,,,,'>
+1.10	pAlIWIn	NN	<fs af='pAlIWIn,unk,,,,,,'>
+1.11	bAg_wo	NN	<fs af='bAg_wo,,,,,,,'>
+1.12	kappAli	VM	<fs af='kappu,v,any,any,any,,Ali,Ali'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

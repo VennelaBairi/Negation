@@ -1,0 +1,6 @@
+<Sentence id="4199">
+1.1	BImudu	NNP	<fs af='BImudu,n,any,sg,3,,0,0'>
+1.2	bIdI	NN	<fs af='bIdI,unk,,,,,,'>
+1.3	veVligiMcAdu	VM	<fs af='veVligiMcu,v,m,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

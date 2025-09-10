@@ -1,0 +1,14 @@
+<Sentence id="6949">
+1.1	eVruvula	NN	<fs af='eVruvu,n,any,pl,3,,obl,obl'>
+1.2	PaliwaM	NN	<fs af='PaliwaM,n,any,sg,3,,0,0'>
+1.3	poVMxAlaMte	VM	<fs af='poVMxu,v,any,any,any,,Ali_aMte,Ali_aMte'>
+1.4	:	SYM	<fs af=':,punc,,,,,,'>
+1.5	rasAyanika	NN	<fs af='rasAyanikaM,n,any,sg,3,,obl,obl'>
+1.6	eVruvulu	NN	<fs af='eVruvu,n,any,pl,3,,0,0'>
+1.7	eVkkuva	NN	<fs af='eVkkuva,adj,any,any,any,,0_adj,0_adj'>
+1.8	vAdiwe	VM	<fs af='vAdu,v,any,any,any,,we,we'>
+1.9	nela	NN	<fs af='nela,n,any,sg,3,,0,0'>
+1.10	panikirAkuMdA	VM	<fs af='panikivaccu,v,any,any,any,,akuMdA,akuMdA'>
+1.11	powuMxi	VAUX	<fs af='po,v,fn,sg,3,,wA,wA'>'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

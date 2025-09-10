@@ -1,0 +1,6 @@
+<Sentence id="2903">
+1.1	xAniki	PRP	<fs af='axi,pn,fn,sg,3,,ki,ki'>
+1.2	wirugu	VM	<fs af='wirugu,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.3	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

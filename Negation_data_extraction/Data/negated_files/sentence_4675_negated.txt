@@ -1,0 +1,9 @@
+<Sentence id="4675">
+1.1	mattagidasa	NNP	<fs af='mattagidasa,unk,,,,,,'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	ixi	PRP	<fs af='ixi,pn,fn,sg,3,,0,0'>
+1.4	nela	NN	<fs af='nela,n,any,sg,3,,0,0'>
+1.5	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.6	wiruguwuMxi	VM	<fs af='wirugu,v,fn,sg,3,,a,a'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,14 @@
+<Sentence id="1648">
+1.1	biddakU	NN	<fs af='bidda,n,any,sg,3,,ki,ki_V'>
+1.2	biddakU	RDP	<fs af='bidda,n,any,sg,3,,ki,ki_V'>
+1.3	2	QC	<fs af='2,num,,,,,,'>
+1.4	_	SYM	<fs af='<'>
+1.5	3	QC	<fs af='3,num,,,,,,'>
+1.6	elYlu	NN	<fs af='edu,n,any,pl,3,,0,0'>
+1.7	eVdaM	NN	<fs af='eVdaM,n,any,sg,3,,0,0'>
+1.8	kAvAlanukune	NN	<fs af='kAvAlanukune,unk,,,,,,'>
+1.9	wallulakixi	NN	<fs af='wallulakixi,unk,,,,,,'>
+1.10	eVMwo	QF	<fs af='eVMwa,pn,any,pl,3,,0,0_o'>
+1.11	upayogaM	NN	<fs af='upayogaM,n,any,sg,3,,0,0'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

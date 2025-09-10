@@ -1,0 +1,10 @@
+<Sentence id="5173">
+1.1	ayinA	CC	<fs af='avvu,v,any,any,any,,inA,inA'>
+1.2	I	DEM	<fs af='I,avy,,,,,,'>
+1.3	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.4	UlYla	NN	<fs af='Uru,n,any,pl,3,,obl,obl'>
+1.5	maXya	NST	<fs af='maXya,n,any,sg,3,,0,0'>
+1.6	eVMwa	WQ	<fs af='eVMwa,pn,any,sg,3,,0,0'>
+1.7	wedA	NN	<fs af='weda,n,any,sg,3,,0,0_A'>
+1.8	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

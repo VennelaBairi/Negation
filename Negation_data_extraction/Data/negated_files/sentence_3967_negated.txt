@@ -1,0 +1,6 @@
+<Sentence id="3967">
+1.1	repo	NN	<fs af='repu,v,any,any,any,,i,i_o'>
+1.2	mApo	NN	<fs af='mApu,n,any,sg,3,,0,0_o'>
+1.3	koVyyAli	VM	<fs af='koVyyi,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

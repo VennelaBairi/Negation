@@ -1,0 +1,13 @@
+<Sentence id="6677">
+1.1	nItilo	NN	<fs af='nIru,n,any,sg,3,,lo,lo'>
+1.2	wadipina	VM	<fs af='wadupu,v,any,any,any,,ina,ina'>
+1.3	sunnaM	NN	<fs af='sunnaM,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	e	WQ	<fs af='e,avy,,,,,,'>
+1.6	AkAramuloki	NN	<fs af='AkAramuloki,unk,,,,,,'>
+1.7	kAvaliswe	VM	<fs af='kAvaliswe,unk,,,,,,'>
+1.8	A	DEM	<fs af='A,avy,,,,,,'>
+1.9	AkAraMloki	NN	<fs af='AkAraM,n,any,sg,3,,lopalaki,lopalaki'>
+1.10	malucukovaccu	VM	<fs af='malucukovaccu,unk,,,,,,'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

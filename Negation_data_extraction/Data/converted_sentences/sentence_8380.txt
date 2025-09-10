@@ -1,0 +1,19 @@
+<Sentence id="8380">
+1.1	ixi	PRP	<fs af='ixi,pn,fn,sg,3,,0,0'>
+1.2	pramuKa	NN	<fs af='pramuKaM,n,any,sg,3,,obl,obl'>
+1.3	vyApAra	NN	<fs af='vyApAraM,n,any,sg,3,,obl,obl'>
+1.4	keMxraM	NN	<fs af='keMxraM,n,any,sg,3,,0,0'>
+1.5	rEsu	NN	<fs af='rEsu,unk,,,,,,'>
+1.6	millulu	NN	<fs af='millu,n,any,pl,3,,0,0'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	poVgAku	NN	<fs af='poVgAku,n,any,sg,3,,0,0'>
+1.9	kaMpeVnIlu	NN	<fs af='kaMpeVnIlu,unk,,,,,,'>
+1.10	,	SYM	<fs af=',,punc,,,,,,'>
+1.11	prawwi	NN	<fs af='prawwi,n,any,sg,3,,0,0'>
+1.12	,	SYM	<fs af=',,punc,,,,,,'>
+1.13	nUneV	NN	<fs af='nUneV,n,any,sg,3,,0,0'>
+1.14	pariSramalu	NN	<fs af='pariSrama,n,any,pl,3,,0,0'>
+1.15	anekaM	NN	<fs af='anekaM,n,any,sg,3,,0,0'>
+1.16	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.17	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

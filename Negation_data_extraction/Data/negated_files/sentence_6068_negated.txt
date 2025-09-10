@@ -1,0 +1,27 @@
+<Sentence id="6068">
+1.1	nallaregadi	NN	<fs af='nallaregadi,unk,,,,,,'>
+1.2	BUmulaku	NN	<fs af='BUmi,n,any,pl,3,,ki,ki'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	koVMdalaku	NN	<fs af='koVMda,n,any,pl,3,,ki,ki'>
+1.5	maXya	NST	<fs af='maXya,n,any,sg,3,,0,0'>
+1.6	prAMwaMlo	NN	<fs af='prAMwaM,n,any,sg,3,,lo,lo'>
+1.7	unna	VM	<fs af='uMdu,v,any,any,any,,ani,ani'>
+1.8	eVrra	JJ	<fs af='eVrra,n,any,sg,3,,0,0'>'>
+1.9	isuka	NN	<fs af='isuka,n,any,sg,3,,0,0'>
+1.10	nelalo	NN	<fs af='nela,n,any,sg,3,,lo,lo'>
+1.11	meVraka	NN	<fs af='meVraka,n,any,sg,3,,0,0'>
+1.12	paMtalu	NN	<fs af='paMta,n,any,pl,3,,0,0'>
+1.13	,	SYM	<fs af=',,punc,,,,,,'>
+1.14	joVnna	NN	<fs af='joVnna,n,any,sg,3,,0,0'>
+1.15	,	SYM	<fs af=',,punc,,,,,,'>
+1.16	rAgi	NN	<fs af='rAgi,n,any,sg,3,,0,0'>
+1.17	,	SYM	<fs af=',,punc,,,,,,'>
+1.18	mirci	NN	<fs af='mirci,n,any,sg,3,,0,0'>
+1.19	,	SYM	<fs af=',,punc,,,,,,'>
+1.20	ceVraku	NN	<fs af='ceVra,n,any,sg,3,,ki,ki'>
+1.21	vaMti	PSP	<fs af='vaMti,adj,any,any,any,,0_adj,0_adj'>
+1.22	vANijya	NN	<fs af='vANijyaM,n,any,sg,3,,obl,obl'>
+1.23	paMtalu	NN	<fs af='paMta,n,any,pl,3,,0,0'>
+1.24	paMduwAyi	VM	<fs af='paMdu,v,n,pl,3,,a,a'>
+1.25	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

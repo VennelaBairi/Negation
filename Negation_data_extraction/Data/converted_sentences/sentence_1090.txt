@@ -1,0 +1,7 @@
+<Sentence id="1090">
+1.1	yAxagiri	NNP	<fs af='yAxagiri,n,any,sg,3,,0,0'>
+1.2	civaraku	NST	<fs af='civaraku,unk,,,,,,'>
+1.3	saMwaku	NN	<fs af='saMwa,n,any,sg,3,,ki,ki'>
+1.4	cerAdu	VM	<fs af='ceru,v,m,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

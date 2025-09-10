@@ -1,0 +1,4 @@
+<Sentence id="4331">
+1.1	emayyiMxi	VM	<fs af='emavvu,v,fn,sg,3,,A,A'>
+1.2	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

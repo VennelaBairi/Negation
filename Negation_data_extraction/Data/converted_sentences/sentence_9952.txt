@@ -1,0 +1,14 @@
+<Sentence id="9952">
+1.1	miwrulu	NN	<fs af='miwrudu,n,any,pl,3,,0,0'>
+1.2	aMxari	PRP	<fs af='aMxaru,pn,mf,pl,3,,obl,obl'>
+1.3	muMxarA	NST	<fs af='muMxarA,unk,,,,,,'>
+1.4	ceVppAdu	VM	<fs af='ceVppu,v,m,sg,3,,A,A'>
+1.5	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.6	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.7	eVlAgEnA	WQ	<fs af='eVlAgEnA,avy,,,,,,'>
+1.8	naRtapoyetattu	VM	<fs af='naRtapo,v,any,any,any,,e_atlu,e_atlu'>
+1.9	ceswAnu	VM	<fs af='ceVyyi,v,any,sg,1,,wA,wA'>
+1.10	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.11	ani	UT	<fs af='ani,avy,,,,,,'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

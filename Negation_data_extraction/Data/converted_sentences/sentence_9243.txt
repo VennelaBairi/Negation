@@ -1,0 +1,11 @@
+<Sentence id="9243">
+1.1	(	SYM	<fs af='(,punc,,,,,,'>
+1.2	ArtiPiRiyalu	NN	<fs af='ArtiPiRiyal,n,any,sg,3,,0,0'>
+1.3	reVspareRanu	NN	<fs af='reVspareRanu,n,any,sg,3,,0,0'>
+1.4	)	SYM	<fs af='),punc,,,,,,'>
+1.5	ayyo	INTJ	<fs af='ayya,n,any,sg,3,,0,0_o'>'>
+1.6	!	SYM	<fs af='!,punc,,,,,,'>
+1.7	apAyaM	NN	<fs af='apAyaM,n,any,sg,3,,0,0'>
+1.8	anukunnAru	VM	<fs af='anukunnAru,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

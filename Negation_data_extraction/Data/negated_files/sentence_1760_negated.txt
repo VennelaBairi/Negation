@@ -1,0 +1,6 @@
+<Sentence id="1760">
+1.1	iMko	RP	<fs af='iMku,v,any,any,any,,i,i_o'>
+1.2	veVyyi	QC	<fs af='veVyyi,n,any,sg,3,,0,0'>
+1.3	waggiswAnu	VM	<fs af='waggiMcu,v,any,sg,1,,a,a'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

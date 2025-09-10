@@ -1,0 +1,6 @@
+<Sentence id="2368">
+1.1	xevawa	NN	<fs af='xevawa,n,any,sg,3,,0,0'>
+1.2	nAwo	PRP	<fs af='nenu,pn,any,sg,1,,wo,wo'>
+1.3	ceVppiMxi	VM	<fs af='ceVppu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

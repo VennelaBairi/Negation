@@ -1,0 +1,6 @@
+<Sentence id="965">
+1.1	Bayapadi	VM	<fs af='Bayapadu,v,any,any,any,,i,i'>
+1.2	polIsulu	NN	<fs af='polIs,n,any,pl,3,,0,0'>
+1.3	pAripoyAru	VM	<fs af='pAripo,v,any,pl,2,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

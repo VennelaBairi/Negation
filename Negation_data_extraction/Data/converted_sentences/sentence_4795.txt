@@ -1,0 +1,5 @@
+<Sentence id="4795">
+1.1	rohu	NNP	<fs af='rohu,unk,,,,,,'>
+1.2	peVMpakaM	NN	<fs af='peVMpakaM,n,any,sg,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

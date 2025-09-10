@@ -1,0 +1,13 @@
+<Sentence id="7649">
+1.1	gaxi	NN	<fs af='gaxi,n,any,sg,3,,0,0'>
+1.2	nela	NN	<fs af='nela,n,any,sg,3,,0,0'>
+1.3	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.4	Ikalu	NN	<fs af='Ika,n,any,pl,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	reVttalu	NN	<fs af='reVtta,n,any,pl,3,,0,0'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	gaddipocalU	NN	<fs af='gaddipoca,n,any,pl,3,,I,I'>
+1.9	ciMxaravaMxaragA	RB	<fs af='ciMxaravaMxara,n,any,sg,3,,gA,gA'>
+1.10	paduMdevi	VM	<fs af='paduMdevi,unk,,,,,,'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

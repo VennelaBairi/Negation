@@ -1,0 +1,11 @@
+<Sentence id="9804">
+1.1	Ayana	PRP	<fs af='Ayana,pn,m,sg,3,,0,0'>
+1.2	A	DEM	<fs af='A,avy,,,,,,'>
+1.3	sWAyilo	NN	<fs af='sWAyi,n,any,sg,3,,lo,lo'>
+1.4	pAdataM	VM	<fs af='pAdu,v,any,any,any,,adaM,adaM'>
+1.5	prAraMBiMcAdu	VM	<fs af='prAraMBiMcu,v,m,sg,3,,A,A'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	vAyiMcadaM	VM	<fs af='vAyiMcu,v,any,any,any,,adaM,adaM'>
+1.8	prAraMBiMcAdu	VM	<fs af='prAraMBiMcu,v,m,sg,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

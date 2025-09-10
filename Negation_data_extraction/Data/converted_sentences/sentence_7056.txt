@@ -1,0 +1,17 @@
+<Sentence id="7056">
+1.1	@	SYM	<fs af='@,,,,,,,'>
+1.2	@	SYM	<fs af='@,,,,,,,'>
+1.3	@	SYM	<fs af='@,,,,,,,'>
+1.4	@	SYM	<fs af='@,,,,,,,'>
+1.5	2020va	QO	<fs af='2020va,,,,,,,'>
+1.6	saMvawsarAniki	NN	<fs af='saMvawsaraM,n,any,sg,3,,ki,ki'>
+1.7	@	SYM	<fs af='@,,,,,,,'>
+1.8	@	SYM	<fs af='@,,,,,,,'>
+1.9	@	SYM	<fs af='@,,,,,,,'>
+1.10	@	SYM	<fs af='@,,,,,,,'>
+1.11	820	QC	<fs af='820,num,,,,,,'>
+1.12	kotlaku	QC	<fs af='koti,n,any,pl,3,,ki,ki'>
+1.13	cerukoVMtuMxani	VM	<fs af='cerukoVMtuMxani,unk,,,,,,'>
+1.14	aMcanA	NN	<fs af='aMca,n,any,sg,3,,ni,ni_A'>
+1.15	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

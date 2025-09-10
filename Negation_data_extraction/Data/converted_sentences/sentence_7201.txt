@@ -1,0 +1,8 @@
+<Sentence id="7201">
+1.1	eVkkada	WQ	<fs af='eVkkada,adv,any,any,any,,0_adv,0_adv'>'>
+1.2	padiwe	VM	<fs af='padu,v,any,any,any,,we,we'>
+1.3	akkada	NST	<fs af='akkada,adv,any,any,any,,0_adv,0_adv'>
+1.4	malamUwrAlaku	NN	<fs af='malamUwraM,n,any,pl,3,,ki,ki'>
+1.5	povadaM	VM	<fs af='po,v,any,any,any,,adaM,adaM'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

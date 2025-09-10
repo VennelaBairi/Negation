@@ -1,0 +1,5 @@
+<Sentence id="4452">
+1.1	reNuka	NNP	<fs af='reNuka,n,any,sg,3,,0,0'>
+1.2	AlociMciMxi	VM	<fs af='AlociMcu,v,fn,sg,3,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

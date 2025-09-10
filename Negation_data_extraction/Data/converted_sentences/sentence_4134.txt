@@ -1,0 +1,6 @@
+<Sentence id="4134">
+1.1	vexayya	NNP	<fs af='vexayya,n,any,sg,3,,0,0'>
+1.2	rojaMwA	NN	<fs af='rojaMwA,unk,,,,,,'>
+1.3	nadicAdu	VM	<fs af='naduvu,v,m,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

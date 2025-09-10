@@ -1,0 +1,8 @@
+<Sentence id="6272">
+1.1	cariwra	NN	<fs af='cariwra,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	SrIkAkulYaM	NNP	<fs af='SrIkAkulYaM,n,any,sg,3,,0,0'>
+1.4	valeV	PSP	<fs af='valeV,avy,,,,,,'>
+1.5	krI	NN	<fs af='krI,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

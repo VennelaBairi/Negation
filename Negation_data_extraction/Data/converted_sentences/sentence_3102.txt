@@ -1,0 +1,6 @@
+<Sentence id="3102">
+1.1	paxihenumElYlu	QC	<fs af='paxihenumElYlu,unk,,,,,,'>
+1.2	nadavavalasi	VM	<fs af='nadavavalayu,v,any,any,any,,i,i'>
+1.3	vacciMxi	VAUX	<fs af='vaccu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

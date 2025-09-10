@@ -1,0 +1,8 @@
+<Sentence id="9533">
+1.1	prawivAlYlU	NN	<fs af='prawivAlYlU,unk,,,,,,'>
+1.2	Bayapadi	VM	<fs af='Bayapadu,v,any,any,any,,i,i'>
+1.3	veVnakki	NST	<fs af='veVnakki,unk,,,,,,'>
+1.4	veVnakki	RDP	<fs af='veVnakki,unk,,,,,,'>
+1.5	waggAru	VM	<fs af='waggu,v,any,pl,2,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="7827">
+1.1	ayiwe	CC	<fs af='avvu,v,any,any,any,,we,we'>
+1.2	nAgarAju	NNP	<fs af='nAgarAju,n,any,sg,3,,0,0'>
+1.3	vaxxannAdu	VM	<fs af='vaxxannAdu,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

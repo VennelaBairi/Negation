@@ -1,0 +1,9 @@
+<Sentence id="8128">
+1.1	kAbatti	CC	<fs af='avvu,v,any,any,any,,a_batti,a_batti'>
+1.2	vIti	PRP	<fs af='ixi,pn,fn,pl,3,,obl,obl'>
+1.3	kawwiriMpuku	NN	<fs af='kawwiriMpu,n,any,sg,3,,ki,ki'>
+1.4	julE	NN	<fs af='julE,unk,,,,,,'>
+1.5	neVla	NN	<fs af='neVla,n,any,sg,3,,0,0'>
+1.6	maMcixi	NN	<fs af='maMci,adj,any,any,any,,xi_adj,xi_adj'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

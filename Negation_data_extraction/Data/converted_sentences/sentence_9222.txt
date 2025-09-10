@@ -1,0 +1,6 @@
+<Sentence id="9222">
+1.1	awaniki	PRP	<fs af='awanu,pn,m,sg,3,,ki,ki'>
+1.2	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.3	weVlisiMxi	VM	<fs af='weVliyu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

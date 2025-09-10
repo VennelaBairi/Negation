@@ -1,0 +1,11 @@
+<Sentence id="4598">
+1.1	kAnI	CC	<fs af='kAnI,avy,,,,,,'>
+1.2	mana	PRP	<fs af='manaM,pn,any,pl,1,,obl,obl'>
+1.3	rARtraMlo	NN	<fs af='rARtraM,n,any,sg,3,,lo,lo'>
+1.4	3	QC	<fs af='3,num,,,,,,'>
+1.5	lakRala	QC	<fs af='lakRa,n,any,pl,3,,obl,obl'>
+1.6	tannulu	NN	<fs af='tannu,n,any,pl,3,,0,0'>
+1.7	mAwrame	PSP	<fs af='mAwrame,avy,,,,,,'>
+1.8	xoVrukuwunnAyi	VM	<fs af='xoVruku,v,n,pl,3,,wunn,wunn'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

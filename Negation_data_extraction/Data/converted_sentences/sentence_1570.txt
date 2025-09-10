@@ -1,0 +1,9 @@
+<Sentence id="1570">
+1.1	reVMdo	QO	<fs af='reVMdu,n,any,sg,3,,0,0_o'>
+1.2	bidda	NN	<fs af='bidda,n,any,sg,3,,0,0'>
+1.3	warvAwa	NST	<fs af='warvAwa,avy,,,,,,'>
+1.4	ApareRanu	NN	<fs af='ApareRanu,n,any,sg,3,,0,0'>
+1.5	ceyiMcukovadame	VM	<fs af='ceyiMcukovadame,unk,,,,,,'>
+1.6	maMcixi	NN	<fs af='maMci,adj,any,any,any,,xi_adj,xi_adj'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

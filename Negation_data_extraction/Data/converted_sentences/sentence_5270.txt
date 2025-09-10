@@ -1,0 +1,4 @@
+<Sentence id="5270">
+1.1	pagilipoyiMxi	VM	<fs af='pagilipo,v,fn,sg,3,,A,A'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

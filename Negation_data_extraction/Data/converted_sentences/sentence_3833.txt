@@ -1,0 +1,7 @@
+<Sentence id="3833">
+1.1	edicAdu	VM	<fs af='eduvu,v,m,sg,3,,A,A'>
+1.2	nene	PRP	<fs af='nenu,pn,any,sg,1,,0,0_e'>
+1.3	nAlugu	QC	<fs af='nAlugu,n,any,sg,3,,0,0'>
+1.4	aMtiMcAnu	VM	<fs af='aMtiMcu,v,any,sg,1,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

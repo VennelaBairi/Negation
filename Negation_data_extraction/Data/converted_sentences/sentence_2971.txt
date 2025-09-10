@@ -1,0 +1,17 @@
+<Sentence id="2971">
+1.1	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.2	A	DEM	<fs af='A,avy,,,,,,'>
+1.3	mAta	NN	<fs af='mAta,n,any,sg,3,,0,0'>
+1.4	vini	VM	<fs af='vinu,v,any,any,any,,i,i'>
+1.5	koVMceVM	QF	<fs af='koVMceVM,n,any,sg,3,,0,0'>
+1.6	AlociMci	VM	<fs af='AlociMcu,v,any,any,any,,i,i'>
+1.7	bApU	NNP	<fs af='bApu,n,any,sg,3,,0,0_V'>
+1.8	ilA	RB	<fs af='ilA,avy,,,,,,'>'>
+1.9	annAru	VM	<fs af='anu,v,any,pl,2,,A,A'>
+1.10	,	SYM	<fs af=',,punc,,,,,,'>
+1.11	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.12	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.13	oVMtarivANNi	NN	<fs af='oVMtarivANNi,unk,,,,,,'>
+1.14	kAxu	VM	<fs af='avvu,v,fn,sg,3,,a,a'>
+1.15	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

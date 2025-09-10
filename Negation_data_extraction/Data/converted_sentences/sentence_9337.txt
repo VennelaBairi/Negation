@@ -1,0 +1,12 @@
+<Sentence id="9337">
+1.1	proVxxukuMkadaM	VM	<fs af='proVxxukuMku,v,any,any,any,,adaM,adaM'>
+1.2	wote	PSP	<fs af='wota,n,any,sg,3,,0,0_e'>
+1.3	koVMceVM	QF	<fs af='koVMceVM,n,any,sg,3,,0,0'>
+1.4	kaxali	VM	<fs af='kaxali,unk,,,,,,'>
+1.5	paxmAsanaM	NN	<fs af='paxmAsanaM,n,any,sg,3,,0,0'>
+1.6	vesi	VM	<fs af='veVyyi,v,any,any,any,,i,i'>
+1.7	prANAyAmaM	NN	<fs af='prANAyAmaM,n,any,sg,3,,0,0'>
+1.8	moVxalu	NN	<fs af='moVxalu,n,any,sg,3,,0,0'>
+1.9	peVdawAdu	VM	<fs af='peVttu,v,m,sg,3,,wA,wA'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

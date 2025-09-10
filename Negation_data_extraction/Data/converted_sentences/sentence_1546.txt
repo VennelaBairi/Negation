@@ -1,0 +1,9 @@
+<Sentence id="1546">
+1.1	Barwa	NN	<fs af='Barwa,n,any,sg,3,,0,0'>
+1.2	oVppukoVMte	VM	<fs af='oVppukoVMte,unk,,,,,,'>
+1.3	niroX	NN	<fs af='niroX,n,any,sg,3,,0,0'>
+1.4	_	SYM	<fs af='<'>
+1.5	lu	RP	<fs af='lu,avy,,,,,,'>
+1.6	vAdoVccu	VM	<fs af='vAdu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

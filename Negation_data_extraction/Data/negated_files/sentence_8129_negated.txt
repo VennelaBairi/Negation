@@ -1,0 +1,8 @@
+<Sentence id="8129">
+1.1	kawwiriMpu	NN	<fs af='kawwiriMpu,n,any,sg,3,,0,0'>
+1.2	muMxu	NST	<fs af='muMxu,adv,any,any,any,,0_adv,0_adv'>
+1.3	goVrreVlanu	NN	<fs af='goVrreV,n,any,pl,3,,ni,ni'>
+1.4	bAgA	RB	<fs af='bAgA,avy,,,,,,'>
+1.5	kadagAli	VM	<fs af='kadugu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

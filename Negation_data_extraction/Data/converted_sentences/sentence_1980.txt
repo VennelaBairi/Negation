@@ -1,0 +1,11 @@
+<Sentence id="1980">
+1.1	I	DEM	<fs af='I,avy,,,,,,'>
+1.2	rojaMwA	NN	<fs af='rojaMwA,unk,,,,,,'>
+1.3	AlociMcukoVni	VM	<fs af='AlociMcukoVni,unk,,,,,,'>
+1.4	repu	NN	<fs af='repu,v,any,sg,2,,AjFArWa,AjFArWa'>'>
+1.5	poVxxuna	NST	<fs af='poVxxu,n,any,sg,3,,na,na'>
+1.6	ceVppu	VM	<fs af='ceVppu,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.7	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.8	annAdu	VM	<fs af='anu,v,m,sg,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

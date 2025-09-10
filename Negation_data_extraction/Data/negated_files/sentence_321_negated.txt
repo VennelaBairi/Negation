@@ -1,0 +1,6 @@
+<Sentence id="321">
+1.1	waginaMwa	VM	<fs af='wagu,v,any,any,any,,ani_aMwa,ani_aMwa'>
+1.2	wIrika	NN	<fs af='wIrika,n,any,sg,3,,0,0'>
+1.3	uMdAli	VM	<fs af='uMdu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

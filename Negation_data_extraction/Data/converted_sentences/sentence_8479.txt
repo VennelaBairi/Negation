@@ -1,0 +1,14 @@
+<Sentence id="8479">
+1.1	jUlU	NN	<fs af='jUlu,n,any,sg,3,,0_le,0_le'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	nikkina	VM	<fs af='nikku,v,any,any,any,,ina,ina'>
+1.4	ceVvulU	NN	<fs af='ceVvi,n,any,pl,3,,0,0_V'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	sagaM	QF	<fs af='sagaM,n,any,sg,3,,0,0'>
+1.7	kanabaduwunna	VM	<fs af='kanabadu,v,any,any,any,,wunna,wunna'>
+1.8	wiragali	NN	<fs af='wiragali,n,any,sg,3,,0,0'>
+1.9	rAlYlalA	JJ	<fs af='rAyi,n,any,pl,3,,lA,lA'>
+1.10	palYla	NN	<fs af='padi,n,any,pl,3,,obl,obl'>
+1.11	jaMta	NN	<fs af='jaMta,n,any,sg,3,,0,0'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

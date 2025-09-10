@@ -1,0 +1,7 @@
+<Sentence id="5258">
+1.1	ravi	NNP	<fs af='ravi,n,any,sg,3,,0,0'>
+1.2	sujAwalaku	NNP	<fs af='sujAwa,n,any,pl,3,,ki,ki'>
+1.3	rakarakAla	JJ	<fs af='rakarakAlu,n,any,sg,3,,obl,obl'>
+1.4	boVmmalu	NN	<fs af='boVmma,n,any,pl,3,,0,0'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

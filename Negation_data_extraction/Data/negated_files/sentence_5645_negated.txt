@@ -1,0 +1,6 @@
+<Sentence id="5645">
+1.1	kaMti	NN	<fs af='kannu,n,any,sg,3,,obl,obl'>
+1.2	jabbulu	NN	<fs af='jabbu,n,any,pl,3,,0,0'>
+1.3	rAvu	VM	<fs af='vaccu,v,any,sg,2,,wA,wA'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

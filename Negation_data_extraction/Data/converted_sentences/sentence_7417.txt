@@ -1,0 +1,6 @@
+<Sentence id="7417">
+1.1	gariteV	NN	<fs af='gariteV,n,any,sg,3,,0,0'>
+1.2	pattina	VM	<fs af='pattu,v,any,any,any,,ina,ina'>
+1.3	AdavAlYlunnAru	VM	<fs af='AdavAlYlunnAru,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

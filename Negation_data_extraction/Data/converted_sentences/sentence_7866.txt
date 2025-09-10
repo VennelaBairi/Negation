@@ -1,0 +1,5 @@
+<Sentence id="7866">
+1.1	kalisi	VM	<fs af='kaluvu,v,any,any,any,,i,i'>
+1.2	wirigevAru	VM	<fs af='wirugu,v,any,any,any,,e_vAru,e_vAru'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

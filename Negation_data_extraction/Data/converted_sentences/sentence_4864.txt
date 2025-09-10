@@ -1,0 +1,8 @@
+<Sentence id="4864">
+1.1	nItilo	NN	<fs af='nIru,n,any,sg,3,,lo,lo'>
+1.2	bAgA	INTF	<fs af='bAgA,avy,,,,,,'>
+1.3	peda	NN	<fs af='peda,n,any,sg,3,,0,0'>
+1.4	veswe	VM	<fs af='veVyyi,v,any,any,any,,we,we'>
+1.5	maMciMxi	NN	<fs af='maMciMxi,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

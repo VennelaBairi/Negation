@@ -1,0 +1,9 @@
+<Sentence id="1592">
+1.1	ayiwe	CC	<fs af='avvu,v,any,any,any,,we,we'>
+1.2	mana	PRP	<fs af='manaM,pn,any,pl,1,,obl,obl'>
+1.3	AdavAlYleVMwo	NN	<fs af='AdavAlYleVMwo,unk,,,,,,'>
+1.4	maMxiki	CL	<fs af='maMxi,n,any,sg,3,,ki,ki'>
+1.5	caxuvu	NN	<fs af='caxuvu,n,any,sg,3,,0,0'>
+1.6	rAxu	VM	<fs af='vaccu,v,fn,sg,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

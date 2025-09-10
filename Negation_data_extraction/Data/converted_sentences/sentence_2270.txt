@@ -1,0 +1,8 @@
+<Sentence id="2270">
+1.1	wiMdi	NN	<fs af='wiMdi,n,any,sg,3,,0,0'>
+1.2	winemuMxu	VM	<fs af='winu,v,any,any,any,,e_muMxu,e_muMxu'>
+1.3	cewulu	NN	<fs af='ceyi,n,any,pl,3,,0,0'>
+1.4	bAgA	RB	<fs af='bAgA,avy,,,,,,'>
+1.5	kadugukovAli	VM	<fs af='kadugukovAli,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="5862">
+1.1	nAku	PRP	<fs af='nenu,pn,any,sg,1,,ki,ki'>
+1.2	BayaMgA	RB	<fs af='BayaM,n,any,sg,3,,gA,gA'>
+1.3	uMxi	VM	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

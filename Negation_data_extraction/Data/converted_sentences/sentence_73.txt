@@ -1,0 +1,6 @@
+<Sentence id="73">
+1.1	nAku	PRP	<fs af='nenu,pn,any,sg,1,,ki,ki'>
+1.2	vayasu	NN	<fs af='vayasu,n,any,sg,3,,0,0'>
+1.3	rAsAgiMxi	VM	<fs af='rAsAgu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

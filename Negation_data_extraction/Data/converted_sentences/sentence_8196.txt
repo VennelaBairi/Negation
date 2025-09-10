@@ -1,0 +1,9 @@
+<Sentence id="8196">
+1.1	puttina	VM	<fs af='puttu,v,any,any,any,,ina,ina'>
+1.2	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.3	vArAla	NN	<fs af='vArA,n,any,pl,3,,obl,obl'>
+1.4	nuMci	PSP	<fs af='nuMci,avy,,,,,,'>
+1.5	xAnA	NN	<fs af='xAnA,unk,,,,,,'>
+1.6	peVttAli	VM	<fs af='peVttu,v,any,any,any,,Ali,Ali'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

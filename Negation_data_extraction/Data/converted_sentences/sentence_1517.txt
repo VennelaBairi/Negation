@@ -1,0 +1,9 @@
+<Sentence id="1517">
+1.1	kamala	NNP	<fs af='kamala,n,any,sg,3,,0,0'>
+1.2	'	SYM	<fs af=',punc,,,,,,'>
+1.3	mAlA_di	NNP	<fs af='mAlA_di,,,,,,,'>
+1.4	'	SYM	<fs af=',punc,,,,,,'>
+1.5	mAwralu	NN	<fs af='mAwra,n,any,pl,3,,0,0'>
+1.6	vAduwoMxi	VM	<fs af='vAdu,v,fn,sg,3,,wunn,wunn'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

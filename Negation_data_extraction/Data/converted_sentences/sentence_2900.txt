@@ -1,0 +1,11 @@
+<Sentence id="2900">
+1.1	kAnI	CC	<fs af='kAnI,avy,,,,,,'>
+1.2	A	DEM	<fs af='A,avy,,,,,,'>
+1.3	mAta	NN	<fs af='mAta,n,any,sg,3,,0,0'>
+1.4	pEki	NST	<fs af='pEki,avy,,,,,,'>
+1.5	ceVppadAniki	VM	<fs af='ceVppadaM,n,any,sg,3,,ki,ki'>
+1.6	eVvarikI	WQ	<fs af='eVvaru,pn,mf,pl,3,,ki,ki_V'>
+1.7	XEryaM	NN	<fs af='XEryaM,n,any,sg,3,,0,0'>
+1.8	lekapoyiMxi	VM	<fs af='lekapo,v,fn,sg,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,4 @@
+<Sentence id="7007">
+1.1	cinnavAdu	NN	<fs af='cinnavAdu,n,any,sg,3,,0,0'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

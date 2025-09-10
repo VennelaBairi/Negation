@@ -1,0 +1,11 @@
+<Sentence id="7064">
+1.1	ilA	RB	<fs af='ilA,avy,,,,,,'>'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	janABA	NN	<fs af='janABA,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	peVrigipovadAniki	VM	<fs af='peVrigipovadAniki,unk,,,,,,'>
+1.6	cAlA	QF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.7	kAraNAlu	NN	<fs af='kAraNaM,n,any,pl,3,,0,0'>
+1.8	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

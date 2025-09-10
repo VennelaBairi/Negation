@@ -1,0 +1,15 @@
+<Sentence id="3532">
+1.1	oVkaroju	NN	<fs af='oVkaroju,n,any,sg,3,,0,0'>
+1.2	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.3	A	DEM	<fs af='A,avy,,,,,,'>
+1.4	Aspawri	NN	<fs af='Aspawri,n,any,sg,3,,0,0'>
+1.5	AvaraNalo	NN	<fs af='AvaraNa,n,any,sg,3,,lo,lo'>
+1.6	unna	VM	<fs af='uMdu,v,any,any,any,,ina,ina'>
+1.7	wotalo	NN	<fs af='wota,n,any,sg,3,,lo,lo'>
+1.8	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.9	mAmidiceVttu	NN	<fs af='mAmidiceVttu,n,any,sg,3,,0,0'>
+1.10	nIdalo	NN	<fs af='nIda,n,any,sg,3,,lo,lo'>
+1.11	kUrcuni	VM	<fs af='kUrco,v,any,any,any,,i,i'>
+1.12	unnAnu	VAUX	<fs af='uMdu,v,any,sg,1,,A,A'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="3376">
+1.1	somulU	NNP	<fs af='somu,n,any,pl,3,,0,0_V'>
+1.2	kanakaM	NNP	<fs af='kanakaM,n,any,sg,3,,0,0'>
+1.3	pAdigexeVnu	NN	<fs af='pAdigexeV,n,any,sg,3,,ni,ni'>
+1.4	koVnAlani	VM	<fs af='koVnu,v,any,any,any,,Ali_ani,Ali_ani'>
+1.5	AlociMcAru	VM	<fs af='AlociMcu,v,any,pl,2,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

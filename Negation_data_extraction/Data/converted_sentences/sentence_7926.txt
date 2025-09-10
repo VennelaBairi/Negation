@@ -1,0 +1,6 @@
+<Sentence id="7926">
+1.1	jAnaki	NNP	<fs af='jAna,n,any,sg,3,,ki,ki'>
+1.2	kanapadakuMdA	VM	<fs af='kanapadu,v,any,any,any,,akuMdA,akuMdA'>
+1.3	poyiMxi	VAUX	<fs af='po,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,11 @@
+<Sentence id="8993">
+1.1	jaMwuvula	NN	<fs af='jaMwuvu,n,any,pl,3,,obl,obl'>
+1.2	goVMwu	NN	<fs af='goVMwu,n,any,sg,3,,0,0'>
+1.3	bilYAlu	NN	<fs af='bilYAlu,unk,,,,,,'>
+1.4	kaTinamEna	JJ	<fs af='kaTina,adj,any,any,any,,xEna_na_adj,xEna_na_adj'>
+1.5	Xvanini	NN	<fs af='Xvani,n,any,sg,3,,ni,ni'>
+1.6	puttiMceMxuku	VM	<fs af='puttiMcu,v,any,any,any,,e_eMxuku,e_eMxuku'>
+1.7	paniki	NN	<fs af='pani,n,any,sg,3,,ki,ki'>
+1.8	vaswAyi	VM	<fs af='vaccu,v,n,pl,3,,wA,wA'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

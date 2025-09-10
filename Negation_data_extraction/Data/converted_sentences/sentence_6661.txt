@@ -1,0 +1,9 @@
+<Sentence id="6661">
+1.1	eVmukalu	NN	<fs af='eVmuka,n,any,pl,3,,0,0'>
+1.2	viriginappudu	VM	<fs af='viriginappudu,unk,,,,,,'>
+1.3	plAstaru	NN	<fs af='plAstar,n,any,sg,3,,0,0'>
+1.4	veyatame	VM	<fs af='veyataM,n,any,sg,3,,0,0_e'>
+1.5	sarEna	JJ	<fs af='sarEna,n,any,sg,3,,0,0'>'>
+1.6	cikiwsA	NN	<fs af='cikiwsa,n,any,sg,3,,0,0_A'>
+1.7	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

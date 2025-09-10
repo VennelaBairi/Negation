@@ -1,0 +1,9 @@
+<Sentence id="3020">
+1.1	vAdu	PRP	<fs af='vAdu,pn,m,sg,3,,0,0'>
+1.2	vaccinaxemo	VM	<fs af='vaccinaxemo,unk,,,,,,'>
+1.3	xoVMgawanaM	NN	<fs af='xoVMgawanaM,n,any,sg,3,,0,0'>
+1.4	cesi	VM	<fs af='ceVyyi,v,any,any,any,,i,i'>
+1.5	exo	WQ	<fs af='exi,pn,fn,sg,3,,0,0_o'>
+1.6	bAvukuMxAmani	VM	<fs af='bAvukuMxAmani,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,20 @@
+<Sentence id="6712">
+1.1	plAstar	NN	<fs af='plAstar,n,any,sg,3,,0,0'>
+1.2	bAgA	INTF	<fs af='bAgA,avy,,,,,,'>
+1.3	ArevarakU	VM	<fs af='ArevarakU,unk,,,,,,'>
+1.4	cewwogAnI	NN	<fs af='cewwogAnI,unk,,,,,,'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	aracewwokAnI	NN	<fs af='aracewwokAnI,unk,,,,,,'>
+1.7	e	WQ	<fs af='e,avy,,,,,,'>
+1.8	panulU	NN	<fs af='pani,n,any,pl,3,,0,0_V'>
+1.9	ceyavaxxu	VM	<fs af='ceVyyi,v,any,any,any,,a_vaxxu,a_vaxxu'>
+1.10	,	SYM	<fs af=',,punc,,,,,,'>
+1.11	kaxapavaxXu	VM	<fs af='kaxapavaxXu,unk,,,,,,'>
+1.12	,	SYM	<fs af=',,punc,,,,,,'>
+1.13	ilA	RB	<fs af='ilA,avy,,,,,,'>'>
+1.14	kaxapakuMdA	VM	<fs af='kaxapakuMdA,unk,,,,,,'>
+1.15	uMcakapowe	VM	<fs af='uMcu,v,any,any,any,,akapowe,akapowe'>
+1.16	plAstar	NN	<fs af='plAstar,n,any,sg,3,,0,0'>
+1.17	virigipowuMxi	VM	<fs af='virigipo,v,fn,sg,3,,wA,wA'>
+1.18	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

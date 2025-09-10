@@ -1,0 +1,5 @@
+<Sentence id="9739">
+1.1	vAdu	PRP	<fs af='vAdu,pn,m,sg,3,,0,0'>
+1.2	viSvasiswAdu	VM	<fs af='viSvasiMcu,v,m,sg,3,,wA,wA'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

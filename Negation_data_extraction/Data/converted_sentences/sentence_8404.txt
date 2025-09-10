@@ -1,0 +1,13 @@
+<Sentence id="8404">
+1.1	SAwavAhana	NNP	<fs af='SAwavAhana,n,any,sg,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	pallava	NNP	<fs af='pallavaM,n,any,sg,3,,obl,obl'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	cAlYukya	NNP	<fs af='cAlYukyudu,n,any,sg,3,,obl,obl'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	colYula	NNP	<fs af='colYudu,n,any,pl,3,,obl,obl'>
+1.8	kAlaMna	NN	<fs af='kAlaMna,unk,,,,,,'>
+1.9	prasixXi	NN	<fs af='prasixXi,n,any,sg,3,,0,0'>
+1.10	ceVMxinaxi	VM	<fs af='ceVMxu,v,any,any,any,,ina_axi,ina_axi'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

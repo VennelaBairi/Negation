@@ -1,0 +1,11 @@
+<Sentence id="2899">
+1.1	puswakamu	NN	<fs af='puswakaM,n,any,sg,3,,0,0'>
+1.2	repu	NN	<fs af='repu,v,any,sg,2,,AjFArWa,AjFArWa'>'>
+1.3	eVlAgU	WQ	<fs af='eVlAgU,unk,,,,,,'>
+1.4	vaswuMxi	VM	<fs af='vaccu,v,fn,sg,3,,wA,wA'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	ani	UT	<fs af='ani,avy,,,,,,'>
+1.7	aMxarU	PRP	<fs af='aMxaru,pn,mf,pl,3,,0,0_V'>
+1.8	anukuMtunnAru	VM	<fs af='anukuMtunnAru,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

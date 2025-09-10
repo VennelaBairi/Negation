@@ -1,0 +1,9 @@
+<Sentence id="8799">
+1.1	nA	PRP	<fs af='nenu,pn,any,sg,1,,obl,obl'>
+1.2	xaggara	NST	<fs af='xaggara,adv,any,any,any,,0_adv,0_adv'>
+1.3	prAkqwa	NNP	<fs af='prAkqwaM,n,any,sg,3,,obl,obl'>
+1.4	BARala	NN	<fs af='BARa,n,any,pl,3,,obl,obl'>
+1.5	dikRanarI	NN	<fs af='dikRanarI,unk,,,,,,'>
+1.6	uMxi	VM	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

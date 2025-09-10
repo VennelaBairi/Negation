@@ -1,0 +1,9 @@
+<Sentence id="58">
+1.1	iMwalo	PRP	<fs af='iMwa,pn,any,sg,3,,lo,lo'>
+1.2	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.3	wammudiki	NN	<fs af='wammudu,n,any,sg,3,,ki,ki'>
+1.4	Aro	QO	<fs af='Aru,n,any,sg,3,,0,0_o'>
+1.5	edu	NN	<fs af='edu,n,any,sg,3,,0,0'>
+1.6	vacciMxi	VM	<fs af='vaccu,v,fn,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

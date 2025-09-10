@@ -1,0 +1,8 @@
+<Sentence id="2264">
+1.1	cewulaku	NN	<fs af='ceyi,n,any,pl,3,,ki,ki'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	goti	NN	<fs af='godu,n,any,sg,3,,obl,obl'>
+1.4	saMxulaku	NN	<fs af='saMxu,n,any,pl,3,,ki,ki'>
+1.5	aMtukoVMtAyi	VM	<fs af='aMtukoVMtAyi,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

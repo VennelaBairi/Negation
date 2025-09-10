@@ -1,0 +1,9 @@
+<Sentence id="437">
+1.1	gaMgulu	NNP	<fs af='gaMgulu,n,any,sg,3,,0,0'>
+1.2	gaxilo	NN	<fs af='gaxi,n,any,sg,3,,lo,lo'>
+1.3	o	JJ	<fs af='o,avy,,,,,,'>
+1.4	mUlana	NN	<fs af='mUla,n,any,sg,3,,na,na'>
+1.5	kUconi	VM	<fs af='kUconi,unk,,,,,,'>
+1.6	unnAdu	VAUX	<fs af='uMdu,v,m,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

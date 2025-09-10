@@ -1,0 +1,4 @@
+<Sentence id="2226">
+1.1	lexu	VM	<fs af='gala,v,fn,sg,3,,a,a'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

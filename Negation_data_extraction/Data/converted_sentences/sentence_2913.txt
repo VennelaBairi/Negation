@@ -1,0 +1,6 @@
+<Sentence id="2913">
+1.1	vajraM	NN	<fs af='vajraM,n,any,sg,3,,0,0'>
+1.2	kaMteV	PSP	<fs af='kaMteV,avy,,,,,,'>'>
+1.3	kaTinamEnaxi	NN	<fs af='kaTina,adj,any,any,any,,xEnaxi_na_adj,xEnaxi_na_adj'>'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

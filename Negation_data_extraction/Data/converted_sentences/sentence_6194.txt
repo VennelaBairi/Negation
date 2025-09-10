@@ -1,0 +1,16 @@
+<Sentence id="6194">
+1.1	koVnni	QF	<fs af='koVnni,pn,any,pl,3,,0,0'>
+1.2	saMxarBAlalo	NN	<fs af='saMxarBaM,n,any,pl,3,,lo,lo'>
+1.3	vijayavAda	NNP	<fs af='vijayavAda,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	rAjamaMdri	NNP	<fs af='rAjamaMdri,n,any,sg,3,,0,0'>
+1.6	vaMti	JJ	<fs af='vaMti,adj,any,any,any,,0_adj,0_adj'>
+1.7	prAMwAlalo	NN	<fs af='prAMwaM,n,any,pl,3,,lo,lo'>
+1.8	InAdu	NN	<fs af='InAdu,n,any,sg,3,,0,0'>
+1.9	50	QC	<fs af='50,num,,,,,,'>
+1.10	uRNograwa	NN	<fs af='uRNograwa,n,any,sg,3,,0,0'>
+1.11	namoxu	NN	<fs af='namoxu,n,any,sg,3,,0,0'>
+1.12	avuwunnatlu	VM	<fs af='avvu,v,any,any,any,,wunna_atlu,wunna_atlu'>
+1.13	weVluswoMxi	VM	<fs af='weVluswoMxi,unk,,,,,,'>
+1.14	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,10 @@
+<Sentence id="6486">
+1.1	rAwraMwA	NN	<fs af='rAwraMwA,unk,,,,,,'>
+1.2	oVkka	JJ	<fs af='oVkka,avy,,,,,,'>
+1.3	kRaNaM	NN	<fs af='kRaNaM,n,any,sg,3,,0,0'>
+1.4	kaMti	NN	<fs af='kannu,n,any,sg,3,,obl,obl'>
+1.5	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.6	kunuku	NN	<fs af='kunuku,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.7	lexu	VM	<fs af='gala,v,fn,sg,3,,a,a'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

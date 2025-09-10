@@ -1,0 +1,11 @@
+<Sentence id="6052">
+1.1	koswA	NNP	<fs af='koswA,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	SrIkAkulYaM	NNP	<fs af='SrIkAkulYaM,n,any,sg,3,,0,0'>
+1.4	nuMdi	PSP	<fs af='nuMdi,avy,,,,,,'>
+1.5	neVllUru	NNP	<fs af='neVllUru,n,any,sg,3,,0,0'>
+1.6	-	SYM	<fs af='<'>
+1.7	9	QC	<fs af='9,num,,,,,,'>
+1.8	jillAlu	NN	<fs af='jillA,n,any,pl,3,,0,0'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

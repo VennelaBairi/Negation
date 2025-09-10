@@ -1,0 +1,6 @@
+<Sentence id="7689">
+1.1	manasulone	NN	<fs af='manasu,n,any,sg,3,,lo,lo_e'>
+1.2	ammanu	NN	<fs af='amma,n,any,sg,3,,ni,ni'>
+1.3	wittukunnAnu	VM	<fs af='wittukunnAnu,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

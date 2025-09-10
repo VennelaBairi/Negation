@@ -1,0 +1,7 @@
+<Sentence id="8450">
+1.1	1892	QC	<fs af='1892,num,,,,,,'>
+1.2	lo	PSP	<fs af='lo,avy,,,,,,'>
+1.3	erpadina	VM	<fs af='erpadu,v,any,any,any,,ina,ina'>
+1.4	jillA	NN	<fs af='jillu,n,any,sg,3,,0,0_A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

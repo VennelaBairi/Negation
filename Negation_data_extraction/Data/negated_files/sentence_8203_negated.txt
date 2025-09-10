@@ -1,0 +1,9 @@
+<Sentence id="8203">
+1.1	mUdu	QC	<fs af='mUdu,n,any,sg,3,,0,0'>
+1.2	mAsAlu	NN	<fs af='mAsaM,n,any,pl,3,,0,0'>
+1.3	xAkA	PSP	<fs af='xAka,n,any,sg,3,,0,0_A'>'>
+1.4	pillalanu	NN	<fs af='pilla,n,any,pl,3,,ni,ni'>
+1.5	bAgA	RB	<fs af='bAgA,avy,,,,,,'>
+1.6	peVMcAli	VM	<fs af='peVMcu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

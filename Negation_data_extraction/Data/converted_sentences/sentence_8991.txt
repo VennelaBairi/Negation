@@ -1,0 +1,7 @@
+<Sentence id="8991">
+1.1	paSuvulu	NN	<fs af='paSuvu,n,any,pl,3,,0,0'>
+1.2	manaM	PRP	<fs af='manaM,pn,any,pl,1,,0,0'>
+1.3	ucCariMcinatlu	VM	<fs af='ucCariMcinatlu,unk,,,,,,'>
+1.4	ucCariMcalevu	VM	<fs af='ucCariMcalevu,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

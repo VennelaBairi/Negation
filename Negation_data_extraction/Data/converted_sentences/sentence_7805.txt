@@ -1,0 +1,8 @@
+<Sentence id="7805">
+1.1	gyArejI	NN	<fs af='gyArejI,unk,,,,,,'>
+1.2	aMte	UT	<fs af='aMte,avy,,,,,,'>
+1.3	kAru	NN	<fs af='kAru,n,any,sg,3,,0,0'>
+1.4	peVttukoVne	VM	<fs af='peVttukoVne,unk,,,,,,'>
+1.5	gaxi	NN	<fs af='gaxi,n,any,sg,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

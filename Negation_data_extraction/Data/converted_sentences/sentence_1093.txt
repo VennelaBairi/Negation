@@ -1,0 +1,6 @@
+<Sentence id="1093">
+1.1	gAdixa	NN	<fs af='gAdixa,n,any,sg,3,,0,0'>
+1.2	poyi	VM	<fs af='po,v,any,any,any,,i,i'>
+1.3	meka	NN	<fs af='meka,n,any,sg,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

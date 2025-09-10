@@ -1,0 +1,7 @@
+<Sentence id="4439">
+1.1	naga	NN	<fs af='naga,n,any,sg,3,,0,0'>
+1.2	poyinatlu	VM	<fs af='po,v,any,any,any,,ina_atlu,ina_atlu'>
+1.3	peparlo	NN	<fs af='pepar,n,any,sg,3,,lo,lo'>
+1.4	veyiMcAdu	VM	<fs af='veyiMcu,v,m,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

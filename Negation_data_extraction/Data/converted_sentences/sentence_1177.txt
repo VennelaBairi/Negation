@@ -1,0 +1,6 @@
+<Sentence id="1177">
+1.1	poVMgu	NN	<fs af='poVMgu,n,any,sg,3,,0,0'>
+1.2	leka	CC	<fs af='gala,v,any,any,any,,aka,aka'>
+1.3	wattu	NN	<fs af='wattu,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

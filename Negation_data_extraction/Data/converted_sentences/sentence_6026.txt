@@ -1,0 +1,9 @@
+<Sentence id="6026">
+1.1	ippatikEnA	NST	<fs af='ippatikEnA,unk,,,,,,'>
+1.2	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.3	boVmma	NN	<fs af='boVmma,n,any,sg,3,,0,0'>
+1.4	ane	UT	<fs af='ane,avy,,,,,,'>
+1.5	nammakaM	NN	<fs af='nammakaM,n,any,sg,3,,0,0'>
+1.6	kaligiMxA	VM	<fs af='kalugu,v,fn,sg,3,,A,A_A'>
+1.7	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

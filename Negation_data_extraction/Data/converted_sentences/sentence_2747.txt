@@ -1,0 +1,5 @@
+<Sentence id="2747">
+1.1	pAdigattA	NNP	<fs af='pAdigattA,unk,,,,,,'>
+1.2	ayyiMxi	VM	<fs af='avvu,v,fn,sg,3,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

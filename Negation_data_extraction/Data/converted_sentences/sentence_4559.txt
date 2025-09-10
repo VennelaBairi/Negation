@@ -1,0 +1,7 @@
+<Sentence id="4559">
+1.1	Ewe	CC	<fs af='avvu,v,any,any,any,,we,we'>
+1.2	paxma	NNP	<fs af='paxma,n,any,sg,3,,0,0'>
+1.3	AmeVnu	PRP	<fs af='AmeV,pn,f,sg,3,,ni,ni'>
+1.4	gurwupattalexu	VM	<fs af='gurwupattu,v,any,any,any,,a_lexu,a_lexu'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

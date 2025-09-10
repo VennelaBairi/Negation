@@ -1,0 +1,10 @@
+<Sentence id="3526">
+1.1	xoVMgawanaM	NN	<fs af='xoVMgawanaM,n,any,sg,3,,0,0'>
+1.2	cese	VM	<fs af='ceVyyi,v,any,any,any,,e,e'>
+1.3	awadu	PRP	<fs af='awadu,unk,,,,,,'>
+1.4	30	QC	<fs af='30,num,,,,,,'>
+1.5	saMvawsarAlu	NN	<fs af='saMvawsaraM,n,any,pl,3,,0,0'>
+1.6	SikRanayiwe	NN	<fs af='SikRanayiwe,unk,,,,,,'>
+1.7	anuBaviMcAdu	VM	<fs af='anuBaviMcu,v,m,sg,3,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

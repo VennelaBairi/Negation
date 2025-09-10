@@ -1,0 +1,5 @@
+<Sentence id="6136">
+1.1	3	QC	<fs af='3,num,,,,,,'>
+1.2	SAwaM	NN	<fs af='SAwaM,n,any,sg,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

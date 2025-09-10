@@ -1,0 +1,11 @@
+<Sentence id="2497">
+1.1	viwwana	<'>	
+1.2	SuxXi	NN	<fs af='SuxXi,n,any,sg,3,,0,0'>
+1.3	:	SYM	<fs af=':,punc,,,,,,'>
+1.4	viwwanaM	NN	<fs af='viwwanaM,n,any,sg,3,,0,0'>
+1.5	vesemuMxu	NST	<fs af='veVyyi,v,any,any,any,,e_muMxu,e_muMxu'>
+1.6	viwwanAlanu	NN	<fs af='viwwanaM,n,any,pl,3,,ni,ni'>
+1.7	SuxXi	NN	<fs af='SuxXi,n,any,sg,3,,0,0'>
+1.8	ceyAli	VM	<fs af='ceVyyi,v,any,any,any,,Ali,Ali'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

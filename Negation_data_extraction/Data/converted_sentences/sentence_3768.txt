@@ -1,0 +1,10 @@
+<Sentence id="3768">
+1.1	iMkA	INTF	<fs af='iMkA,avy,,,,,,'>
+1.2	2	QC	<fs af='2,num,,,,,,'>
+1.3	rU	NN	<fs af='rU,avy,,,,,,'>
+1.4	75	QC	<fs af='75,num,,,,,,'>
+1.5	pEsalu	NN	<fs af='pEsa,n,any,pl,3,,0,0'>
+1.6	wakkuvayiMxi	VM	<fs af='wakkuvavvu,v,fn,sg,3,,A,A'>
+1.7	muppEki	QC	<fs af='muppEki,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

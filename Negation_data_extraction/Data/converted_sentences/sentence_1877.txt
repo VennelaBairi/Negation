@@ -1,0 +1,12 @@
+<Sentence id="1877">
+1.1	ika	RP	<fs af='ika,avy,,,,,,'>
+1.2	A	DEM	<fs af='A,avy,,,,,,'>
+1.3	goVdava	NN	<fs af='goVdava,n,any,sg,3,,0,0'>
+1.4	BariMcaleka	VM	<fs af='BariMcagala,v,any,any,any,,aka,aka'>
+1.5	vAlYlu	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0'>
+1.6	4	QC	<fs af='4,num,,,,,,'>
+1.7	_	SYM	<fs af='<'>
+1.8	50	QC	<fs af='50,num,,,,,,'>
+1.9	icceSAru	VM	<fs af='icceVyyi,v,any,pl,2,,A,A'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

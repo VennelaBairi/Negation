@@ -1,0 +1,11 @@
+<Sentence id="5153">
+1.1	axIgAka	PRP	<fs af='axIgAka,n,any,sg,3,,0,0'>'>
+1.2	korukunnappudu	VM	<fs af='korukunnappudu,unk,,,,,,'>
+1.3	mAwrame	PSP	<fs af='mAwrame,avy,,,,,,'>
+1.4	pillalanu	NN	<fs af='pilla,n,any,pl,3,,ni,ni'>
+1.5	kanadaM	VM	<fs af='kanu,v,any,any,any,,adaM,adaM'>
+1.6	vAlYlaki	PRP	<fs af='vAlYlu,pn,mf,pl,3,,ki,ki'>
+1.7	mariMwa	QF	<fs af='mariMwa,n,any,sg,3,,0,0'>
+1.8	weVlusu	VM	<fs af='weVlusu,avy,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

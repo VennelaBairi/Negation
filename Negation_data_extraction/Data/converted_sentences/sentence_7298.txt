@@ -1,0 +1,5 @@
+<Sentence id="7298">
+1.1	AmeV	PRP	<fs af='AmeV,pn,f,sg,3,,0,0'>
+1.2	caccipoyiMxi	VM	<fs af='caccipo,v,fn,sg,3,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

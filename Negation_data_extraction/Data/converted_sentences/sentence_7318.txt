@@ -1,0 +1,7 @@
+<Sentence id="7318">
+1.1	vAdiki	PRP	<fs af='vAdu,pn,m,sg,3,,ki,ki'>
+1.2	rojaMwA	NN	<fs af='rojaMwA,unk,,,,,,'>
+1.3	cAkirIwone	NN	<fs af='cAkirIwone,unk,,,,,,'>
+1.4	saripoyexi	VM	<fs af='saripo,v,any,any,any,,e_axi,e_axi'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

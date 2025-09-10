@@ -1,0 +1,3 @@
+<Sentence id="7480">
+1.1	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

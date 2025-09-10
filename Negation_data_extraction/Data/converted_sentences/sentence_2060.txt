@@ -1,0 +1,8 @@
+<Sentence id="2060">
+1.1	vAtini	PRP	<fs af='axi,pn,fn,pl,3,,ni,ni'>
+1.2	manaku	PRP	<fs af='manaM,pn,any,pl,1,,ki,ki'>
+1.3	kAvalasina	VM	<fs af='kAvalayu,v,any,any,any,,ina,ina'>
+1.4	sEjuku	NN	<fs af='sEju,n,any,sg,3,,ki,ki'>
+1.5	wuMcukovAli	VM	<fs af='wuMcukovAli,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

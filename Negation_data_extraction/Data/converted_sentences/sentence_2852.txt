@@ -1,0 +1,9 @@
+<Sentence id="2852">
+1.1	gAMxIjI	NNP	<fs af='gAMxIjI,unk,,,,,,'>
+1.2	wanaxEna	NN	<fs af='wanaxi,n,any,sg,3,,Ena,Ena'>
+1.3	PakkIlo	NN	<fs af='PakkIlo,unk,,,,,,'>
+1.4	pillalaku	NN	<fs af='pilla,n,any,pl,3,,ki,ki'>
+1.5	caxuvu	NN	<fs af='caxuvu,n,any,sg,3,,0,0'>
+1.6	nerpaxalicAdu	VM	<fs af='nerpaxalicAdu,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

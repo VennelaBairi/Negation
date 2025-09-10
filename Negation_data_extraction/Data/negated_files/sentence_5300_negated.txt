@@ -1,0 +1,6 @@
+<Sentence id="5300">
+1.1	cilakaku	VM	<fs af='ciluku,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.2	mAtalu	NN	<fs af='mAta,n,any,pl,3,,0,0'>
+1.3	ceVbuwAru	VM	<fs af='ceVppu,v,any,pl,2,,a,a'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

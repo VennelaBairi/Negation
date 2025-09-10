@@ -1,0 +1,9 @@
+<Sentence id="307">
+1.1	kanIsaM	RP	<fs af='kanIsaM,n,any,sg,3,,0,0'>
+1.2	neVlaku	NN	<fs af='neVla,n,any,sg,3,,ki,ki'>
+1.3	30	QC	<fs af='30,num,,,,,,'>
+1.4	kesulu	NN	<fs af='kesu,n,any,pl,3,,0,0'>
+1.5	pattukoVni	VM	<fs af='pattukoVnu,v,any,any,any,,i,i'>
+1.6	rAvAli	VAUX	<fs af='vaccu,v,any,any,any,,Ali,Ali'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

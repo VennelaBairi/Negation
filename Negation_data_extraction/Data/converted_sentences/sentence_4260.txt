@@ -1,0 +1,6 @@
+<Sentence id="4260">
+1.1	korikalEwe	NN	<fs af='korikalEwe,unk,,,,,,'>
+1.2	cAlA	QF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.3	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

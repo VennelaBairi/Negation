@@ -1,0 +1,8 @@
+<Sentence id="5564">
+1.1	meM	PRP	<fs af='meM,avy,,,,,,'>
+1.2	pexolYlaM	NN	<fs af='pexolYlaM,unk,,,,,,'>
+1.3	gyAsupoVyyi	NN	<fs af='gyAsupoVyyi,unk,,,,,,'>
+1.4	eVkkadanuMci	WQ	<fs af='eVkkadanuMci,unk,,,,,,'>
+1.5	wegalaM	VM	<fs af='wegala,v,any,pl,1,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

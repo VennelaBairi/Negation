@@ -1,0 +1,12 @@
+<Sentence id="1691">
+1.1	ApareRanu	NN	<fs af='ApareRanu,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	ika	RP	<fs af='ika,avy,,,,,,'>
+1.4	biddanu	NN	<fs af='bidda,n,any,sg,3,,ni,ni'>
+1.5	vaxxani	VM	<fs af='vaxxa,adv,any,any,any,,nu_adv,nu_adv'>
+1.6	wIrmAniMcukunna	VM	<fs af='wIrmAniMcukunna,unk,,,,,,'>
+1.7	vAlYlaku	PRP	<fs af='vAlYlu,pn,mf,pl,3,,ki,ki'>
+1.8	ApareRan	NN	<fs af='ApareRan,unk,,,,,,'>'>
+1.9	ceyiMcukovaccu	VM	<fs af='ceyiMcukovaccu,unk,,,,,,'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

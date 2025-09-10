@@ -1,0 +1,4 @@
+<Sentence id="7462">
+1.1	mawamexi	NN	<fs af='mawamexi,unk,,,,,,'>
+1.2	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

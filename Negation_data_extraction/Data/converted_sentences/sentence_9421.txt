@@ -1,0 +1,9 @@
+<Sentence id="9421">
+1.1	kalarAlU	NN	<fs af='kalarA,n,any,pl,3,,0,0_V'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	maSUcikAlU	NN	<fs af='maSUcikaM,n,any,pl,3,,0,0_V'>
+1.4	vacci	VM	<fs af='vaccu,v,any,any,any,,i,i'>
+1.5	janaM	NN	<fs af='janaM,n,any,sg,3,,0,0'>
+1.6	caccipowuMtArata	VM	<fs af='caccipowuMtArata,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,11 @@
+<Sentence id="7710">
+1.1	aMwalone	NST	<fs af='aMwalone,unk,,,,,,'>
+1.2	vAdi	PRP	<fs af='vAdu,pn,m,sg,3,,obl,obl'>
+1.3	uMdelunu	NN	<fs af='uMdelu,n,any,sg,3,,ni,ni'>
+1.4	Parrumani	RB	<fs af='Parrumani,unk,,,,,,'>
+1.5	lAgAdu	VM	<fs af='lAgu,v,m,sg,3,,A,A'>
+1.6	kaMkaravAyi	NN	<fs af='kaMkaravAyi,unk,,,,,,'>
+1.7	sarruna	RB	<fs af='sarruna,unk,,,,,,'>
+1.8	xUsukupoyiMxi	VM	<fs af='xUsukupoyiMxi,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

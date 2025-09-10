@@ -1,0 +1,9 @@
+<Sentence id="972">
+1.1	aMxuku	PRP	<fs af='aMxuku,avy,,,,,,'>
+1.2	allUrisIwArAmarAju	NNP	<fs af='allUrisIwArAmarAju,n,any,sg,3,,0,0'>
+1.3	polIsuTANAla	NN	<fs af='polIsuTANAla,unk,,,,,,'>
+1.4	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.5	xAdi	NN	<fs af='xAdi,n,any,sg,3,,0,0'>
+1.6	ceSAdu	VM	<fs af='ceVyyi,v,m,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="6301">
+1.1	wAtipUdi	NNP	<fs af='wAtipUdi,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	SqMgavarapukota	NNP	<fs af='SqMgavarapukota,n,any,sg,3,,0,0'>
+1.4	nuMdi	PSP	<fs af='nuMdi,avy,,,,,,'>
+1.5	8	QC	<fs af='8,num,,,,,,'>
+1.6	ki	NN	<fs af='ki,avy,,,,,,'>'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

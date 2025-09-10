@@ -1,0 +1,15 @@
+<Sentence id="1403">
+1.1	40	QC	<fs af='40,num,,,,,,'>
+1.2	kilogrAmula	NN	<fs af='kilogrAm,n,any,pl,3,,obl,obl'>
+1.3	nawrajani	NN	<fs af='nawrajani,n,any,sg,3,,0,0'>
+1.4	30	QC	<fs af='30,num,,,,,,'>
+1.5	kilogrAmula	NN	<fs af='kilogrAm,n,any,pl,3,,obl,obl'>
+1.6	BAsvaraM	NN	<fs af='BAsvaraM,n,any,sg,3,,0,0'>
+1.7	icce	VM	<fs af='ivvu,v,any,any,any,,e,e'>
+1.8	eVruvulu	NN	<fs af='eVruvu,n,any,pl,3,,0,0'>
+1.9	viwwanaMwo	NN	<fs af='viwwanaM,n,any,sg,3,,wo,wo'>
+1.10	pAtu	NN	<fs af='pAtu,n,any,sg,3,,0,0'>
+1.11	vesukuMte	VM	<fs af='vesukuMte,unk,,,,,,'>
+1.12	saripowuMxi	VM	<fs af='saripo,v,fn,sg,3,,wA,wA'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

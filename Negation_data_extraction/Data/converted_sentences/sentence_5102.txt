@@ -1,0 +1,11 @@
+<Sentence id="5102">
+1.1	awwavAriMtiki	NN	<fs af='awwavArillu,n,any,sg,3,,ki,ki'>
+1.2	veVlYli	VM	<fs af='veVlYlu,v,any,any,any,,i,i'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	moyaleni	VM	<fs af='moyagala,v,any,any,any,,ani,ani'>
+1.5	pani	NN	<fs af='pani,n,any,sg,3,,0,0'>
+1.6	baruvu	NN	<fs af='baruvu,n,any,sg,3,,0,0'>
+1.7	neVwwiki	NN	<fs af='neVwwi,n,any,sg,3,,ki,ki'>
+1.8	eVwwukuMtunnAru	VM	<fs af='eVwwukuMtunnAru,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

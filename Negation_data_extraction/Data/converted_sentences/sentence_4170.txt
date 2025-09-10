@@ -1,0 +1,8 @@
+<Sentence id="4170">
+1.1	BImudiki	NNP	<fs af='BImudu,n,any,sg,3,,ki,ki'>
+1.2	badi	NN	<fs af='badi,n,any,sg,3,,0,0'>
+1.3	aMte	UT	<fs af='aMte,avy,,,,,,'>
+1.4	padexi	VM	<fs af='padu,v,any,any,any,,e_axi,e_axi'>
+1.5	kAxu	VAUX	<fs af='avvu,v,fn,sg,3,,a,a'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

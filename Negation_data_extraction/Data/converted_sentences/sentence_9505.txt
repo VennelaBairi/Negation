@@ -1,0 +1,9 @@
+<Sentence id="9505">
+1.1	waruvAwa	PSP	<fs af='waruvAwa,avy,,,,,,'>
+1.2	pAwika	QC	<fs af='pAwika,n,any,sg,3,,0,0'>
+1.3	wUtAlu	NN	<fs af='wUtA,n,any,pl,3,,0,0'>
+1.4	wagili	VM	<fs af='wagulu,v,any,any,any,,i,i'>
+1.5	kriMxa	NST	<fs af='kriMxa,adv,any,any,any,,0_adv,0_adv'>
+1.6	padipoyinE	VM	<fs af='padipoyinE,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

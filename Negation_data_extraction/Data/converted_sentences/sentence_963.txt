@@ -1,0 +1,5 @@
+<Sentence id="963">
+1.1	poVMdirA	VM	<fs af='po,v,any,pl,2,,AjFArWa_rA,AjFArWa_rA'>
+1.2	poVMdi	VM	<fs af='po,v,any,pl,2,,AjFArWa,AjFArWa'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

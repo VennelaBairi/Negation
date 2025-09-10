@@ -1,0 +1,8 @@
+<Sentence id="7286">
+1.1	pEpeVccu	RP	<fs af='pEpeVccu,unk,,,,,,'>
+1.2	cesukoVnevAdu	VM	<fs af='cesukoVnevAdu,unk,,,,,,'>
+1.3	iMwa	QF	<fs af='iMwa,n,any,sg,3,,0,0'>
+1.4	winagaliginavAdu	VM	<fs af='winagaliginavAdu,unk,,,,,,'>
+1.5	kAvAli	VM	<fs af='avvu,v,any,any,any,,Ali,Ali'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

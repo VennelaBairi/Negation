@@ -1,0 +1,6 @@
+<Sentence id="8086">
+1.1	cali	NN	<fs af='cali,n,any,sg,3,,0,0'>
+1.2	prAraMBaM	NN	<fs af='prAraMBaM,n,any,sg,3,,0,0'>
+1.3	avuwuMxi	VM	<fs af='avvu,v,fn,sg,3,,a,a'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

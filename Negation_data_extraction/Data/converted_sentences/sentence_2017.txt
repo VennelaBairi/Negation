@@ -1,0 +1,13 @@
+<Sentence id="2017">
+1.1	kawwi	NN	<fs af='kawwi,n,any,sg,3,,0,0'>
+1.2	_	SYM	<fs af='<'>
+1.3	gAradI	NN	<fs af='gAradi,n,any,sg,3,,0,0_V'>
+1.4	gAradIvAdu	NN	<fs af='gAradIvAdu,n,any,sg,3,,0,0'>
+1.5	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.6	aMxamEna	JJ	<fs af='aMxamEna,adj,any,any,any,,0_adj,0_adj'>
+1.7	ammAyini	NN	<fs af='ammAyi,n,any,sg,3,,ni,ni'>
+1.8	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.9	cota	NN	<fs af='cota,adv,any,any,any,,0_adv,0_adv'>
+1.10	kUrcobeVduwAdu	VM	<fs af='kUrcobeVduwAdu,unk,,,,,,'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

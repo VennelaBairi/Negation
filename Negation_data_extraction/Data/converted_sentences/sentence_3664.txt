@@ -1,0 +1,15 @@
+<Sentence id="3664">
+1.1	I	DEM	<fs af='I,avy,,,,,,'>
+1.2	30	QC	<fs af='30,num,,,,,,'>
+1.3	rUpAyalu	NN	<fs af='rUpAya,n,any,pl,3,,0,0'>
+1.4	saMpAxana	NN	<fs af='saMpAxana,n,any,sg,3,,0,0'>
+1.5	kosaM	PSP	<fs af='kosaM,avy,,,,,,'>
+1.6	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.7	niMdu	JJ	<fs af='niMdu,adj,any,any,any,,0_adj,0_adj'>
+1.8	jIviwaM	NN	<fs af='jIviwaM,n,any,sg,3,,0,0'>
+1.9	30	QC	<fs af='30,num,,,,,,'>
+1.10	saMvawsarAlugA	RB	<fs af='saMvawsaraM,n,any,pl,3,,gA,gA'>
+1.11	jElulo	NN	<fs af='jElu,n,any,sg,3,,lo,lo'>
+1.12	maggipowunnaxi	VM	<fs af='maggipo,v,any,any,any,,wunna_axi,wunna_axi'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

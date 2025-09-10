@@ -1,0 +1,10 @@
+<Sentence id="5546">
+1.1	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.2	vaMta	NN	<fs af='vaMta,n,any,sg,3,,0,0'>
+1.3	ceVyyalenu	VM	<fs af='ceVyyagala,v,any,sg,1,,a,a'>
+1.4	ani	UT	<fs af='ani,avy,,,,,,'>
+1.5	rANi	NNP	<fs af='rANi,n,any,sg,3,,0,0'>
+1.6	kalYlanIlYlu	NN	<fs af='kalYlanIru,n,any,pl,3,,0,0'>
+1.7	peVttukuMxi	VM	<fs af='peVttukuMxi,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

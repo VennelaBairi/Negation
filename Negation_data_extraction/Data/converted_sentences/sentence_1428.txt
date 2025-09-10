@@ -1,0 +1,17 @@
+<Sentence id="1428">
+1.1	KarIP	NN	<fs af='KarIP,n,any,sg,3,,0,0'>
+1.2	paMta	NN	<fs af='paMta,n,any,sg,3,,0,0'>
+1.3	woVlixaSalo	NN	<fs af='woVlixaSa,n,any,sg,3,,lo,lo'>
+1.4	veVMta	NST	<fs af='veVMta,avy,,,,,,'>
+1.5	veVMta	RDP	<fs af='veVMta,avy,,,,,,'>
+1.6	varRAlu	NN	<fs af='varRA,n,any,pl,3,,0,0'>
+1.7	padinatlayiwe	VM	<fs af='padinatlayiwe,unk,,,,,,'>
+1.8	eVMdumacca	NN	<fs af='eVMdumacca,n,any,sg,3,,0,0'>
+1.9	,	SYM	<fs af=',,punc,,,,,,'>
+1.10	nallamacca	NN	<fs af='nallamacca,n,any,sg,3,,0,0'>
+1.11	,	SYM	<fs af=',,punc,,,,,,'>
+1.12	weVgulYlu	NN	<fs af='weVgulYlu,unk,,,,,,'>
+1.13	sAXAraNaMgA	RB	<fs af='sAXAraNaM,n,any,sg,3,,gA,gA'>
+1.14	kanabadawAyi	VM	<fs af='kanabadu,v,n,pl,3,,wA,wA'>
+1.15	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

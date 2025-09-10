@@ -1,0 +1,7 @@
+<Sentence id="301">
+1.1	vijayavAdalo	NNP	<fs af='vijayavAda,n,any,sg,3,,lo,lo'>
+1.2	maro	QF	<fs af='maro,avy,,,,,,'>
+1.3	AdaSiSuvu	NN	<fs af='AdaSiSuvu,unk,,,,,,'>
+1.4	hawya	NN	<fs af='hawya,n,any,sg,3,,0,0'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

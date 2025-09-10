@@ -1,0 +1,6 @@
+<Sentence id="2312">
+1.1	Xaragalavayiwe	NN	<fs af='Xaragalavayiwe,unk,,,,,,'>
+1.2	melayinavI	NN	<fs af='melayinavI,unk,,,,,,'>
+1.3	kAvu	VM	<fs af='avvu,v,any,sg,2,,wA,wA'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="5319">
+1.1	waggakapowe	VM	<fs af='waggu,v,any,any,any,,we,we'>
+1.2	dAktaruku	NN	<fs af='dAktar,n,any,sg,3,,ki,ki'>
+1.3	cUpiMcAli	VM	<fs af='cUpiMcu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

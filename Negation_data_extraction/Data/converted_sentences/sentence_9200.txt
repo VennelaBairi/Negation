@@ -1,0 +1,12 @@
+<Sentence id="9200">
+1.1	lopala	NST	<fs af='lopala,adv,any,any,any,,0_adv,0_adv'>
+1.2	praveSiMce	VM	<fs af='praveSiMcu,v,any,any,any,,e,e'>
+1.3	ArugurU	NN	<fs af='ArugurU,unk,,,,,,'>
+1.4	rivAlvarlu	NN	<fs af='rivAlvar,n,any,pl,3,,0,0'>
+1.5	cewulalo	NN	<fs af='ceyi,n,any,pl,3,,lo,lo'>
+1.6	puccukuni	VM	<fs af='puccukuni,unk,,,,,,'>
+1.7	jAgrawwagA	RB	<fs af='jAgrawwa,n,any,sg,3,,gA,gA'>
+1.8	awanini	PRP	<fs af='awanu,pn,m,sg,3,,nu,nu'>
+1.9	samIpiMcAru	VM	<fs af='samIpiMcu,v,any,pl,2,,A,A'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

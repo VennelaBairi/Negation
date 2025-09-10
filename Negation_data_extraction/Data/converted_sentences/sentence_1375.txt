@@ -1,0 +1,15 @@
+<Sentence id="1375">
+1.1	hEbrid	NN	<fs af='hEbrid,unk,,,,,,'>
+1.2	kAni	RP	<fs af='kAni,avy,,,,,,'>
+1.3	rakaM	NN	<fs af='rakaM,n,any,sg,3,,0,0'>
+1.4	viwwanAlanu	NN	<fs af='viwwanaM,n,any,pl,3,,ni,ni'>
+1.5	oVkasAri	NN	<fs af='oVkasAri,n,any,sg,3,,0,0'>
+1.6	koVni	VM	<fs af='koVnu,v,any,any,any,,i,i'>
+1.7	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.8	lexA	CC	<fs af='lexA,avy,,,,,,'>
+1.9	mUdu	QC	<fs af='mUdu,n,any,sg,3,,0,0'>
+1.10	saMvawsaramula	NN	<fs af='saMvawsaraM,n,any,pl,3,,obl,obl'>
+1.11	varaku	NST	<fs af='varaku,adv,any,any,any,,0_adv,0_adv'>
+1.12	vAdavaccu	VM	<fs af='vAdu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

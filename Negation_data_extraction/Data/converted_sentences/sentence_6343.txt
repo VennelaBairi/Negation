@@ -1,0 +1,7 @@
+<Sentence id="6343">
+1.1	iMwalo	NST	<fs af='iMwa,n,any,sg,3,,lo,lo'>
+1.2	eVvarixo	WQ	<fs af='eVvaru,pn,mf,pl,3,,xi,xi_o'>
+1.3	alikidi	NN	<fs af='alikidi,unk,,,,,,'>
+1.4	ayiMxi	VM	<fs af='avvu,v,fn,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="4975">
+1.1	trAl	NNP	<fs af='trAl,unk,,,,,,'>
+1.2	valalawo	NN	<fs af='vala,n,any,pl,3,,wo,wo'>
+1.3	samuxralowula	NN	<fs af='samuxralowula,unk,,,,,,'>
+1.4	nuMci	PSP	<fs af='nuMci,avy,,,,,,'>
+1.5	cepalu	NN	<fs af='cepa,n,any,pl,3,,0,0'>
+1.6	padawAru	VM	<fs af='padu,v,any,pl,2,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

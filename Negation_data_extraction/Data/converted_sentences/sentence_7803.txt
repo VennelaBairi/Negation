@@ -1,0 +1,6 @@
+<Sentence id="7803">
+1.1	ixxaraM	NN	<fs af='ixxaraM,n,any,sg,3,,0,0'>
+1.2	bayataku	NST	<fs af='bayataku,unk,,,,,,'>
+1.3	vaccAM	VM	<fs af='vaccu,v,any,pl,1,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

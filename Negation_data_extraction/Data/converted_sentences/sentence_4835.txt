@@ -1,0 +1,4 @@
+<Sentence id="4835">
+1.1	edunnara	NN	<fs af='edunnara,n,any,sg,3,,0,0'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

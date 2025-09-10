@@ -1,0 +1,9 @@
+<Sentence id="8044">
+1.1	goVrreVla	NN	<fs af='goVrreV,n,any,pl,3,,obl,obl'>
+1.2	pAkalu	NN	<fs af='pAka,n,any,pl,3,,0,0'>
+1.3	mana	PRP	<fs af='manaM,pn,any,pl,1,,obl,obl'>
+1.4	prakqwi	NN	<fs af='prakqwi,n,any,sg,3,,0,0'>
+1.5	awi	JJ	<fs af='awi,avy,,,,,,'>
+1.6	paviwramEnaxi	NN	<fs af='paviwra,adj,any,any,any,,xEnaxi_na_adj,xEnaxi_na_adj'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

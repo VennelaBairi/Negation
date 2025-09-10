@@ -1,0 +1,9 @@
+<Sentence id="7544">
+1.1	vAti	PRP	<fs af='axi,pn,fn,pl,3,,obl,obl'>
+1.2	vaMtlo	NN	<fs af='vaMtu,n,any,pl,3,,0,0_o'>
+1.3	pinnulu	NN	<fs af='pinnu,n,any,pl,3,,0,0'>
+1.4	gucci	VM	<fs af='guccu,v,any,any,any,,i,i'>
+1.5	puswakAlaku	NN	<fs af='puswakaM,n,any,pl,3,,ki,ki'>
+1.6	bigiMcevAdu	VM	<fs af='bigiMcu,v,any,any,any,,e_vAdu,e_vAdu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

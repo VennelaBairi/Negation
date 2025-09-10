@@ -1,0 +1,13 @@
+<Sentence id="9518">
+1.1	vAraM	NN	<fs af='vAraM,n,any,sg,3,,0,0'>
+1.2	paxi	QC	<fs af='paxi,n,any,sg,3,,0,0'>
+1.3	rojulu	NN	<fs af='roju,n,any,pl,3,,0,0'>
+1.4	ayina	VM	<fs af='avvu,v,any,any,any,,ina,ina'>
+1.5	waruvAwa	PSP	<fs af='waruvAwa,avy,,,,,,'>
+1.6	awani	PRP	<fs af='awanu,pn,m,sg,3,,obl,obl'>
+1.7	eVdala	VM	<fs af='eVdalu,v,any,any,any,,an,an'>
+1.8	I	DEM	<fs af='I,avy,,,,,,'>
+1.9	vixrohaM	NN	<fs af='vixrohaM,n,any,sg,3,,0,0'>
+1.10	callAriMxi	VM	<fs af='callAru,v,fn,sg,3,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

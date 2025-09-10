@@ -1,0 +1,7 @@
+<Sentence id="2982">
+1.1	vini	VM	<fs af='vinu,v,any,any,any,,i,i'>
+1.2	pillavAdu	NN	<fs af='pilla,n,any,sg,3,,vAdu,vAdu'>
+1.3	Alocanalo	NN	<fs af='Alocana,n,any,sg,3,,lo,lo'>
+1.4	paddAdu	VM	<fs af='padu,v,m,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

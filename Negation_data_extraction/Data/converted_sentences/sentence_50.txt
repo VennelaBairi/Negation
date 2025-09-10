@@ -1,0 +1,6 @@
+<Sentence id="50">
+1.1	caxivi	VM	<fs af='caxuvu,v,any,any,any,,i,i'>
+1.2	rAjyAlu	NN	<fs af='rAjyaM,n,any,pl,3,,0,0'>
+1.3	elAlA	VM	<fs af='elu,v,any,any,any,,Ali,Ali_A'>
+1.4	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

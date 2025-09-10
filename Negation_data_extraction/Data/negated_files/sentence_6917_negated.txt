@@ -1,0 +1,9 @@
+<Sentence id="6917">
+1.1	*	SYM	<fs af='*,punc,,,,,,'>
+1.2	nIlYlalo	NN	<fs af='nIru,n,any,pl,3,,lo,lo'>
+1.3	5	QC	<fs af='5,num,,,,,,'>
+1.4	kilola	NN	<fs af='kilola,unk,,,,,,'>
+1.5	yUriyA	NN	<fs af='yUriyA,n,any,sg,3,,0,0'>
+1.6	karigiMcAli	VM	<fs af='karigiMcu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

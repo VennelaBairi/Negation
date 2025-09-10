@@ -1,0 +1,11 @@
+<Sentence id="641">
+1.1	anagA	RP	<fs af='anagA,avy,,,,,,'>
+1.2	areVkaraM	NN	<fs af='areVkaraM,unk,,,,,,'>
+1.3	poVlaMlo	NN	<fs af='poVlaM,n,any,sg,3,,lo,lo'>
+1.4	paxi	QC	<fs af='paxi,n,any,sg,3,,0,0'>
+1.5	rakAla	NN	<fs af='rakaM,n,any,pl,3,,obl,obl'>
+1.6	AkukUralu	NN	<fs af='AkukUra,n,any,pl,3,,0,0'>
+1.7	sAgu	NN	<fs af='sAgu,n,any,sg,3,,0,0'>
+1.8	ceyavaccu	VM	<fs af='ceVyyi,v,any,any,any,,a_vaccu,a_vaccu'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

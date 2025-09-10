@@ -1,0 +1,13 @@
+<Sentence id="3695">
+1.1	mana	PRP	<fs af='manaM,pn,any,pl,1,,obl,obl'>
+1.2	bEjU	NNP	<fs af='bEjU,unk,,,,,,'>
+1.3	mAmayya	NN	<fs af='mAmayya,n,any,sg,3,,0,0'>
+1.4	viduxala	NN	<fs af='viduxala,n,any,sg,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	holI	NN	<fs af='holI,unk,,,,,,'>
+1.7	paMduga	NN	<fs af='paMduga,n,any,sg,3,,0,0'>
+1.8	oVke	JJ	<fs af='oVke,avy,,,,,,'>
+1.9	roju	NN	<fs af='roju,n,any,sg,3,,0,0'>
+1.10	vaccAyi	VM	<fs af='vaccu,v,n,pl,3,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

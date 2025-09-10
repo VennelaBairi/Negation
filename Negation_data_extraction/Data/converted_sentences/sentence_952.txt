@@ -1,0 +1,5 @@
+<Sentence id="952">
+1.1	allUri	NNP	<fs af='allUru,n,any,sg,3,,obl,obl'>
+1.2	sIwArAmarAju	NNP	<fs af='sIwArAmarAju,n,any,sg,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

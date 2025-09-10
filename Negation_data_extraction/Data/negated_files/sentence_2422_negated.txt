@@ -1,0 +1,6 @@
+<Sentence id="2422">
+1.1	ayinA	CC	<fs af='avvu,v,any,any,any,,inA,inA'>
+1.2	somulu	NNP	<fs af='somu,n,any,pl,3,,0,0'>
+1.3	vinalexu	VM	<fs af='vinu,v,any,any,any,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,10 @@
+<Sentence id="6109">
+1.1	bahumani	NNP	<fs af='bahumani,unk,,,,,,'>
+1.2	sulwAnulu	NN	<fs af='sulwAn,n,any,pl,3,,0,0'>
+1.3	1347	QC	<fs af='1347,num,,,,,,'>
+1.4	-	SYM	<fs af='<'>
+1.5	1538	QC	<fs af='1538,num,,,,,,'>
+1.6	varaku	PSP	<fs af='varaku,avy,,,,,,'>'>
+1.7	pAliMcAru	VM	<fs af='pAliMcu,v,any,pl,2,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

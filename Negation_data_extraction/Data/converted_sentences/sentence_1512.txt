@@ -1,0 +1,6 @@
+<Sentence id="1512">
+1.1	ippude	NST	<fs af='ippudu,adv,any,any,any,,0_e_adv,0_e_adv'>
+1.2	biddalu	NN	<fs af='bidda,n,any,pl,3,,0,0'>
+1.3	vaxxaniMxi	VM	<fs af='vaxxaniMxi,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

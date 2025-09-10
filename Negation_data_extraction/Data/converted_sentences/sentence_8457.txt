@@ -1,0 +1,10 @@
+<Sentence id="8457">
+1.1	aneka	JJ	<fs af='aneka,adj,any,any,any,,0_adj,0_adj'>
+1.2	bAXalu	NN	<fs af='bAXa,n,any,pl,3,,0,0'>
+1.3	nivAriMca	VM	<fs af='nivAriMcu,v,any,any,any,,an,an'>
+1.4	galigina	VAUX	<fs af='galugu,v,any,any,any,,ina,ina'>
+1.5	SakwigA	RB	<fs af='Sakwi,n,any,sg,3,,gA,gA'>
+1.6	perugAMcina	VM	<fs af='perugAMcu,v,any,any,any,,ina,ina'>
+1.7	praxeSaM	NN	<fs af='praxeSaM,n,any,sg,3,,0,0'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

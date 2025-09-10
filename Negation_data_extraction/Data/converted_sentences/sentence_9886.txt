@@ -1,0 +1,12 @@
+<Sentence id="9886">
+1.1	civaragA	RB	<fs af='civaragA,unk,,,,,,'>
+1.2	ayixava	QO	<fs af='ayixava,unk,,,,,,'>
+1.3	yuvakudi	NN	<fs af='yuvakudu,n,any,sg,3,,obl,obl'>
+1.4	vaMwu	NN	<fs af='vaMwu,n,any,sg,3,,0,0'>
+1.5	vacciMxi	VM	<fs af='vaccu,v,fn,sg,3,,A,A'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	awadi	PRP	<fs af='awadi,unk,,,,,,'>
+1.8	peru	NN	<fs af='peru,n,any,sg,3,,0,0'>
+1.9	jAnI	NNP	<fs af='jaM,n,any,sg,3,,ni,ni_V'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

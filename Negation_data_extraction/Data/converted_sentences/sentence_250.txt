@@ -1,0 +1,10 @@
+<Sentence id="250">
+1.1	Ewe	CC	<fs af='avvu,v,any,any,any,,we,we'>
+1.2	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.3	ammalAgA	RB	<fs af='amma,n,any,sg,3,,lA,lA'>
+1.4	BayaMBayaMgA	RB	<fs af='BayaMBayaMgA,unk,,,,,,'>
+1.5	mAwraM	PSP	<fs af='mAwraM,avy,,,,,,'>
+1.6	wallini	NN	<fs af='walli,n,any,sg,3,,ni,ni'>
+1.7	kAnu	VM	<fs af='avvu,v,any,sg,1,,a,a'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

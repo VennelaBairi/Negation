@@ -1,0 +1,9 @@
+<Sentence id="2139">
+1.1	vaMga	VM	<fs af='vaMgu,v,any,any,any,,an,an'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	toVmAto	NN	<fs af='toVmAto,unk,,,,,,'>
+1.4	moVlakalu	NN	<fs af='moVlaka,n,any,pl,3,,0,0'>
+1.5	bAgA	RB	<fs af='bAgA,avy,,,,,,'>
+1.6	peVruguwAyi	VM	<fs af='peVrugu,v,n,pl,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

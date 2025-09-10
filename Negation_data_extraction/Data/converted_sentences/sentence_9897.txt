@@ -1,0 +1,11 @@
+<Sentence id="9897">
+1.1	wana	PRP	<fs af='wAnu,pn,mf,sg,3,,obl,obl'>
+1.2	asisteVMtunu	NN	<fs af='asisteVMt,n,any,sg,3,,ni,ni'>
+1.3	pilici	VM	<fs af='piluvu,v,any,any,any,,i,i'>
+1.4	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.5	repe	NN	<fs af='repu,v,any,any,any,,e,e'>'>
+1.6	vIlYla	PRP	<fs af='vIlYlu,pn,mf,pl,3,,obl,obl'>
+1.7	Uriki	NN	<fs af='Uru,n,any,sg,3,,ki,ki'>
+1.8	veVlYxAmu	VM	<fs af='veVlYlu,v,any,pl,2,,xA,xA'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

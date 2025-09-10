@@ -1,0 +1,7 @@
+<Sentence id="6123">
+1.1	BArawaxeSaM	NNP	<fs af='BArawaxeSaM,n,any,sg,3,,0,0'>
+1.2	1947lo	QC	<fs af='1947lo,,,,,,,'>
+1.3	svAwaMwryaM	NN	<fs af='svAwaMwryaM,n,any,sg,3,,0,0'>
+1.4	poVMxiMxi	VM	<fs af='poVMxu,v,fn,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

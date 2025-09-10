@@ -1,0 +1,11 @@
+<Sentence id="1556">
+1.1	oVkati	QC	<fs af='oVkati,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	moVratugA	RB	<fs af='moVratu,adj,any,any,any,,gA_adj,gA_adj'>'>
+1.4	kadupu	NN	<fs af='kadupu,n,any,sg,3,,0,0'>
+1.5	wIseyiMcukovadaM	VM	<fs af='wIseyiMcukovadaM,unk,,,,,,'>
+1.6	prANAla	NN	<fs af='prANaM,n,any,pl,3,,obl,obl'>
+1.7	mIxiki	NST	<fs af='mIxi,n,any,sg,3,,ki,ki'>
+1.8	weVccukovadame	VM	<fs af='weVccukovadame,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

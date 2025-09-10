@@ -1,0 +1,6 @@
+<Sentence id="2893">
+1.1	eVtuvaMti	WQ	<fs af='eVtuvaMti,adj,any,any,any,,0_adj,0_adj'>
+1.2	kaToramEna	JJ	<fs af='kaTora,adj,any,any,any,,xEna_na_adj,xEna_na_adj'>
+1.3	SikRaixi	NN	<fs af='SikRaixi,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

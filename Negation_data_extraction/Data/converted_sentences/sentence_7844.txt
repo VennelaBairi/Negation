@@ -1,0 +1,9 @@
+<Sentence id="7844">
+1.1	avi	PRP	<fs af='axi,pn,fn,pl,3,,0,0'>
+1.2	eVrrati	JJ	<fs af='eVrrati,unk,,,,,,'>
+1.3	noru	NN	<fs af='noru,n,any,sg,3,,0,0'>
+1.4	weVruswU	VM	<fs af='weVruvu,v,any,any,any,,wU,wU'>
+1.5	mUswU	VM	<fs af='muyyi,v,any,any,any,,wU,wU'>
+1.6	uMdevi	VAUX	<fs af='uMdexi,pn,any,pl,3,,0,0'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

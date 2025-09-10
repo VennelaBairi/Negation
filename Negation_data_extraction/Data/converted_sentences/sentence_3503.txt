@@ -1,0 +1,7 @@
+<Sentence id="3503">
+1.1	yAxarigi	NNP	<fs af='yAxarigi,unk,,,,,,'>
+1.2	rAjabAbuku	NNP	<fs af='rAjabAbu,n,any,sg,3,,ki,ki'>
+1.3	annI	QF	<fs af='anni,pn,any,pl,3,,0,0_V'>
+1.4	cUpiMcAdu	VM	<fs af='cUpiMcu,v,m,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,5 @@
+<Sentence id="4837">
+1.1	Aro	QO	<fs af='Aru,n,any,sg,3,,0,0_o'>
+1.2	roju	NN	<fs af='roju,n,any,sg,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,7 @@
+<Sentence id="3039">
+1.1	A	DEM	<fs af='A,avy,,,,,,'>
+1.2	xammidIni	NN	<fs af='xammidi,n,any,sg,3,,0,0_V'>
+1.3	ivvAdAniki	VM	<fs af='ivvAdAniki,unk,,,,,,'>
+1.4	nirAkariMcAru	VM	<fs af='nirAkariMcu,v,any,pl,2,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

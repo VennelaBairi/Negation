@@ -1,0 +1,7 @@
+<Sentence id="3361">
+1.1	avasaraM	NN	<fs af='avasaraM,n,any,sg,3,,0,0'>
+1.2	padinappudu	VM	<fs af='padu,v,any,any,any,,ani_appudu,ani_appudu'>
+1.3	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.4	bayatapaduwuMxi	VM	<fs af='bayatapadu,v,fn,sg,3,,a,a'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

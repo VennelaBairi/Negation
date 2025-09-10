@@ -1,0 +1,11 @@
+<Sentence id="2797">
+1.1	mohan_ki	NNP	<fs af='mohan_ki,,,,,,,'>
+1.2	BUwAlu	NN	<fs af='BUwaM,n,any,pl,3,,0,0'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	xayyAlu	NN	<fs af='xayyaM,n,any,pl,3,,0,0'>
+1.5	aMte	UT	<fs af='aMte,avy,,,,,,'>
+1.6	BayaM	NN	<fs af='BayaM,n,any,sg,3,,0,0'>
+1.7	cAlA	INTF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.8	eVkkuva	NN	<fs af='eVkkuva,adj,any,any,any,,0_adj,0_adj'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

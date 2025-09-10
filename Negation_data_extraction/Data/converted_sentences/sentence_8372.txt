@@ -1,0 +1,22 @@
+<Sentence id="8372">
+1.1	nAgArjunakoVMda	NNP	<fs af='nAgArjunakoVMda,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	nAgArjunasAgar	NNP	<fs af='nAgArjunasAgar,n,any,sg,3,,0,0'>
+1.4	_	NNP	<fs af='<'>
+1.5	ku	PSP	<fs af='ku,unk,,,,,,'>
+1.6	24	QC	<fs af='24,num,,,,,,'>
+1.7	ki	NN	<fs af='ki,avy,,,,,,'>'>
+1.8			
+1.9			
+1.10	mI	NN	<fs af='mIru,pn,any,pl,2,,obl,obl'>
+1.11	xUraMlo	NN	<fs af='xUraM,n,any,sg,3,,lo,lo'>
+1.12	gala	RP	<fs af='gala,v,any,any,any,,ina,ina'>'>
+1.13	I	DEM	<fs af='I,avy,,,,,,'>
+1.14	prAMwamaMxali	NN	<fs af='prAMwaM,n,any,sg,3,,loni,loni'>
+1.15	parvawaMpE	NN	<fs af='parvawaM,n,any,sg,3,,pE,pE'>
+1.16	gala	RP	<fs af='gala,v,any,any,any,,ina,ina'>'>
+1.17	myUjiyaM	NN	<fs af='myUjiyaM,n,any,sg,3,,0,0'>
+1.18	praKyAwi	NN	<fs af='praKyAwi,n,any,sg,3,,0,0'>
+1.19	ceVMxinaxi	VM	<fs af='ceVMxu,v,any,any,any,,ina_axi,ina_axi'>
+1.20	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

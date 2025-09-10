@@ -1,0 +1,7 @@
+<Sentence id="501">
+1.1	koVnnitiki	NN	<fs af='koVnni,pn,any,pl,3,,ki,ki'>
+1.2	vedi	NN	<fs af='vedi,n,any,sg,3,,0,0'>
+1.3	sUtigA	RB	<fs af='sUti,adj,any,any,any,,gA_adj,gA_adj'>'>
+1.4	wagalaxu	VM	<fs af='wagulu,v,fn,sg,3,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

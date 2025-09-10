@@ -1,0 +1,14 @@
+<Sentence id="2822">
+1.1	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.2	_	SYM	<fs af='<'>
+1.3	_	SYM	<fs af='<'>
+1.4	_	SYM	<fs af='<'>
+1.5	_	SYM	<fs af='<'>
+1.6	_	SYM	<fs af='<'>
+1.7	_	SYM	<fs af='<'>
+1.8	mohanu	NNP	<fs af='mohan,n,any,sg,3,,0,0'>
+1.9	eVMwo	INTF	<fs af='eVMwa,pn,any,pl,3,,0,0_o'>
+1.10	siggupade	VM	<fs af='siggupadu,v,any,any,any,,e,e'>
+1.11	pillavAdu	NN	<fs af='pilla,n,any,sg,3,,vAdu,vAdu'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

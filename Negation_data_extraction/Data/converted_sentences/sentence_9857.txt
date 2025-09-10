@@ -1,0 +1,6 @@
+<Sentence id="9857">
+1.1	XarmArAvu	NNP	<fs af='XarmArAvu,n,any,sg,3,,0,0'>
+1.2	eVnnikalalo	NN	<fs af='eVnnika,n,any,pl,3,,lo,lo'>
+1.3	geVlicAdu	VM	<fs af='geVluvu,v,m,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

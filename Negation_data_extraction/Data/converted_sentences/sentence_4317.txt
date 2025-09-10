@@ -1,0 +1,7 @@
+<Sentence id="4317">
+1.1	ippatiki	NST	<fs af='ippudu,adv,any,any,any,,ku_adv,ku_adv'>
+1.2	o	JJ	<fs af='o,avy,,,,,,'>
+1.3	eVnimixivaMxalu	QC	<fs af='eVnimixivaMxalu,unk,,,,,,'>
+1.4	ayyAyi	VM	<fs af='avvu,v,n,pl,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

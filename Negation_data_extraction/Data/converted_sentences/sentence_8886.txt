@@ -1,0 +1,13 @@
+<Sentence id="8886">
+1.1	I	DEM	<fs af='I,avy,,,,,,'>
+1.2	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.3	neVlalu	NN	<fs af='neVla,n,any,pl,3,,0,0'>
+1.4	gadicetappatiki	VM	<fs af='gadicetappatiki,unk,,,,,,'>
+1.5	awani	PRP	<fs af='awanu,pn,m,sg,3,,obl,obl'>
+1.6	bonuloki	NN	<fs af='bonu,n,any,sg,3,,lopalaki,lopalaki'>
+1.7	manuRyulu	NN	<fs af='manuRyudu,n,any,pl,3,,0,0'>
+1.8	rAvadaM	VM	<fs af='vaccu,v,any,any,any,,adaM,adaM'>
+1.9	povadaM	VM	<fs af='po,v,any,any,any,,adaM,adaM'>
+1.10	sAgiMcAru	VM	<fs af='sAgiMcu,v,any,pl,2,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

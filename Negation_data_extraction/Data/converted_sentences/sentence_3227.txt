@@ -1,0 +1,9 @@
+<Sentence id="3227">
+1.1	drEvar	NN	<fs af='drEvar,n,any,sg,3,,0,0'>
+1.2	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	kaMdaktaru	NN	<fs af='kaMdaktar,n,any,sg,3,,0,0'>
+1.5	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.6	kekaleSAdu	VM	<fs af='kekaleVyyi,v,m,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="2339">
+1.1	IripeVnawo	NN	<fs af='IripeVnawo,unk,,,,,,'>
+1.2	pelu	VM	<fs af='pelu,v,any,sg,2,,aku,aku'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	Ipi	NN	<fs af='Ipi,n,any,sg,3,,0,0'>
+1.5	wIseyaMdi	VM	<fs af='wIseVyyi,v,any,pl,2,,aku,aku'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

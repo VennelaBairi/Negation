@@ -1,0 +1,6 @@
+<Sentence id="3124">
+1.1	prawixAniki	NN	<fs af='prawixAniki,unk,,,,,,'>
+1.2	patnaM	NN	<fs af='patnaM,n,any,sg,3,,0,0'>
+1.3	povAli	VM	<fs af='po,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,5 @@
+<Sentence id="9762">
+1.1	accAPIsulu	NN	<fs af='accAPIsu,n,any,pl,3,,0,0'>
+1.2	cUpiMcAru	VM	<fs af='cUpiMcu,v,any,pl,2,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

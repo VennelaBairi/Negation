@@ -1,0 +1,6 @@
+<Sentence id="9459">
+1.1	eVkkada	WQ	<fs af='eVkkada,adv,any,any,any,,0_adv,0_adv'>'>
+1.2	nuMci	PSP	<fs af='nuMci,avy,,,,,,'>
+1.3	vaccAnu	VM	<fs af='vaccu,v,any,sg,1,,A,A'>
+1.4	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

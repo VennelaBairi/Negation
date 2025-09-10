@@ -1,0 +1,9 @@
+<Sentence id="2066">
+1.1	oVkariki	PRP	<fs af='oVkaru,pn,mf,pl,3,,ki,ki'>
+1.2	pUnakaM	NN	<fs af='pUnakaM,n,any,sg,3,,0,0'>
+1.3	vaswe	VM	<fs af='vaccu,v,any,any,any,,we,we'>
+1.4	pakkanunna	NST	<fs af='pakkanunna,unk,,,,,,'>
+1.5	aMxarikI	PRP	<fs af='aMxaru,pn,mf,pl,3,,ki,ki_V'>
+1.6	rAvadaM	VM	<fs af='vaccu,v,any,any,any,,adaM,adaM'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

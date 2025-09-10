@@ -1,0 +1,8 @@
+<Sentence id="696">
+1.1	nela	NN	<fs af='nela,n,any,sg,3,,0,0'>
+1.2	caxunu	NN	<fs af='caxunu,adj,any,any,any,,0_adj,0_adj'>
+1.3	cesi	VM	<fs af='ceVyyi,v,any,any,any,,i,i'>
+1.4	viwwanAlu	NN	<fs af='viwwanaM,n,any,pl,3,,0,0'>
+1.5	calluwAru	VM	<fs af='callu,v,any,pl,2,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

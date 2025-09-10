@@ -1,0 +1,5 @@
+<Sentence id="7196">
+1.1	murikigA	RB	<fs af='murikigA,unk,,,,,,'>
+1.2	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

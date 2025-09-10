@@ -1,0 +1,138 @@
+sentence_4: 
+na kaXa ceVbuwAnu vinu
+na kaXa ceVppanu vinu  <fs af='vinu,v,any,pl,2,,aku,aku'>
+
+sentence_1003:
+nenu neraM ceyalexu.,నేను నేరం చేయలేదు., ceyalexu	VM	<fs af='ceVyyi,v,any,any,any,,a_lexu,a_lexu'>
+nenu neraM cesiMxi.,నేను నేరం చేసింది. ceyalexu	VM	<fs af='ceVyyi,v,any,any,any,,A,A'>
+
+sentence_1005,
+mIru mA xeSaM vaxilipoVMdi.,మీరు మా దేశం వదిలిపొండి., vaxilipoMdi	VM	<fs af='vaxilipo,v,any,pl,2,,AjFArWa,AjFArWa'>
+mIru mA xeSaM vaxilipo.,మీరు మా దేశం వదిలిపో. vaxilipoMdi	VM	<fs af='vaxilipo,v,any,pl,2,,aku,aku'>
+
+setence_1134,
+oVlYlu kAlipuMtuMxi.,ఒళ్లు కాలిపుంటుంది.,
+oVlYlu kAlipoxu.,ఒళ్లు కాలిపోదు.  kAlipowuMxi	VM	<fs af='kAlipo,v,fn,sg,3,,a,a'>
+
+sentence_1140,
+nuvveM Bayapadaku.,నువ్వేం భయపడకు.,
+nuvveM Bayapadu.,నువ్వేం భయపడు.
+
+sentence_1410,
+waravAwa moVkka cuttu unna kalupuni cewiwo wiyyAli.,తరవాత మొక్క చుట్టు ఉన్న కలుపుని చేతితో తియ్యాలి.,
+waravAwa moVkka cuttu uMdani kalupuni cewiwo wIyanekUdaxu.,తరవాత మొక్క చుట్టు ఉండని కలుపుని చేతితో తీయనేకూడదు.
+
+sentence_1411,
+alAge nAtina 35nuMdi 45 rojulalo maroVkasAri aMwarapu kqRi ceyAli.,అలాగే నాటిన 35నుండి 45 రోజులలో మరొకసారి అంతరపు కృషి చేయాలి.,
+alAge nAtani 35nuMdi 45 rojulalo maroVkasAri aMwarapu kqRi ceyanekUdaxu.,అలాగే నాటని 35నుండి 45 రోజులలో మరొకసారి అంతరపు కృషి చేయనేకూడదు.
+
+sentence_1195,
+I maMxulu reVMdu rojulu vAdaMdi.,ఈ మందులు రెండు రోజులు వాడండి.,
+I maMxulu reVMdu rojulu vAdu.,ఈ మందులు రెండు రోజులు వాడు. vAdaMdi	VM	<fs af='vAdu,v,any,pl,2,,aku,aku'>
+
+sentence_1212,
+eVMxukalA eduswuMxi.,ఎందుకలా ఏడుస్తుంది.,
+eVMxukalA edavaxu.,ఎందుకలా ఏడవదు.
+
+sentence_1273,
+raMgammaki pAlu padalexu.,రంగమ్మకి పాలు పడలేదు.,
+raMgammaki pAlu padiMxi.,రంగమ్మకి పాలు పడింది.
+
+
+######################################################################################
+
+sentence_1047,
+kAnI rUpAyalu levu.,కానీ రూపాయలు లేవు.,
+kAnI rUpAyalu galavu.,కానీ రూపాయలు గలవు.
+
+
+sentence_1006,
+mAxeSaM mAku avvAli.,మాదేశం మాకు అవ్వాలి.,
+mAxeSaM mAku avanekUdaxu.,మాదేశం మాకు అవనేకూడదు. VM	<fs af='avvu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+
+1009,vAru xAni mAtalu vinalexu.,వారు దాని మాటలు వినలేదు.,vAru xAni mAtalu viniMxi.,వారు దాని మాటలు వినింది.
+
+###################################################################################
+
+2 verbs problem:
+
+sentence_1012,
+nannu caMpinA velakoVxxI sIwArAmarAjulu pudawAru.,నన్ను చంపినా వేలకొద్దీ సీతారామరాజులు పుడతారు.,
+nannu caMpakunnA velakoVxxI sIwArAmarAjulu puttaru.,నన్ను చంపకున్నా వేలకొద్దీ సీతారామరాజులు పుట్టరు.
+any comb is also making sense gramatically
+
+setence_1173,
+AmeV xigipovAli gAnI maMxulu vAdakUdaxu.,ఆమె దిగిపోవాలి గానీ మందులు వాడకూడదు.,
+AmeV xigiponekUdaxu gAnI maMxulu vAdavaccu.,ఆమె దిగిపోనేకూడదు గానీ మందులు వాడవచ్చు.
+
+sentence_1180, ---even though it has 2 verbs, no matter the comb of verbs negation is fine 
+xIniki maMwrAlu veswe waggaxu.,దీనికి మంత్రాలు వేస్తే తగ్గదు.,
+xIniki maMwrAlu veyakuMte wagguwuMxi.,దీనికి మంత్రాలు వేయకుంటే తగ్గుతుంది. (negated both)
+దీనికి మంత్రాలు వేస్తే తగ్గుతుంది.
+దీనికి మంత్రాలు వేయకుంటే తగ్గదు.
+
+sentence_119,
+gadapa xAtakuMte mAku eVlA pUta gaduswuMxi?,గడప దాటకుంటే మాకు ఎలా పూట గడుస్తుంది?,
+gadapa xAtiwe mAku eVlA pUta gadavaxu?,గడప దాటితే మాకు ఎలా పూట గడవదు?
+
+sentence_2012,
+' xInni mAyaM ceswAnu cUdaMdi ' ani nimmakAyani jubbA cewuloki jAraviduswAdu.,' దీన్ని మాయం చేస్తాను చూడండి ' అని నిమ్మకాయని జుబ్బా చేతులోకి జారవిడుస్తాడు.,
+' xInni mAyaM ceVyyanu cUdu ' ani nimmakAyani jubbA cewuloki jAravidavadu.,' దీన్ని మాయం చెయ్యను చూడు ' అని నిమ్మకాయని జుబ్బా చేతులోకి జారవిడవడు.
+
+
+
+###################################################################################
+
+spelling problem:
+
+sentence_1079,
+kodini peVMciwe maMcadj lABaM.,కోడిని పెంచితే మంచడ్జ్ లాభం.,
+kodini peVMcakuMte maMcadj lABaM.,కోడిని పెంచకుంటే మంచడ్జ్ లాభం.
+
+sentence_1097,
+cewulo oVkadj rUpAyikUdA lexu.,చేతులో ఒకడ్జ్ రూపాయికూడా లేదు.,
+cewulo oVkadj rUpAyikUdA galaxu.,చేతులో ఒకడ్జ్ రూపాయికూడా గలదు.
+
+
+
+###################################################################################
+NPI problem:
+
+sentence_1086,
+yAxagiriki emI weVliyaxu.,యాదగిరికి ఏమీ తెలియదు.,
+yAxagiriki emI weVluswuMxi.,యాదగిరికి ఏమీ తెలుస్తుంది.
+
+setence_1136,
+wAyAriki emI wocalexu.,తాయారికి ఏమీ తోచలేదు.,
+wAyAriki emI wociMxi.,తాయారికి ఏమీ తోచింది.
+
+sentence_1144,
+pillAdiki maMxulu exi veyalexu.,పిల్లాడికి మందులు ఏది వేయలేదు.,
+pillAdiki maMxulu exi vesiMxi.,పిల్లాడికి మందులు ఏది వేసింది.
+
+sentence_1140,
+nuvveM Bayapadaku.,నువ్వేం భయపడకు.,
+nuvveM Bayapadu.,నువ్వేం భయపడు.
+
+sentence_1144,
+pillAdiki maMxulu exi veyalexu.,పిల్లాడికి మందులు ఏది వేయలేదు.,
+pillAdiki maMxulu exi vesiMxi.,పిల్లాడికి మందులు ఏది వేసింది.
+
+sentence_1154,
+kanumUrulo ammawalliki maMwraM veswAru.,కనుమూరులో అమ్మతల్లికి మంత్రం వేస్తారు.,
+kanumUrulo ammawalliki maMwraM veVyyaru.,కనుమూరులో అమ్మతల్లికి మంత్రం వెయ్యరు.
+
+sentence_1248,
+mA rAmuki iMwavaraku e tIkA veyiMcalexu.,మా రాముకి ఇంతవరకు ఏ టీకా వేయించలేదు.,
+mA rAmuki iMwavaraku e tIkA veyiMciMxi.,మా రాముకి ఇంతవరకు ఏ టీకా వేయించింది.
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,8 @@
+<Sentence id="8039">
+1.1	iravE	QC	<fs af='iravE,unk,,,,,,'>
+1.2	oVkatini	QC	<fs af='oVkati,n,any,sg,3,,ni,ni'>
+1.3	kalipi	VM	<fs af='kalupu,v,any,any,any,,i,i'>
+1.4	Unit	NN	<fs af='Unit,unk,,,,,,'>
+1.5	aMtAru	VM	<fs af='anu,v,any,pl,2,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

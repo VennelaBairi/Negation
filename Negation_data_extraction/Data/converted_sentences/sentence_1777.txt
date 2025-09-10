@@ -1,0 +1,13 @@
+<Sentence id="1777">
+1.1	wana	PRP	<fs af='wAnu,pn,mf,sg,3,,obl,obl'>
+1.2	kalYla	NN	<fs af='kannu,n,any,pl,3,,obl,obl'>
+1.3	eVxute	NST	<fs af='eVxuta,adv,any,any,any,,0_e_adv,0_e_adv'>
+1.4	ayixuvelaku	QC	<fs af='ayixuvelu,n,any,sg,3,,ki,ki'>
+1.5	ammina	VM	<fs af='ammu,v,any,any,any,,ina,ina'>
+1.6	cIra	NN	<fs af='cIra,n,any,sg,3,,0,0'>
+1.7	wanaku	PRP	<fs af='wAnu,pn,mf,sg,3,,ki,ki'>
+1.8	mUdu	QC	<fs af='mUdu,n,any,sg,3,,0,0'>
+1.9	velaku	QC	<fs af='veVyyi,n,any,pl,3,,ki,ki'>
+1.10	xorukuwoMxi	VM	<fs af='xorukuwoMxi,unk,,,,,,'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

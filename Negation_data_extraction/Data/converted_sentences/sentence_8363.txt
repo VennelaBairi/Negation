@@ -1,0 +1,6 @@
+<Sentence id="8363">
+1.1	XAnyakatakamane	NNP	<fs af='XAnyakatakamane,unk,,,,,,'>
+1.2	SAwavAhanula	NNP	<fs af='SAwavAhanudu,n,any,pl,3,,obl,obl'>
+1.3	rAjaXAni	NN	<fs af='rAjaXAni,n,any,sg,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

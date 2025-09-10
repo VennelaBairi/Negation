@@ -1,0 +1,7 @@
+<Sentence id="1643">
+1.1	alAMtappudu	NST	<fs af='alAMtappudu,avy,,,,,,'>
+1.2	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.3	xInni	PRP	<fs af='ixi,pn,fn,sg,3,,ni,ni'>
+1.4	wIseyiMcukovAli	VM	<fs af='wIseyiMcukovAli,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

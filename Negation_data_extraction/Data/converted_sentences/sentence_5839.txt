@@ -1,0 +1,8 @@
+<Sentence id="5839">
+1.1	piccipicci	JJ	<fs af='piccipicci,unk,,,,,,'>
+1.2	Alocanalu	NN	<fs af='Alocana,n,any,pl,3,,0,0'>
+1.3	mAni	VM	<fs af='mAnu,v,any,any,any,,i,i'>
+1.4	hAyigA	RB	<fs af='hAyi,n,any,sg,3,,gA,gA'>
+1.5	nixrapo	VM	<fs af='nixrapo,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="3210">
+1.1	cesexi	VM	<fs af='ceVyyi,v,any,any,any,,e_axi,e_axi'>
+1.2	leka	VAUX	<fs af='gala,v,any,any,any,,aka,aka'>
+1.3	xigevAlYlu	VM	<fs af='xigu,v,any,any,any,,e_vAlYlu,e_vAlYlu'>
+1.4	eVkkevAlYlanu	VM	<fs af='eVkkevAlYlu,pn,mf,pl,3,,ni,ni'>
+1.5	woSAru	VM	<fs af='woVyyi,v,any,pl,2,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

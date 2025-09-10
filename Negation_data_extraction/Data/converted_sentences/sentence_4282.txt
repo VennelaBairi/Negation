@@ -1,0 +1,7 @@
+<Sentence id="4282">
+1.1	awani	PRP	<fs af='awanu,pn,m,sg,3,,obl,obl'>
+1.2	cewilo	NN	<fs af='ceyi,n,any,sg,3,,lo,lo'>
+1.3	o	JJ	<fs af='o,avy,,,,,,'>
+1.4	kavaruMxi	VM	<fs af='kavaruMxi,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

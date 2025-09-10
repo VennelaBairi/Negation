@@ -1,0 +1,5 @@
+<Sentence id="4198">
+1.1	pakkaku	NST	<fs af='pakka,adv,any,any,any,,ku_adv,ku_adv'>
+1.2	jarigAdu	VM	<fs af='jari,n,any,sg,3,,gAdu,gAdu'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

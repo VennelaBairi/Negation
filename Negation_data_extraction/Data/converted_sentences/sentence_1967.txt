@@ -1,0 +1,4 @@
+<Sentence id="1967">
+1.1	amAyakulu	NN	<fs af='amAyakudu,n,any,pl,3,,0,0'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

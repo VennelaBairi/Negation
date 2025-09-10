@@ -1,0 +1,6 @@
+<Sentence id="1479">
+1.1	sarojaxi	NNP	<fs af='saroja,n,any,sg,3,,xi,xi'>
+1.2	iMkorakaM	NN	<fs af='iMkorakaM,n,any,sg,3,,0,0'>
+1.3	kaWa	NN	<fs af='kaWa,n,any,sg,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

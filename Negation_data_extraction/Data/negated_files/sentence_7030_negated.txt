@@ -1,0 +1,5 @@
+<Sentence id="7030">
+1.1	xAnne	PRP	<fs af='xAnne,unk,,,,,,'>
+1.2	moyaMdi	VM	<fs af='moVyyi,v,any,pl,2,,aku,aku'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

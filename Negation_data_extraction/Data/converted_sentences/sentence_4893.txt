@@ -1,0 +1,8 @@
+<Sentence id="4893">
+1.1	wOsu	NN	<fs af='wOsu,unk,,,,,,'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	weVlakapiMdi	NN	<fs af='weVlakapiMdi,n,any,sg,3,,0,0'>
+1.4	samapAlYlalo	NN	<fs af='samapAlYlalo,unk,,,,,,'>
+1.5	maMcivi	NN	<fs af='maMcivi,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

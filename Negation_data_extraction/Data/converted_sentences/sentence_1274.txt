@@ -1,0 +1,10 @@
+<Sentence id="1274">
+1.1	aMxuke	CC	<fs af='aMxuke,avy,,,,,,'>
+1.2	paMcaxAra	NN	<fs af='paMcaxAra,n,any,sg,3,,0,0'>
+1.3	nIlYlu	NN	<fs af='nIru,n,any,pl,3,,0,0'>
+1.4	wAgiswunnAnu	VM	<fs af='wAgiMcu,v,any,sg,1,,wunn,wunn'>
+1.5	ani	UT	<fs af='ani,avy,,,,,,'>
+1.6	aMxi	VM	<fs af='anu,v,fn,sg,3,,A,A'>
+1.7	rAjamma	NNP	<fs af='rAjamma,n,any,sg,3,,0,0'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

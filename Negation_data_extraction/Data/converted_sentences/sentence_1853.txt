@@ -1,0 +1,7 @@
+<Sentence id="1853">
+1.1	akkada	NST	<fs af='akkada,adv,any,any,any,,0_adv,0_adv'>
+1.2	yassEki	NN	<fs af='yassEki,unk,,,,,,'>
+1.3	jarigiMxi	VM	<fs af='jarugu,v,fn,sg,3,,A,A'>
+1.4	ceVppiMxi	VM	<fs af='ceVppu,v,fn,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

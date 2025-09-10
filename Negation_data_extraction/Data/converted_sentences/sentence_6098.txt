@@ -1,0 +1,18 @@
+<Sentence id="6098">
+1.1	600	QC	<fs af='600,num,,,,,,'>
+1.2	-	SYM	<fs af='<'>
+1.3	1000	QC	<fs af='1000,num,,,,,,'>
+1.4	saM	<fs af='saM||,,,,,,,'>	
+1.5	varaku	PSP	<fs af='varaku,avy,,,,,,'>'>
+1.6	pAliMcina	VM	<fs af='pAliMcu,v,any,any,any,,ina,ina'>
+1.7	rAjavaMSAlalo	NN	<fs af='rAjavaMSaM,n,any,pl,3,,lo,lo'>
+1.8	cAlYukyulu	NNP	<fs af='cAlYukyudu,n,any,pl,3,,0,0'>
+1.9	,	SYM	<fs af=',,punc,,,,,,'>
+1.10	kAlYiMgulu	NNP	<fs af='kAlYiMgulu,n,any,sg,3,,0,0'>
+1.11	,	SYM	<fs af=',,punc,,,,,,'>
+1.12	colYulu	NNP	<fs af='colYudu,n,any,pl,3,,0,0'>
+1.13	,	SYM	<fs af=',,punc,,,,,,'>
+1.14	rARtrakUtulu	NNP	<fs af='rARtrakUtudu,n,any,pl,3,,0,0'>
+1.15	pAliMcAru	VM	<fs af='pAliMcu,v,any,pl,2,,A,A'>
+1.16	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

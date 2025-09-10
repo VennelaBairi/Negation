@@ -1,0 +1,7 @@
+<Sentence id="684">
+1.1	Karcu	NN	<fs af='Karcu,avy,,,,,,'>
+1.2	250	QC	<fs af='250,num,,,,,,'>
+1.3	rUpAyalu	NN	<fs af='rUpAya,n,any,pl,3,,0,0'>
+1.4	miMcaxu	VM	<fs af='miMcu,v,fn,sg,3,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

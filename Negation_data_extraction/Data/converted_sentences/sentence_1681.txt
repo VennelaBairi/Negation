@@ -1,0 +1,10 @@
+<Sentence id="1681">
+1.1	roVmmullo	NN	<fs af='roVmmullo,unk,,,,,,'>
+1.2	gadda	NN	<fs af='gadda,n,any,sg,3,,0,0'>
+1.3	exEnA	WQ	<fs af='exi,pn,fn,sg,3,,Ena,Ena'>
+1.4	erpadiMxemo	VM	<fs af='erpadiMxemo,unk,,,,,,'>
+1.5	neVla	NN	<fs af='neVla,n,any,sg,3,,0,0'>
+1.6	neVlA	NN	<fs af='neVla,n,any,sg,3,,0,0_A'>
+1.7	cUcukoVMtuMdAli	VM	<fs af='cUcukoVMtuMdAli,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="290">
+1.1	wagina	VM	<fs af='wagu,v,any,any,any,,ina,ina'>
+1.2	dAktarlU	NN	<fs af='dAktar,n,any,pl,3,,I,I'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	narsulU	NN	<fs af='nars,n,any,pl,3,,I,I'>
+1.5	lekapovadaM	VM	<fs af='lekapo,v,any,any,any,,adaM,adaM'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

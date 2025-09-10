@@ -1,0 +1,15 @@
+<Sentence id="9303">
+1.1	paxahArava	QO	<fs af='paxahArava,unk,,,,,,'>
+1.2	rojuna	NN	<fs af='roju,n,any,sg,3,,na,na'>
+1.3	Ayana	PRP	<fs af='Ayana,pn,m,sg,3,,0,0'>
+1.4	kalYlu	NN	<fs af='kannu,n,any,pl,3,,0,0'>
+1.5	weVraci	VM	<fs af='weVracu,v,any,any,any,,i,i'>
+1.6	'	SYM	<fs af=',punc,,,,,,'>
+1.7	wawraBavaMwaH	UNK	<fs af='wawraBavaMwaH,unk,,,,,,'>
+1.8	kuwravarwaMwe	UNK	<fs af='kuwravarwaMwe,unk,,,,,,'>
+1.9	'	SYM	<fs af=',punc,,,,,,'>
+1.10	ani	UT	<fs af='ani,avy,,,,,,'>
+1.11	keka	NN	<fs af='keka,n,any,sg,3,,0,0'>
+1.12	veSAdu	VM	<fs af='veVyyi,v,m,sg,3,,A,A'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

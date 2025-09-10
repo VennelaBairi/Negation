@@ -1,0 +1,11 @@
+<Sentence id="1979">
+1.1	BUmi	NN	<fs af='BUmi,n,any,sg,3,,0,0'>
+1.2	lopalixi	NN	<fs af='lopala,adv,any,any,any,,xi_adv,xi_adv'>
+1.3	nuvvu	PRP	<fs af='nIvu,pn,any,sg,2,,0,0'>
+1.4	wIsuko	VM	<fs af='wiyyi,v,any,any,any,,koVn,koVn'>
+1.5	!	SYM	<fs af='!,punc,,,,,,'>
+1.6	kOlu	NN	<fs af='kOlu,n,any,sg,3,,0,0'>
+1.7	avasaraM	NN	<fs af='avasaraM,n,any,sg,3,,0,0'>
+1.8	lexu	VM	<fs af='gala,v,fn,sg,3,,a,a'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

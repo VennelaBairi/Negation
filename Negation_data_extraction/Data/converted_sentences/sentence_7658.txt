@@ -1,0 +1,8 @@
+<Sentence id="7658">
+1.1	amma	NN	<fs af='amma,n,any,sg,3,,0,0'>
+1.2	kUdA	PSP	<fs af='kUdA,avy,,,,,,'>'>
+1.3	vAdini	PRP	<fs af='vAdu,pn,m,sg,3,,nu,nu'>
+1.4	rAkRasudane	NN	<fs af='rAkRasudane,unk,,,,,,'>
+1.5	anexi	VM	<fs af='anu,v,any,any,any,,e_axi,e_axi'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

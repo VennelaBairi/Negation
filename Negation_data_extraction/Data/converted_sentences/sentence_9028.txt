@@ -1,0 +1,6 @@
+<Sentence id="9028">
+1.1	paMdiwulanu	NN	<fs af='paMdiw,n,any,pl,3,,ni,ni'>
+1.2	aMxarini	QF	<fs af='aMxaru,pn,mf,pl,3,,nu,nu'>'>
+1.3	kalusukunnAdu	VM	<fs af='kalusukunnAdu,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="6140">
+1.1	09	QC	<fs af='09,num,,,,,,'>
+1.2	SAwaMwo	NN	<fs af='SAwaM,n,any,sg,3,,wo,wo'>
+1.3	AMXrapraxeS	NNP	<fs af='AMXrapraxeS,n,any,sg,3,,0,0'>
+1.4	26va	QO	<fs af='26va,,,,,,,'>
+1.5	sWAnaM	NN	<fs af='sWAnaM,n,any,sg,3,,0,0'>
+1.6	AkramiswoMxi	VM	<fs af='AkramiMcu,v,fn,sg,3,,wunn,wunn'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

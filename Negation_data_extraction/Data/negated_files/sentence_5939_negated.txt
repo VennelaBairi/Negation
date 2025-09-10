@@ -1,0 +1,5 @@
+<Sentence id="5939">
+1.1	ayinA	CC	<fs af='avvu,v,any,any,any,,inA,inA'>
+1.2	ceVkkuceVxaralexu	VM	<fs af='ceVkkuceVxuru,v,any,any,any,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

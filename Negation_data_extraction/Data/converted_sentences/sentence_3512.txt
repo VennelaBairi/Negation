@@ -1,0 +1,11 @@
+<Sentence id="3512">
+1.1	EnA	CC	<fs af='EnA,avy,,,,,,'>
+1.2	30	QC	<fs af='30,num,,,,,,'>
+1.3	saMvawsarAlugA	RB	<fs af='saMvawsaraM,n,any,pl,3,,gA,gA'>
+1.4	awadoVka	PRP	<fs af='awadoVka,unk,,,,,,'>
+1.5	KExIgA	RB	<fs af='KExIgA,unk,,,,,,'>
+1.6	A	DEM	<fs af='A,avy,,,,,,'>
+1.7	jElulone	NN	<fs af='jElu,n,any,sg,3,,lo,lo_e'>
+1.8	uMtunnAdu	VM	<fs af='uMdu,v,m,sg,3,,wunn,wunn'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

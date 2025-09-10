@@ -1,0 +1,5 @@
+<Sentence id="5965">
+1.1	Bayapadinatle	VM	<fs af='Bayapadinatle,unk,,,,,,'>
+1.2	ayyiMxi	VM	<fs af='avvu,v,fn,sg,3,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,12 @@
+<Sentence id="6930">
+1.1	nelanu	NN	<fs af='nela,n,any,sg,3,,ni,ni'>
+1.2	batti	PSP	<fs af='batti,unk,,,,,,'>
+1.3	eVruvula	NN	<fs af='eVruvu,n,any,pl,3,,obl,obl'>
+1.4	vAdakaM	NN	<fs af='vAdakaM,n,any,sg,3,,0,0'>
+1.5	:	SYM	<fs af=':,punc,,,,,,'>
+1.6	yUriyA	NN	<fs af='yUriyA,n,any,sg,3,,0,0'>
+1.7	anni	QF	<fs af='anni,pn,any,pl,3,,0,0'>
+1.8	nelallo	NN	<fs af='nela,n,any,pl,3,,lo,lo'>
+1.9	veyavaccu	VM	<fs af='vecu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

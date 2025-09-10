@@ -1,0 +1,11 @@
+<Sentence id="5366">
+1.1	ceVMceVdu	QF	<fs af='ceVMceVdu,unk,,,,,,'>
+1.2	kirasanAyilu	NN	<fs af='kirasanAyilu,n,any,sg,3,,0,0'>
+1.3	(	SYM	<fs af='(,punc,,,,,,'>
+1.4	gyAs	NN	<fs af='gyAs,n,any,sg,3,,0,0'>
+1.5	_	SYM	<fs af='<'>
+1.6	nUneV	NN	<fs af='nUneV,n,any,sg,3,,0,0'>
+1.7	)	SYM	<fs af='),punc,,,,,,'>
+1.8	kalapAli	VM	<fs af='kalupu,v,any,any,any,,Ali,Ali'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,10 @@
+<Sentence id="8623">
+1.1	xUrAniki	NN	<fs af='xUraM,n,any,sg,3,,ki,ki'>
+1.2	A	DEM	<fs af='A,avy,,,,,,'>
+1.3	arapulo	NN	<fs af='arapu,n,any,sg,3,,lo,lo'>
+1.4	akRarAlavale	NN	<fs af='akRaraM,n,any,pl,3,,vale,vale'>
+1.5	vinipiMcinavAlYlaki	VM	<fs af='vinipiMcinavAlYlu,pn,mf,pl,3,,ki,ki'>
+1.6	koVMwa	QF	<fs af='koVMwa,pn,any,sg,3,,0,0'>
+1.7	AScaryaMvesiMxi	VM	<fs af='AScaryaMvesiMxi,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

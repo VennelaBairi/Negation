@@ -1,0 +1,8 @@
+<Sentence id="787">
+1.1	iwara	JJ	<fs af='iwara,n,any,sg,3,,0,0'>'>
+1.2	AkukUralu	NN	<fs af='AkukUra,n,any,pl,3,,0,0'>
+1.3	valeVne	PSP	<fs af='valeVne,unk,,,,,,'>
+1.4	cemakUranu	NN	<fs af='cemakUranu,unk,,,,,,'>
+1.5	vaMdukuMtAru	VM	<fs af='vaMdukuMtAru,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

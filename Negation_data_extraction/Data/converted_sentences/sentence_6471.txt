@@ -1,0 +1,8 @@
+<Sentence id="6471">
+1.1	rAmU	NNP	<fs af='rAmu,n,any,sg,3,,0,0_V'>
+1.2	wana	PRP	<fs af='wAnu,pn,mf,sg,3,,obl,obl'>
+1.3	cewini	NN	<fs af='ceyi,n,any,sg,3,,ni,ni'>
+1.4	eVwwaleka	VM	<fs af='eVwwagala,v,any,any,any,,aka,aka'>
+1.5	powunnAdu	VAUX	<fs af='po,v,m,sg,3,,wunn,wunn'>'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

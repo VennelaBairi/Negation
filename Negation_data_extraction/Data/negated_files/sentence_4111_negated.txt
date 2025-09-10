@@ -1,0 +1,8 @@
+<Sentence id="4111">
+1.1	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.2	svAmi	NN	<fs af='svAmi,n,any,sg,3,,0,0'>
+1.3	_svAmi	RDP	<fs af='_svAmi,,,,,,,'>
+1.4	samAXi	NN	<fs af='samAXi,n,any,sg,3,,0,0'>
+1.5	kAxu	VM	<fs af='avvu,v,fn,sg,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

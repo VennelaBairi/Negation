@@ -1,0 +1,11 @@
+<Sentence id="7282">
+1.1	A	DEM	<fs af='A,avy,,,,,,'>
+1.2	caxuvuku	NN	<fs af='caxuvu,n,any,sg,3,,ki,ki'>
+1.3	emi	WQ	<fs af='emi,avy,,,,,,'>
+1.4	nOkaru	NN	<fs af='nOkar,n,any,sg,3,,0,0'>
+1.5	xoVrukuwuMxi	VM	<fs af='xoVruku,v,fn,sg,3,,a,a'>
+1.6	!	SYM	<fs af='!,punc,,,,,,'>
+1.7	emI	WQ	<fs af='emI,avy,,,,,,'>
+1.8	xoVrakalexu	VM	<fs af='xoVruku,v,any,any,any,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

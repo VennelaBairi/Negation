@@ -1,0 +1,8 @@
+<Sentence id="4685">
+1.1	mArpu	NN	<fs af='mArpu,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	ixoVka	PRP	<fs af='ixoVka,unk,,,,,,'>
+1.4	pilli	NN	<fs af='pilli,n,any,sg,3,,0,0'>
+1.5	cepa	NN	<fs af='cepa,n,any,sg,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

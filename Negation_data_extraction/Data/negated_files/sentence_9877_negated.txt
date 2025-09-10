@@ -1,0 +1,10 @@
+<Sentence id="9877">
+1.1	reVMdo	QO	<fs af='reVMdu,n,any,sg,3,,0,0_o'>
+1.2	yuvakudu	NN	<fs af='yuvakudu,n,any,sg,3,,0,0'>
+1.3	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.4	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.5	Uriki	NN	<fs af='Uru,n,any,sg,3,,ki,ki'>
+1.6	roddu	NN	<fs af='roddu,n,any,sg,3,,0,0'>
+1.7	lexu	VM	<fs af='gala,v,fn,sg,3,,wA,wA'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

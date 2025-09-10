@@ -1,0 +1,7 @@
+<Sentence id="4149">
+1.1	ArAwriki	NN	<fs af='ArAwri,n,any,sg,3,,ki,ki'>
+1.2	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.3	Uriki	NN	<fs af='Uru,n,any,sg,3,,ki,ki'>
+1.4	cerAdu	VM	<fs af='ceru,v,m,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

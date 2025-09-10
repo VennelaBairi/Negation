@@ -1,0 +1,13 @@
+<Sentence id="6680">
+1.1	eVvarikEnA	WQ	<fs af='eVvarikEnA,avy,,,,,,'>
+1.2	plAstar	NN	<fs af='plAstar,n,any,sg,3,,0,0'>
+1.3	veyavalasoVccinappudu	VM	<fs af='veyavalasoVccinappudu,unk,,,,,,'>
+1.4	eVmukanu	NN	<fs af='eVmuka,n,any,sg,3,,ni,ni'>
+1.5	koVxxigA	RB	<fs af='koVxxi,adj,any,any,any,,gA_adj,gA_adj'>'>
+1.6	lAgi	VM	<fs af='lAgu,v,any,any,any,,i,i'>
+1.7	sarEna	JJ	<fs af='sarEna,n,any,sg,3,,0,0'>'>
+1.8	sWAnaMloniki	NN	<fs af='sWAnaM,n,any,sg,3,,lopalaki,lopalaki'>
+1.9	weVppiMcataM	VM	<fs af='weVppiMcu,v,any,any,any,,adaM,adaM'>
+1.10	avasaraM	NN	<fs af='avasaraM,n,any,sg,3,,0,0'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,5 @@
+<Sentence id="7593">
+1.1	jAneVdu	QF	<fs af='jAneVdu,n,any,sg,3,,0,0'>
+1.2	poVduguMtuMxi	VM	<fs af='poVduguMtuMxi,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

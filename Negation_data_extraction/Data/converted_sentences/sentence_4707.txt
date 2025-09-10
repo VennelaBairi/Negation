@@ -1,0 +1,7 @@
+<Sentence id="4707">
+1.1	cepala	NN	<fs af='cepa,n,any,pl,3,,obl,obl'>
+1.2	ceVruvulu	NN	<fs af='ceVruvu,n,any,pl,3,,0,0'>
+1.3	eVkkada	WQ	<fs af='eVkkada,adv,any,any,any,,0_adv,0_adv'>'>
+1.4	wayArucesukovAli	VM	<fs af='wayArucesukovAli,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="939">
+1.1	adigAdu	VM	<fs af='adigAdu,unk,,,,,,'>
+1.2	maro	QF	<fs af='maro,avy,,,,,,'>
+1.3	polIsu	NN	<fs af='polIs,n,any,sg,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

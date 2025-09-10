@@ -1,0 +1,7 @@
+<Sentence id="744">
+1.1	Karculu	NN	<fs af='Karculu,unk,,,,,,'>
+1.2	150	QC	<fs af='150,num,,,,,,'>
+1.3	rUpAyalu	NN	<fs af='rUpAya,n,any,pl,3,,0,0'>
+1.4	uMtuMxi	VM	<fs af='uMdu,v,fn,sg,3,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

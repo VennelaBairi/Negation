@@ -1,0 +1,9 @@
+<Sentence id="7504">
+1.1	eVvarEnA	WQ	<fs af='eVvarEnA,unk,,,,,,'>
+1.2	ticaru	NN	<fs af='ticaru,unk,,,,,,'>
+1.3	koVttabowe	VM	<fs af='koVttabowe,unk,,,,,,'>
+1.4	vAdu	PRP	<fs af='vAdu,pn,m,sg,3,,0,0'>
+1.5	gattigA	RB	<fs af='gatti,adj,any,any,any,,gA_adj,gA_adj'>
+1.6	aricevAdu	VM	<fs af='aruvu,v,any,any,any,,e_vAdu,e_vAdu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

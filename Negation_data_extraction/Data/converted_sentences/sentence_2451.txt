@@ -1,0 +1,8 @@
+<Sentence id="2451">
+1.1	ani	UT	<fs af='ani,avy,,,,,,'>
+1.2	rawwAlu	NNP	<fs af='rawwAlu,n,any,sg,3,,0,0'>
+1.3	dAktaruwo	NN	<fs af='dAktar,n,any,sg,3,,wo,wo'>
+1.4	oVkate	RP	<fs af='oVkati,n,any,sg,3,,0,0_e'>
+1.5	edupu	NN	<fs af='edupu,n,any,sg,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,11 @@
+<Sentence id="9292">
+1.1	kUrcuMdi	VM	<fs af='kUrcuMdu,v,any,any,any,,i,i'>
+1.2	kUrcuMdi	RDP	<fs af='kUrcuMdu,v,any,any,any,,i,i'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	SAswravewwalU	NN	<fs af='SAswravewwa,n,any,pl,3,,I,I'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	dAktarlU	NN	<fs af='dAktar,n,any,pl,3,,I,I'>
+1.7	visigi	VM	<fs af='visugu,v,any,any,any,,i,i'>
+1.8	veVlYlipoyinAru	VM	<fs af='veVlYlipo,v,any,pl,2,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

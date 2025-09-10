@@ -1,0 +1,13 @@
+<Sentence id="8649">
+1.1	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.2	emanukoVnnaxo	VM	<fs af='emanukoVnnaxo,unk,,,,,,'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.5	cewulawo	NN	<fs af='ceyi,n,any,pl,3,,wo,wo'>
+1.6	neVwwimIxa	NN	<fs af='neVwwi,n,any,sg,3,,mIxa,mIxa'>
+1.7	nIlYlu	NN	<fs af='nIru,n,any,pl,3,,0,0'>
+1.8	posukoVnnatlu	VM	<fs af='posukoVnnatlu,unk,,,,,,'>
+1.9	sEgaceyadaM	VM	<fs af='sEgaceyadaM,unk,,,,,,'>
+1.10	moVxalupeVttiMxi	VM	<fs af='moVxalupeVttu,v,fn,sg,3,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

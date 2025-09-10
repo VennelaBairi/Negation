@@ -1,0 +1,9 @@
+<Sentence id="8357">
+1.1	ikkadi	NST	<fs af='ikkada,adv,any,any,any,,yoVkka_adv,yoVkka_adv'>
+1.2	SrIkqRNuni	NNP	<fs af='SrIkqRNudu,n,any,sg,3,,obl,obl'>
+1.3	vigrahAnni	NN	<fs af='vigrahaM,n,any,sg,3,,ni,ni'>
+1.4	brahmanAyakudu	NNP	<fs af='brahmanAyakudu,unk,,,,,,'>
+1.5	prawiRTiMcinatlu	VM	<fs af='prawiRTiMcu,v,any,any,any,,ina_atlu,ina_atlu'>
+1.6	weVluswoMxi	VM	<fs af='weVluswoMxi,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

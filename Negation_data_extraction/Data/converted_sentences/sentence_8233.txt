@@ -1,0 +1,22 @@
+<Sentence id="8233">
+1.1	vijayanagaraM	NNP	<fs af='vijayanagaraM,n,any,sg,3,,0,0'>
+1.2	jillA	NN	<fs af='jillu,n,any,sg,3,,0,0_A'>
+1.3	garividi	NNP	<fs af='garividi,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	ciwwuru	NNP	<fs af='ciwwuru,unk,,,,,,'>
+1.6	jillA	NN	<fs af='jillu,n,any,sg,3,,0,0_A'>
+1.7	palamaneru	NNP	<fs af='palamaneru,unk,,,,,,'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	neVllUru	NNP	<fs af='neVllUru,n,any,sg,3,,0,0'>
+1.10	jillA	NN	<fs af='jillu,n,any,sg,3,,0,0_A'>
+1.11	ciMwalaxIvi	NNP	<fs af='ciMwalaxIvi,unk,,,,,,'>
+1.12	,	SYM	<fs af=',,punc,,,,,,'>
+1.13	mahabUbnagar	NNP	<fs af='mahabUbnagar,n,any,sg,3,,0,0'>
+1.14	jillA	NN	<fs af='jillu,n,any,sg,3,,0,0_A'>
+1.15	mahabUbnagar	NNP	<fs af='mahabUbnagar,n,any,sg,3,,0,0'>
+1.16	keMxrAlu	NN	<fs af='keMxraM,n,any,pl,3,,0,0'>
+1.17	iMxuku	PRP	<fs af='iMxuku,avy,,,,,,'>
+1.18	pani	NN	<fs af='pani,n,any,sg,3,,0,0'>
+1.19	ceswunnAyi	VM	<fs af='ceVyyi,v,n,pl,3,,wunn,wunn'>
+1.20	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

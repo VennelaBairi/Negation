@@ -1,0 +1,8 @@
+<Sentence id="9585">
+1.1	Iyanni	PRP	<fs af='Iyana,pn,m,sg,3,,ni,ni'>
+1.2	KExIgA	RB	<fs af='KExIgA,unk,,,,,,'>
+1.3	uMcakuMdA	VM	<fs af='uMcu,v,any,any,any,,akuMdA,akuMdA'>
+1.4	vaxalipeVttadaM	VM	<fs af='vaxalipeVttu,v,any,any,any,,adaM,adaM'>
+1.5	bAgalexu	VM	<fs af='bAgalexu,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

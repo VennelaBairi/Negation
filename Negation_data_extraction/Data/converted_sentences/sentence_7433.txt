@@ -1,0 +1,5 @@
+<Sentence id="7433">
+1.1	badiki	NN	<fs af='badi,n,any,sg,3,,ki,ki'>
+1.2	paMpiMxi	VM	<fs af='paMpu,v,fn,sg,3,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

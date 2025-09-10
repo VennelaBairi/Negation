@@ -1,0 +1,4 @@
+<Sentence id="2129">
+1.1	eVlA	WQ	<fs af='eVlA,avy,,,,,,'>
+1.2	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

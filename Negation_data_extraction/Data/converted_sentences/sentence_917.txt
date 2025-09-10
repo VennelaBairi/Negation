@@ -1,0 +1,6 @@
+<Sentence id="917">
+1.1	adavi	NN	<fs af='ada,n,any,sg,3,,vi_agr,vi_agr'>
+1.2	saMpaxanu	NN	<fs af='saMpaxa,n,any,sg,3,,ni,ni'>
+1.3	xocevAru	VM	<fs af='xocu,v,any,any,any,,e_vAru,e_vAru'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

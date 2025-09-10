@@ -1,0 +1,6 @@
+<Sentence id="9656">
+1.1	motArlu	NN	<fs af='motAru,n,any,pl,3,,0,0'>
+1.2	krikkirisi	VM	<fs af='krikkiriyu,v,any,any,any,,i,i'>
+1.3	poyinE	VM	<fs af='poyinE,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

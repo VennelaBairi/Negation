@@ -1,0 +1,8 @@
+<Sentence id="7909">
+1.1	jAnaki	NNP	<fs af='jAna,n,any,sg,3,,ki,ki'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	kamalala	NNP	<fs af='kamala,n,any,pl,3,,obl,obl'>
+1.4	sAvAsaM	NN	<fs af='sAvAsaM,n,any,sg,3,,0,0'>
+1.5	gattipadiMxi	VM	<fs af='gattipadu,v,fn,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

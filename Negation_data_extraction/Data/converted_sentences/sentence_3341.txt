@@ -1,0 +1,8 @@
+<Sentence id="3341">
+1.1	iMwalo	NST	<fs af='iMwa,n,any,sg,3,,lo,lo'>
+1.2	mari	QF	<fs af='mari,avy,,,,,,'>
+1.3	koVMxaru	PRP	<fs af='koVMxaru,pn,mf,pl,3,,0,0'>
+1.4	Aspawriloki	NN	<fs af='Aspawri,n,any,sg,3,,lopalaki,lopalaki'>
+1.5	parigeVwwAru	VM	<fs af='parigeVwwu,v,any,pl,2,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

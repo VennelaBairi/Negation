@@ -1,0 +1,8 @@
+<Sentence id="4660">
+1.1	3	QC	<fs af='3,num,,,,,,'>
+1.2	eVrramosu	NNP	<fs af='eVrramosu,unk,,,,,,'>
+1.3	:	SYM	<fs af=':,punc,,,,,,'>
+1.4	rohulAge	NNP	<fs af='rohulAge,unk,,,,,,'>
+1.5	uMtuMxi	VM	<fs af='uMdu,v,fn,sg,3,,a,a'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

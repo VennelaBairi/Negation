@@ -1,0 +1,20 @@
+<Sentence id="7458">
+1.1	Adaxi	NN	<fs af='Ada,n,any,sg,3,,xi,xi'>
+1.2	AdaxAni	NN	<fs af='AdaxA,n,any,sg,3,,ni,ni'>
+1.3	jIviwaM	NN	<fs af='jIviwaM,n,any,sg,3,,0,0'>
+1.4	aritAku	NN	<fs af='aritAku,unk,,,,,,'>
+1.5	lAMtixe	NN	<fs af='lAMtixe,unk,,,,,,'>
+1.6	kAvaccukAnI	VM	<fs af='kAvaccukAnI,unk,,,,,,'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	Adaxi	NN	<fs af='Ada,n,any,sg,3,,xi,xi'>
+1.9	mAwraM	PSP	<fs af='mAwraM,avy,,,,,,'>
+1.10	aritAku	NN	<fs af='aritAku,unk,,,,,,'>
+1.11	kAxu	VM	<fs af='avvu,v,fn,sg,3,,a,a'>
+1.12	AkurAyi	NN	<fs af='AkurAyi,n,any,sg,3,,0,0'>
+1.13	lAMtixi	NN	<fs af='lAMti,adj,any,any,any,,xi_adj,xi_adj'>
+1.14	!	SYM	<fs af='!,punc,,,,,,'>
+1.15	Adaxi	NN	<fs af='Ada,n,any,sg,3,,xi,xi'>
+1.16	pAlakuMda	NN	<fs af='pAlakuMda,n,any,sg,3,,0,0'>
+1.17	lAMtixi	NN	<fs af='lAMti,adj,any,any,any,,xi_adj,xi_adj'>
+1.18	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

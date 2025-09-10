@@ -1,0 +1,8 @@
+<Sentence id="4601">
+1.1	cepallo	NN	<fs af='cepa,n,any,pl,3,,lo,lo'>
+1.2	poRaka	NN	<fs af='poRakaM,n,any,sg,3,,obl,obl'>
+1.3	paxArXAlu	NN	<fs af='paxArXaM,n,any,pl,3,,0,0'>
+1.4	AXikaMgA	RB	<fs af='AXikaMgA,unk,,,,,,'>
+1.5	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

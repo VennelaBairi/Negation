@@ -1,0 +1,6 @@
+<Sentence id="1543">
+1.1	sarojaku	NNP	<fs af='saroja,n,any,sg,3,,ki,ki'>
+1.2	mari	RP	<fs af='mari,avy,,,,,,'>
+1.3	xikkemiti	NN	<fs af='xikkemiti,unk,,,,,,'>
+1.4	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

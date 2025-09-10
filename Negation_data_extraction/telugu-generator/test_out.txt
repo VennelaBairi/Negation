@@ -1,0 +1,21 @@
+<Sentence id="1">			
+1	((	NP	
+1.1	abc	NN	<fs af='vadoxaraloni,unk,,,,,,' poslcat="NM">
+	))		
+2	((	NP	
+2.1	xys	NNP	<fs af='gujarAw,n,,sg,,,0,0,' case_name='Nom'>
+	))		
+3	((	NP	
+3.1	uyz	NNP	<fs af='gOrav,unk,,,,,,' poslcat="NM">
+	))		
+4	((	NP	
+4.1	uiy	NN	<fs af='aBiyAn,n,,sg,,,0,0,' case_name='Nom'>
+4.2	lo	PSP	<fs af='lo,avy,,,,,,' poslcat="NM">
+	))		
+5	((	NP	
+5.1	pqrs	JJ	<fs af='praXAni,n,,sg,,,0,0,' poslcat="NM"  case_name='Nom'>
+5.2	stuv	NN	<fs af='prasaMgaM,n,,sg,,,0,0,' case_name='Nom'>
+5.4	ooo	SYM	<fs af='Adu,v,,sg,1,,iwi,iwi'>
+5.3	.	SYM	<fs af='&dot;,punc,,,,,,'>
+	))		
+</Sentence>			

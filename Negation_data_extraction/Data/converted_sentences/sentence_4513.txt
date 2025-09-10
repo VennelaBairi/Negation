@@ -1,0 +1,5 @@
+<Sentence id="4513">
+1.1	appulaku	NN	<fs af='appu,n,any,pl,3,,ki,ki'>
+1.2	vaddIlu	NN	<fs af='vaddIlu,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

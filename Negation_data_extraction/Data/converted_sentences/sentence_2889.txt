@@ -1,0 +1,10 @@
+<Sentence id="2889">
+1.1	rAnu	VM	<fs af='vaccu,v,any,sg,1,,a,a'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	ponU	VM	<fs af='ponU,unk,,,,,,'>
+1.4	ArumElYlani	NN	<fs af='ArumElYlani,unk,,,,,,'>
+1.5	kUdA	PSP	<fs af='kUdA,avy,,,,,,'>'>
+1.6	nAku	PRP	<fs af='nenu,pn,any,sg,1,,ki,ki'>
+1.7	weVlusu	VM	<fs af='weVlusu,avy,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

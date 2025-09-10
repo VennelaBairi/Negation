@@ -1,0 +1,13 @@
+<Sentence id="7467">
+1.1	virulu	NN	<fs af='viri,n,any,pl,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	warulu	NN	<fs af='wari,n,any,pl,3,,0,0'>
+1.4	girulu	NN	<fs af='giri,n,any,pl,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	gAlulu	NN	<fs af='gAli,n,any,pl,3,,0,0'>
+1.7	mawaM	NN	<fs af='mawaM,n,any,sg,3,,0,0'>
+1.8	lenivi	VM	<fs af='lenivi,unk,,,,,,'>
+1.9	kulaM	NN	<fs af='kulaM,n,any,sg,3,,0,0'>
+1.10	lenivi	VM	<fs af='lenivi,unk,,,,,,'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

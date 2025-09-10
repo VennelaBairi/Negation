@@ -1,0 +1,16 @@
+<Sentence id="1390">
+1.1	alAge	RB	<fs af='alAge,avy,,,,,,'>
+1.2	moVkkaku	NN	<fs af='moVkka,n,any,sg,3,,ki,ki'>
+1.3	moVkkaku	RDP	<fs af='moVkku,v,any,sg,2,,aku,aku'>'>
+1.4	maXya	NST	<fs af='maXya,n,any,sg,3,,0,0'>
+1.5	sumAru	NN	<fs af='sumAru,n,any,sg,3,,0,0'>
+1.6	20	QC	<fs af='20,num,,,,,,'>
+1.7	nuMdi	PSP	<fs af='nuMdi,avy,,,,,,'>
+1.8	30	QC	<fs af='30,num,,,,,,'>
+1.9	seVMtImItarla	NN	<fs af='seVMtImItar,n,any,pl,3,,obl,obl'>
+1.10	xUraM	NN	<fs af='xUraM,n,any,sg,3,,0,0'>
+1.11	uMdetatlu	VM	<fs af='uMdu,v,any,any,any,,e_atlu,e_atlu'>
+1.12	viwwanaM	NN	<fs af='viwwanaM,n,any,sg,3,,0,0'>
+1.13	veVyyAli	VM	<fs af='veVyyi,v,any,any,any,,Ali,Ali'>
+1.14	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

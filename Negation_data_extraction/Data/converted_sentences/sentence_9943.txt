@@ -1,0 +1,14 @@
+<Sentence id="9943">
+1.1	xeVyyame	NN	<fs af='xeVyyaM,n,any,sg,3,,0,0_e'>
+1.2	aMwa	QF	<fs af='aMwa,adj,any,any,any,,0_adj,0_adj'>
+1.3	pani	NN	<fs af='pani,n,any,sg,3,,0,0'>
+1.4	cesiMxani	VM	<fs af='ceVyyi,v,fn,sg,3,,A_ani,A_ani'>
+1.5	Bayapadi	VM	<fs af='Bayapadu,v,any,any,any,,i,i'>
+1.6	keka	NN	<fs af='keka,n,any,sg,3,,0,0'>
+1.7	peVtti	VM	<fs af='peVttu,v,any,any,any,,i,i'>
+1.8	uMtAdani	VAUX	<fs af='uMdu,v,m,sg,3,,wA_ani,wA_ani'>
+1.9	snehiwulaku	NN	<fs af='snehiwudu,n,any,pl,3,,ki,ki'>
+1.10	arWaM	NN	<fs af='arWaM,n,any,sg,3,,0,0'>
+1.11	ayiMxi	VM	<fs af='avvu,v,fn,sg,3,,A,A'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

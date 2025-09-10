@@ -1,0 +1,7 @@
+<Sentence id="1275">
+1.1	biddanu	NN	<fs af='bidda,n,any,sg,3,,ni,ni'>
+1.2	walli	NN	<fs af='walli,n,any,sg,3,,0,0'>
+1.3	pakkana	NST	<fs af='pakkana,unk,,,,,,'>
+1.4	padukobeVttAli	VM	<fs af='padukobeVttu,v,any,any,any,,Ali,Ali'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

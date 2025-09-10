@@ -1,0 +1,6 @@
+<Sentence id="7463">
+1.1	virulakunnaxi	VM	<fs af='virulakunnaxi,unk,,,,,,'>
+1.2	e	WQ	<fs af='e,avy,,,,,,'>
+1.3	kulaM	NN	<fs af='kulaM,n,any,sg,3,,0,0'>
+1.4	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

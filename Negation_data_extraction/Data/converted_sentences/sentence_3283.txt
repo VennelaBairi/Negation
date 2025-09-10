@@ -1,0 +1,8 @@
+<Sentence id="3283">
+1.1	kalikAlaM	RDP	<fs af='kalikaM,n,any,pl,3,,ni_agr,ni_agr'>
+1.2	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.3	anukuMtU	VM	<fs af='anukuMtU,unk,,,,,,'>
+1.4	wala	NN	<fs af='wala,n,any,sg,3,,0,0'>
+1.5	bAxukunnAru	VM	<fs af='bAxukunnAru,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

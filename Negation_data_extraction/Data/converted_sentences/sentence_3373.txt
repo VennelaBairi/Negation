@@ -1,0 +1,7 @@
+<Sentence id="3373">
+1.1	ayinA	CC	<fs af='avvu,v,any,any,any,,inA,inA'>
+1.2	wiMdike	NN	<fs af='wiMdi,n,any,sg,3,,ki,ki_e'>
+1.3	cAlexi	VM	<fs af='cAlu,v,any,any,any,,e_axi,e_axi'>
+1.4	kAxu	VAUX	<fs af='avvu,v,fn,sg,3,,a,a'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

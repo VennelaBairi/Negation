@@ -1,0 +1,8 @@
+<Sentence id="3567">
+1.1	awadi	PRP	<fs af='awadi,unk,,,,,,'>
+1.2	vayasu	NN	<fs af='vayasu,n,any,sg,3,,0,0'>
+1.3	60	QC	<fs af='60,num,,,,,,'>
+1.4	saMvawsarAlu	NN	<fs af='saMvawsaraM,n,any,pl,3,,0,0'>
+1.5	uMdavaccu	VM	<fs af='uMdu,v,any,any,any,,a_rAxu,a_rAxu'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

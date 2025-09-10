@@ -1,0 +1,8 @@
+<Sentence id="6421">
+1.1	ivi	PRP	<fs af='ixi,pn,fn,pl,3,,0,0'>
+1.2	mattini	NN	<fs af='matti,n,any,sg,3,,ni,ni'>
+1.3	boVriya	NN	<fs af='boVriya,n,any,sg,3,,0,0'>
+1.4	muMxu	NST	<fs af='muMxu,adv,any,any,any,,0_adv,0_adv'>
+1.5	poswAyi	VM	<fs af='poVyyi,v,n,pl,3,,a,a'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

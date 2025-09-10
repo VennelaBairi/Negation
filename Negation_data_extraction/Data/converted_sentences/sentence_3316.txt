@@ -1,0 +1,7 @@
+<Sentence id="3316">
+1.1	tElar_ki	NN	<fs af='tElar_ki,,,,,,,'>
+1.2	eM	WQ	<fs af='eM,avy,,,,,,'>
+1.3	ceyAlo	VM	<fs af='ceVyyi,v,any,any,any,,Ali,Ali_o'>
+1.4	wocalexu	VM	<fs af='wocu,v,any,any,any,,a_lexu,a_lexu'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

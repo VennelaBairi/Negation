@@ -1,0 +1,9 @@
+<Sentence id="8162">
+1.1	pillala	NN	<fs af='pilla,n,any,pl,3,,obl,obl'>
+1.2	rakRaNa	NN	<fs af='rakRaNa,n,any,sg,3,,0,0'>
+1.3	goVrreV	NN	<fs af='goVrreV,n,any,sg,3,,0,0'>
+1.4	pillalanu	NN	<fs af='pilla,n,any,pl,3,,ni,ni'>
+1.5	sarigA	RB	<fs af='sariga,n,any,sg,3,,0,0_A'>'>
+1.6	kApAdAli	VM	<fs af='kApAdu,v,any,any,any,,Ali,Ali'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

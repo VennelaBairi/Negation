@@ -1,0 +1,8 @@
+<Sentence id="4918">
+1.1	uppulo	NN	<fs af='uppu,n,any,sg,3,,lo,lo'>
+1.2	vesi	VM	<fs af='veVyyi,v,any,any,any,,i,i'>
+1.3	UraveyadaM	VM	<fs af='UraveyadaM,unk,,,,,,'>
+1.4	maroVka	JJ	<fs af='maroVka,avy,,,,,,'>
+1.5	paxXawi	NN	<fs af='paxXawi,n,any,sg,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

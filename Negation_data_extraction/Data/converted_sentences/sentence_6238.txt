@@ -1,0 +1,8 @@
+<Sentence id="6238">
+1.1	SivarAwrinAdu	NN	<fs af='SivarAwrinAdu,unk,,,,,,'>
+1.2	ikkada	NST	<fs af='ikkada,adv,any,any,any,,0_adv,0_adv'>
+1.3	viSeRa	JJ	<fs af='viSeRaM,n,any,sg,3,,obl,obl'>
+1.4	uwsavAlu	NN	<fs af='uwsavaM,n,any,pl,3,,0,0'>
+1.5	jaruguwAyi	VM	<fs af='jarugu,v,n,pl,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

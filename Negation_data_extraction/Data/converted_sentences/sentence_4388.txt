@@ -1,0 +1,6 @@
+<Sentence id="4388">
+1.1	vAraMxarilonU	PRP	<fs af='vAraMxaru,pn,mf,pl,3,,lo,lo_V'>
+1.2	reNuke	NNP	<fs af='reNu,n,any,sg,3,,ki,ki_e'>
+1.3	bAguMxi	VM	<fs af='bAguMdu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,10 @@
+<Sentence id="8686">
+1.1	mqgaM	NN	<fs af='mqgaM,n,any,sg,3,,0,0'>
+1.2	katakatAlavaMka	NN	<fs af='katakatAlavaMka,unk,,,,,,'>
+1.3	cUpiMci	VM	<fs af='cUpiMcu,v,any,any,any,,i,i'>
+1.4	ivi	PRP	<fs af='ixi,pn,fn,pl,3,,0,0'>
+1.5	eVMxuku	WQ	<fs af='eVMxuku,avy,,,,,,'>
+1.6	annatlu	UT	<fs af='annatlu,avy,,,,,,'>
+1.7	praSniMciMxi	VM	<fs af='praSniMcu,v,fn,sg,3,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

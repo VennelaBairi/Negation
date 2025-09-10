@@ -1,0 +1,6 @@
+<Sentence id="3172">
+1.1	kASIkEnA	NNP	<fs af='kASIkEnA,unk,,,,,,'>
+1.2	kAlinadakane	NN	<fs af='kAlinadaka,n,any,sg,3,,ni,ni_e'>
+1.3	poyevAlYlaM	VM	<fs af='poyevAlYlu,pn,mf,pl,3,,nu,nu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

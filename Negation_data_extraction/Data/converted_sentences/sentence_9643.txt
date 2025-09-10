@@ -1,0 +1,13 @@
+<Sentence id="9643">
+1.1	Ayanaku	PRP	<fs af='Ayana,pn,m,sg,3,,ki,ki'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	odalu	NN	<fs af='oda,n,any,pl,3,,0,0'>
+1.4	xAkA	PSP	<fs af='xAka,n,any,sg,3,,0,0_A'>'>
+1.5	motAru	NN	<fs af='motAru,n,any,sg,3,,0,0'>
+1.6	pogA	VM	<fs af='po,v,any,any,any,,a_gA,a_gA'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	Wemsu	NNP	<fs af='Wemsu,n,any,sg,3,,0,0'>
+1.9	naxi	NN	<fs af='naxi,n,any,sg,3,,0,0'>
+1.10	kanipiMciMxi	VM	<fs af='kanipiMcu,v,fn,sg,3,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

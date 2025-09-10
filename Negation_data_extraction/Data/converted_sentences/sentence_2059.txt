@@ -1,0 +1,12 @@
+<Sentence id="2059">
+1.1	karpUraM	NN	<fs af='karpUraM,n,any,sg,3,,0,0'>
+1.2	ivvAli	VM	<fs af='ivvu,v,any,any,any,,Ali,Ali'>
+1.3	anukuMte	VM	<fs af='anukuMte,unk,,,,,,'>
+1.4	sulaBaMgA	RB	<fs af='sulaBaM,n,any,sg,3,,gA,gA'>
+1.5	poVdi	NN	<fs af='poVdi,n,any,sg,3,,0,0'>
+1.6	ayye	VM	<fs af='avvu,v,any,any,any,,e,e'>
+1.7	karpUrapu	NN	<fs af='karpUraM,n,any,sg,3,,obl,obl'>
+1.8	gaddalu	NN	<fs af='gadda,n,any,pl,3,,0,0'>
+1.9	wIsukovAli	VM	<fs af='wIsukovAli,unk,,,,,,'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

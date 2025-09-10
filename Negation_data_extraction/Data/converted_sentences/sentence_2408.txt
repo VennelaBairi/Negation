@@ -1,0 +1,5 @@
+<Sentence id="2408">
+1.1	vAlYlaxi	NN	<fs af='vAlYlu,pn,mf,pl,3,,xi,xi'>
+1.2	siripuraM	NNP	<fs af='siripuraM,n,any,sg,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

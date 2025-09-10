@@ -1,0 +1,8 @@
+<Sentence id="6087">
+1.1	mahABArawaMlo	NNP	<fs af='mahABArawaM,n,any,sg,3,,lo,lo'>
+1.2	AMXrula	NNP	<fs af='AMXrudu,n,any,pl,3,,obl,obl'>
+1.3	guriMci	PSP	<fs af='guriMci,avy,,,,,,'>
+1.4	praswAvana	NN	<fs af='praswAvana,n,any,sg,3,,0,0'>
+1.5	kanipiswuMxi	VM	<fs af='kanipiMcu,v,fn,sg,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

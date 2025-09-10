@@ -1,0 +1,6 @@
+<Sentence id="8037">
+1.1	ibbadi	NN	<fs af='ibbadi,n,any,sg,3,,0,0'>
+1.2	mubbadi	ECH	<fs af='mubbadi,unk,,,,,,'>
+1.3	lABaM	NN	<fs af='lABaM,n,any,sg,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

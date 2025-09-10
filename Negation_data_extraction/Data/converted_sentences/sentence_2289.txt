@@ -1,0 +1,7 @@
+<Sentence id="2289">
+1.1	ixi	PRP	<fs af='ixi,pn,fn,sg,3,,0,0'>
+1.2	cAlA	INTF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.3	apAyakaramEna	JJ	<fs af='apAyakaraM,n,any,sg,3,,Ena,Ena'>
+1.4	rogaM	NN	<fs af='rogaM,n,any,sg,3,,0,0'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

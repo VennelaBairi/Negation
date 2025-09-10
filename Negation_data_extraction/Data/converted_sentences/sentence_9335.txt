@@ -1,0 +1,6 @@
+<Sentence id="9335">
+1.1	axivaraku	NST	<fs af='axivaraku,adv,any,any,any,,0_adv,0_adv'>
+1.2	paMdlu	NN	<fs af='paMdu,n,any,pl,3,,0,0'>
+1.3	winevAdu	VM	<fs af='winu,v,any,any,any,,e_vAdu,e_vAdu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

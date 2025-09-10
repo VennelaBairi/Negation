@@ -1,0 +1,10 @@
+<Sentence id="6105">
+1.1	1000	QC	<fs af='1000,num,,,,,,'>
+1.2	nuMdi	PSP	<fs af='nuMdi,avy,,,,,,'>
+1.3	1300	QC	<fs af='1300,num,,,,,,'>
+1.4	saM	<fs af='saM||,,,,,,,'>	
+1.5	kAlaMlo	NN	<fs af='kAlaM,n,any,sg,3,,lo,lo'>
+1.6	kAkawIyulu	NNP	<fs af='kAkawIyudu,n,any,pl,3,,0,0'>
+1.7	pAliMcAru	VM	<fs af='pAliMcu,v,any,pl,2,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

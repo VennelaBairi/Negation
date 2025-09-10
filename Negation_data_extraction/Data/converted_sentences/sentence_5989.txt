@@ -1,0 +1,6 @@
+<Sentence id="5989">
+1.1	xAnine	PRP	<fs af='axi,pn,fn,sg,3,,ni,ni_e'>
+1.2	gattigA	RB	<fs af='gatti,adj,any,any,any,,gA_adj,gA_adj'>
+1.3	nammAvu	VM	<fs af='nammu,v,any,sg,2,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

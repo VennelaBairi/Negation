@@ -1,0 +1,10 @@
+<Sentence id="3474">
+1.1	ilA	RB	<fs af='ilA,avy,,,,,,'>'>
+1.2	ceyadAniki	VM	<fs af='ceyadaM,n,any,sg,3,,ki,ki'>
+1.3	cAlA	QF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.4	samayaM	NN	<fs af='samayaM,n,any,sg,3,,0,0'>
+1.5	patti	VM	<fs af='pattu,v,any,any,any,,i,i'>
+1.6	uMtuMxi	VAUX	<fs af='uMdu,v,fn,sg,3,,wA,wA'>'>
+1.7	gaxU	RP	<fs af='gaxU,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

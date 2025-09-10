@@ -1,0 +1,9 @@
+<Sentence id="6643">
+1.1	virigina	VM	<fs af='virugu,v,any,any,any,,ani,ani'>
+1.2	BAgaMloni	NN	<fs af='BAgaM,n,any,sg,3,,loni,loni'>
+1.3	rakwanAlYAlU	NN	<fs af='rakwanAlYaM,n,any,pl,3,,0,0_V'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	narAlU	NN	<fs af='naraM,n,any,pl,3,,0,0_V'>
+1.6	parIkRiswAru	VM	<fs af='parIkRiMcu,v,any,pl,2,,a,a'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

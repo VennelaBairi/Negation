@@ -1,0 +1,9 @@
+<Sentence id="5838">
+1.1	vAtiki	PRP	<fs af='axi,pn,fn,pl,3,,ki,ki'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	nI	PRP	<fs af='nIvu,pn,any,sg,2,,obl,obl'>
+1.4	prANaniki	NN	<fs af='prANaniki,unk,,,,,,'>
+1.5	emiti	WQ	<fs af='emiti,avy,,,,,,'>
+1.6	laMkeV	NN	<fs af='laMkeV,n,any,sg,3,,0,0'>
+1.7	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

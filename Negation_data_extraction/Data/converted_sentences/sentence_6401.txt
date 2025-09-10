@@ -1,0 +1,6 @@
+<Sentence id="6401">
+1.1	ive	PRP	<fs af='ixi,pn,fn,pl,3,,0,0_e'>
+1.2	muMxu	NST	<fs af='muMxu,adv,any,any,any,,0_adv,0_adv'>
+1.3	palYlu	NN	<fs af='padi,n,any,pl,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

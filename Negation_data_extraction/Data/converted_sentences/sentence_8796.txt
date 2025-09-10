@@ -1,0 +1,8 @@
+<Sentence id="8796">
+1.1	saMskqwaMlonuMci	NNP	<fs af='saMskqwaM,n,any,sg,3,,lonuMdi,lonuMdi'>
+1.2	puttina	VM	<fs af='puttu,v,any,any,any,,ina,ina'>
+1.3	BARalu	NN	<fs af='BARa,n,any,pl,3,,0,0'>
+1.4	cAlA	INTF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.5	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

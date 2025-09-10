@@ -1,0 +1,9 @@
+<Sentence id="9259">
+1.1	dA	NN	<fs af='d,n,any,sg,3,,0,0_A'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	avunu	VM	<fs af='avvu,v,any,sg,3,,uxu,uxu'>
+1.4	kAxu	VM	<fs af='avvu,v,fn,sg,3,,a,a'>
+1.5	weVliyakuMdA	VM	<fs af='weVliyu,v,any,any,any,,akuMdA,akuMdA'>
+1.6	vuMxi	VAUX	<fs af='vuMdu,v,fn,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

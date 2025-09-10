@@ -1,0 +1,12 @@
+<Sentence id="7101">
+1.1	magavAriki	NN	<fs af='magavAriki,unk,,,,,,'>
+1.2	25	QC	<fs af='25,num,,,,,,'>
+1.3	saMvawsarAlu	NN	<fs af='saMvawsaraM,n,any,pl,3,,0,0'>
+1.4	rAkuMdA	VM	<fs af='vaccu,v,any,any,any,,akuMdA,akuMdA'>
+1.5	vivAhaM	NN	<fs af='vivAhaM,n,any,sg,3,,0,0'>
+1.6	ceyakUdaxu	VM	<fs af='ceVyyi,v,any,any,any,,a_kUdaxu,a_kUdaxu'>
+1.7	ani	UT	<fs af='ani,avy,,,,,,'>
+1.8	niyamaM	NN	<fs af='niyamaM,n,any,sg,3,,0,0'>
+1.9	peVttukovAli	VM	<fs af='peVttukovAli,unk,,,,,,'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

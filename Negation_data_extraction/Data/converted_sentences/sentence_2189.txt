@@ -1,0 +1,11 @@
+<Sentence id="2189">
+1.1	koVttaMlo	NN	<fs af='koVttaM,n,any,sg,3,,lo,lo'>
+1.2	peda	NN	<fs af='peda,n,any,sg,3,,0,0'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	Igalu	NN	<fs af='Iga,n,any,pl,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	xomalu	NN	<fs af='xoma,n,any,pl,3,,0,0'>
+1.7	lekuMdA	VM	<fs af='gala,v,any,any,any,,akuMdA,akuMdA'>
+1.8	cUcukovAli	VM	<fs af='cUcukovAli,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

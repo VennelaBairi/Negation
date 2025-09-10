@@ -1,0 +1,9 @@
+<Sentence id="2031">
+1.1	kannu	NN	<fs af='kannu,n,any,sg,3,,0,0'>
+1.2	mUsi	VM	<fs af='muyyi,v,any,any,any,,i,i'>
+1.3	weVrice	VM	<fs af='weVruvu,v,any,any,any,,e,e'>
+1.4	lopala	NST	<fs af='lopala,adv,any,any,any,,0_adv,0_adv'>
+1.5	pani	NN	<fs af='pani,n,any,sg,3,,0,0'>
+1.6	mugiMcevAdu	VM	<fs af='mugiMcu,v,any,any,any,,e_vAdu,e_vAdu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

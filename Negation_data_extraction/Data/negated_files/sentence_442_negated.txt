@@ -1,0 +1,4 @@
+<Sentence id="442">
+1.1	palakalexu	VM	<fs af='paluku,v,any,any,any,,A,A'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

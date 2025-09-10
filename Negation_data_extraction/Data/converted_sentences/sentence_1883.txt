@@ -1,0 +1,18 @@
+<Sentence id="1883">
+1.1	eVvarnEnA	WQ	<fs af='eVvarnEnA,unk,,,,,,'>
+1.2	mosaM	NN	<fs af='mosaM,n,any,sg,3,,0,0'>
+1.3	ceswAranukoVnnA	VM	<fs af='ceswAranukoVnnA,unk,,,,,,'>
+1.4	ixi	PRP	<fs af='ixi,pn,fn,sg,3,,0,0'>
+1.5	cAlA	INTF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.6	wamARA	NN	<fs af='wamARA,n,any,sg,3,,0,0'>
+1.7	saMGatana	NN	<fs af='saMGatana,n,any,sg,3,,0,0'>
+1.8	anipiMci	VM	<fs af='anipiMcu,v,any,any,any,,i,i'>
+1.9	,	SYM	<fs af=',,punc,,,,,,'>
+1.10	Uri	NN	<fs af='Uru,n,any,sg,3,,obl,obl'>
+1.11	nuMci	PSP	<fs af='nuMci,avy,,,,,,'>
+1.12	vaccina	VM	<fs af='vaccu,v,any,any,any,,ina,ina'>
+1.13	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.14	vAlaMtIruku	NN	<fs af='vAlaMtIru,n,any,sg,3,,ki,ki'>
+1.15	ceVppAnu	VM	<fs af='ceVppu,v,any,sg,1,,A,A'>
+1.16	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

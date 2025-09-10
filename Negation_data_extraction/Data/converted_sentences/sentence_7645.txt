@@ -1,0 +1,8 @@
+<Sentence id="7645">
+1.1	avi	PRP	<fs af='axi,pn,fn,pl,3,,0,0'>
+1.2	rojaMwA	NN	<fs af='rojaMwA,unk,,,,,,'>
+1.3	guturA	RB	<fs af='guturA,unk,,,,,,'>
+1.4	guturA	RDP	<fs af='guturA,unk,,,,,,'>
+1.5	aMtuMdevi	VM	<fs af='aMtuMdevi,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

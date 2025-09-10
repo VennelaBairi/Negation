@@ -1,0 +1,8 @@
+<Sentence id="708">
+1.1	callina	VM	<fs af='callu,v,any,any,any,,ina,ina'>
+1.2	mUdu	QC	<fs af='mUdu,n,any,sg,3,,0,0'>
+1.3	vArAlaku	NN	<fs af='vArA,n,any,pl,3,,ki,ki'>
+1.4	reVmmalu	NN	<fs af='reVmma,n,any,pl,3,,0,0'>
+1.5	koswAru	VM	<fs af='koVyyi,v,any,pl,2,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

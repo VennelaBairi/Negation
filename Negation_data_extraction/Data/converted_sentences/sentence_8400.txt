@@ -1,0 +1,7 @@
+<Sentence id="8400">
+1.1	maMdanikeSvarame	NNP	<fs af='maMdanikeSvarame,unk,,,,,,'>
+1.2	kAlakrameNA	NN	<fs af='kAlakrameNa,n,any,sg,3,,0,0_A'>
+1.3	maNikeSvaraMgA	NNP	<fs af='maNikeSvaraMgA,unk,,,,,,'>
+1.4	mAriMxi	VM	<fs af='mAru,v,fn,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

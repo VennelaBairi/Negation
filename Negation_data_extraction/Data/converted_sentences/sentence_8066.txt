@@ -1,0 +1,9 @@
+<Sentence id="8066">
+1.1	goVrreVlanu	NN	<fs af='goVrreV,n,any,pl,3,,ni,ni'>
+1.2	xAtiMcadaM	VM	<fs af='xAtiMcu,v,any,any,any,,adaM,adaM'>
+1.3	goVrreVla	NN	<fs af='goVrreV,n,any,pl,3,,obl,obl'>
+1.4	peVMpakaMlo	NN	<fs af='peVMpakaM,n,any,sg,3,,lo,lo'>
+1.5	meVlakuva	NN	<fs af='meVlakuva,n,any,sg,3,,0,0'>
+1.6	pAtiMcAli	VM	<fs af='pAtiMcu,v,any,any,any,,Ali,Ali'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

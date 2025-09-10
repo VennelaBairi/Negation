@@ -1,0 +1,7 @@
+<Sentence id="6546">
+1.1	cUdatAniki	VM	<fs af='cUdataM,n,any,sg,3,,ki,ki'>
+1.2	axoVka	PRP	<fs af='axoVka,n,any,sg,3,,0,0'>'>
+1.3	katteVpullalA	NN	<fs af='katteVpullalA,unk,,,,,,'>
+1.4	uMxi	VM	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

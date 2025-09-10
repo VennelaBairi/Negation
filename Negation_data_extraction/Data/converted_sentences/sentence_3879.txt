@@ -1,0 +1,9 @@
+<Sentence id="3879">
+1.1	lekuMte	VM	<fs af='gala,v,any,any,any,,akapowe,akapowe'>
+1.2	maniRine	NN	<fs af='maniRine,unk,,,,,,'>
+1.3	wIsukupowuMxi	VM	<fs af='wIsukupowuMxi,unk,,,,,,'>
+1.4	ani	UT	<fs af='ani,avy,,,,,,'>
+1.5	annAnu	VM	<fs af='anu,v,any,sg,1,,A,A'>
+1.6	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,19 @@
+<Sentence id="849">
+1.1	xoVrakAli	VM	<fs af='xoVruku,v,any,any,any,,Ali,Ali'>
+1.2	gAni	RP	<fs af='gAni,avy,,,,,,'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	mAMsaM	NN	<fs af='mAMsaM,n,any,sg,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	cepala	NN	<fs af='cepa,n,any,pl,3,,obl,obl'>
+1.7	kUrallo	NN	<fs af='kUra,n,any,pl,3,,lo,lo'>
+1.8	xInini	PRP	<fs af='ixi,pn,fn,sg,3,,nu,nu'>
+1.9	wappaka	VM	<fs af='wappu,v,any,any,any,,aka,aka'>
+1.10	veyavalasiMxe	VM	<fs af='veyavalayu,v,fn,sg,3,,A,A_e'>
+1.11	!	SYM	<fs af='!,punc,,,,,,'>
+1.12	ixi	PRP	<fs af='ixi,pn,fn,sg,3,,0,0'>
+1.13	suvAsanagA	RB	<fs af='suvAsana,n,any,sg,3,,gA,gA'>
+1.14	,	SYM	<fs af=',,punc,,,,,,'>
+1.15	kammagA	RB	<fs af='kammu,v,any,any,any,,a_gA,a_gA'>'>
+1.16	uMtuMxi	VM	<fs af='uMdu,v,fn,sg,3,,wA,wA'>
+1.17	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

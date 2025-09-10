@@ -1,0 +1,12 @@
+<Sentence id="9746">
+1.1	exi	WQ	<fs af='exi,pn,fn,sg,3,,0,0'>
+1.2	manaku	PRP	<fs af='manaM,pn,any,pl,1,,ki,ki'>
+1.3	gADamEna	JJ	<fs af='gADaM,n,any,sg,3,,Ena,Ena'>
+1.4	anuBavaMloki	NN	<fs af='anuBavaM,n,any,sg,3,,lopalaki,lopalaki'>
+1.5	vaswe	VM	<fs af='vaccu,v,any,any,any,,we,we'>
+1.6	xAni	PRP	<fs af='axi,pn,fn,sg,3,,obl,obl'>
+1.7	yaMxu	PSP	<fs af='yaMxu,avy,,,,,,'>
+1.8	manaku	PRP	<fs af='manaM,pn,any,pl,1,,ki,ki'>
+1.9	cariwArXawa	NN	<fs af='cariwArXawa,unk,,,,,,'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

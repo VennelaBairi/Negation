@@ -1,0 +1,20 @@
+<Sentence id="2495">
+1.1	melu	NN	<fs af='melu,n,any,sg,3,,0,0'>
+1.2	rakAlu	NN	<fs af='rakaM,n,any,pl,3,,0,0'>
+1.3	:	SYM	<fs af=':,punc,,,,,,'>
+1.4	melurakaM	NN	<fs af='melurakaM,n,any,sg,3,,0,0'>
+1.5	viwwanAlu	NN	<fs af='viwwanaM,n,any,pl,3,,0,0'>
+1.6	vAdadaMvalla	VM	<fs af='vAdadaM,n,any,sg,3,,valana,valana'>
+1.7	eVkkuva	JJ	<fs af='eVkkuva,adj,any,any,any,,0_adj,0_adj'>
+1.8	xigubadi	NN	<fs af='xigubadi,n,any,sg,3,,0,0'>
+1.9	poVMxavaccu	VM	<fs af='poVMxu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.10	AvAla	NN	<fs af='AvaM,n,any,pl,3,,obl,obl'>
+1.11	paMta	NN	<fs af='paMta,n,any,sg,3,,0,0'>
+1.12	paMdiMceMxuku	VM	<fs af='paMdiMcu,v,any,any,any,,e_eMxuku,e_eMxuku'>
+1.13	viviXa	JJ	<fs af='viviXaM,n,any,sg,3,,obl,obl'>
+1.14	rakAla	NN	<fs af='rakaM,n,any,pl,3,,obl,obl'>
+1.15	viwwanAlu	NN	<fs af='viwwanaM,n,any,pl,3,,0,0'>
+1.16	vAdukalo	NN	<fs af='vAduka,n,any,sg,3,,lo,lo'>
+1.17	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.18	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

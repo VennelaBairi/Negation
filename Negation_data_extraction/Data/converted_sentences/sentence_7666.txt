@@ -1,0 +1,13 @@
+<Sentence id="7666">
+1.1	gUlYlu	NN	<fs af='gUdu,n,any,pl,3,,0,0'>
+1.2	pIkeyyadaM	VM	<fs af='pIkeyyadaM,unk,,,,,,'>
+1.3	pApaM	INJ	<fs af='pApu,v,any,pl,1,,a,a'>'>
+1.4	ani	UT	<fs af='ani,avy,,,,,,'>
+1.5	nuvve	PRP	<fs af='nIvu,pn,any,sg,2,,0,0_e'>
+1.6	ceVppAvugA	VM	<fs af='ceVppAvugA,unk,,,,,,'>
+1.7	!	SYM	<fs af='!,punc,,,,,,'>
+1.8	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.9	annAnu	VM	<fs af='anu,v,any,sg,1,,A,A'>
+1.10	AScaryaMgA	RB	<fs af='AScaryaM,n,any,sg,3,,gA,gA'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

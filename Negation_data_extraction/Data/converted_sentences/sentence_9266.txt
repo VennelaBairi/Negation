@@ -1,0 +1,8 @@
+<Sentence id="9266">
+1.1	prANaM	NN	<fs af='prANaM,n,any,sg,3,,0,0'>
+1.2	uMdi	VM	<fs af='uMdu,v,any,any,any,,i,i'>
+1.3	gAli	NN	<fs af='gAli,n,any,sg,3,,0,0'>
+1.4	AduwoMte	VM	<fs af='AduwoMte,unk,,,,,,'>
+1.5	caMpuwAM	VM	<fs af='caMpu,v,any,pl,1,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

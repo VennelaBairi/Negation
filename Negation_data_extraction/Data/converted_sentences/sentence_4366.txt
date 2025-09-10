@@ -1,0 +1,10 @@
+<Sentence id="4366">
+1.1	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.2	lopaliki	NST	<fs af='lopala,adv,any,any,any,,ku_adv,ku_adv'>
+1.3	rA	VM	<fs af='vaccu,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.4	!	SYM	<fs af='!,punc,,,,,,'>
+1.5	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.6	aMxi	VM	<fs af='anu,v,fn,sg,3,,A,A'>
+1.7	paxma	NNP	<fs af='paxma,n,any,sg,3,,0,0'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

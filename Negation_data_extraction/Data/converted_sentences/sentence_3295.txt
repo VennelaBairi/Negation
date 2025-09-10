@@ -1,0 +1,5 @@
+<Sentence id="3295">
+1.1	ayyo	INJ	<fs af='ayya,n,any,sg,3,,0,0_o'>'>
+1.2	!	SYM	<fs af='!,punc,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

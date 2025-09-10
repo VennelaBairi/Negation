@@ -1,0 +1,11 @@
+<Sentence id="2090">
+1.1	ivannI	PRP	<fs af='ivannI,avy,,,,,,'>
+1.2	povAlaMte	VM	<fs af='po,v,any,any,any,,Ali_aMte,Ali_aMte'>
+1.3	maniRilo	NN	<fs af='maniRilo,unk,,,,,,'>
+1.4	anni	QF	<fs af='anni,pn,any,pl,3,,0,0'>
+1.5	viRayAla	NN	<fs af='viRayaM,n,any,pl,3,,obl,obl'>
+1.6	patla	NN	<fs af='pattu,n,any,pl,3,,obl,obl'>
+1.7	avagAhana	NN	<fs af='avagAhana,n,any,sg,3,,0,0'>
+1.8	peVragAli	VM	<fs af='peVrugu,v,any,any,any,,Ali,Ali'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="9517">
+1.1	malYlI	RB	<fs af='malYlu,v,any,any,any,,i,i_V'>
+1.2	kApalAlu	NN	<fs af='kApalA,n,any,pl,3,,0,0'>
+1.3	kAswunnAru	VM	<fs af='kAyi,v,any,pl,2,,wunn,wunn'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

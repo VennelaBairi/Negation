@@ -1,0 +1,8 @@
+<Sentence id="5599">
+1.1	vaccina	VM	<fs af='vaccu,v,any,any,any,,ani,ani'>
+1.2	vedilo	NN	<fs af='vedi,n,any,sg,3,,lo,lo'>
+1.3	eVkkuvaBAgaM	NN	<fs af='eVkkuvaBAgaM,n,any,sg,3,,0,0'>
+1.4	gAlilo	NN	<fs af='gAli,n,any,sg,3,,lo,lo'>
+1.5	kalisipowuMxi	VM	<fs af='kalisipo,v,fn,sg,3,,a,a'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

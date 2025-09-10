@@ -1,0 +1,5 @@
+<Sentence id="9512">
+1.1	poxAM	VM	<fs af='po,v,any,pl,2,,xA,xA'>
+1.2	annAru	VM	<fs af='anu,v,any,pl,2,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

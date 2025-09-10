@@ -1,0 +1,9 @@
+<Sentence id="4740">
+1.1	matti	NN	<fs af='matti,n,any,sg,3,,0,0'>
+1.2	muxxani	NN	<fs af='muxxa,n,any,sg,3,,ni,ni'>
+1.3	eVlA	RB	<fs af='eVlA,avy,,,,,,'>
+1.4	kAvAlaMte	VM	<fs af='avvu,v,any,any,any,,Ali_aMte,Ali_aMte'>
+1.5	alA	RB	<fs af='alA,avy,,,,,,'>
+1.6	malacavaccu	VM	<fs af='malacavaccu,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

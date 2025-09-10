@@ -1,0 +1,9 @@
+<Sentence id="1811">
+1.1	kaMpArtumeVMtulo	NN	<fs af='kaMpArtumeVMtulo,unk,,,,,,'>
+1.2	unnavAlYlu	VM	<fs af='uMdu,v,any,any,any,,ina_vAlYlu,ina_vAlYlu'>
+1.3	xAxApu	NN	<fs af='xAxApu,n,any,sg,3,,0,0'>
+1.4	aMxarU	PRP	<fs af='aMxaru,pn,mf,pl,3,,0,0_V'>
+1.5	velaMlo	NN	<fs af='velaM,n,any,sg,3,,lo,lo'>
+1.6	pAlgoVnnAru	VM	<fs af='pAlgoVnu,v,any,pl,2,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

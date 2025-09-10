@@ -1,0 +1,8 @@
+<Sentence id="5362">
+1.1	nuliveVccagA	RB	<fs af='nuliveVcca,adj,any,any,any,,gA_adj,gA_adj'>
+1.2	unna	VM	<fs af='uMdu,v,any,any,any,,ani,ani'>
+1.3	graMWAnni	NN	<fs af='graMWaM,n,any,sg,3,,ni,ni'>
+1.4	kaNawalaku	NN	<fs af='kaNawa,n,any,pl,3,,ki,ki'>
+1.5	pattiMcAli	VM	<fs af='pattiMcu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

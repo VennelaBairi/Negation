@@ -1,0 +1,9 @@
+<Sentence id="1769">
+1.1	amme	VM	<fs af='ammu,v,any,any,any,,e,e'>
+1.2	awanu	PRP	<fs af='awanu,pn,m,sg,3,,0,0'>
+1.3	mUta	NN	<fs af='mUta,n,any,sg,3,,0,0'>
+1.4	katteVyabowU	VM	<fs af='katteVyabowU,unk,,,,,,'>
+1.5	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.6	ponI	RP	<fs af='ponI,avy,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

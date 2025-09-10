@@ -1,0 +1,14 @@
+<Sentence id="6210">
+1.1	Kanijamulu	NN	<fs af='KanijaM,n,any,pl,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	mAMganIsu	NN	<fs af='mAMganIs,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	kvArtj	NN	<fs af='kvArtj,n,any,sg,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	grAPEtu	NN	<fs af='grAPEt,n,any,sg,3,,0,0'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	sunnapurAyi	NN	<fs af='sunnapurAyi,n,any,sg,3,,0,0'>
+1.10	,	SYM	<fs af=',,punc,,,,,,'>
+1.11	mEkA	NN	<fs af='mEku,n,any,sg,3,,0,0_A'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

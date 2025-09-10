@@ -1,0 +1,10 @@
+<Sentence id="4288">
+1.1	maMwrigAri	NN	<fs af='maMwrigAri,unk,,,,,,'>
+1.2	iMtilo	NN	<fs af='illu,n,any,sg,3,,lo,lo'>
+1.3	viMxu	NN	<fs af='viMxu,n,any,sg,3,,0,0'>
+1.4	!	SYM	<fs af='!,punc,,,,,,'>
+1.5	vAraM	NN	<fs af='vAraM,n,any,sg,3,,0,0'>
+1.6	warvAwa	NST	<fs af='warvAwa,avy,,,,,,'>
+1.7	jaragabowoMxi	VM	<fs af='jaragabowoMxi,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="7270">
+1.1	puttiMxi	VM	<fs af='puttu,v,fn,sg,3,,A,A'>
+1.2	cAvaka	VM	<fs af='cAvu,v,any,any,any,,aka,aka'>
+1.3	wappaxugA	VAUX	<fs af='wappaxugA,unk,,,,,,'>
+1.4	ani	UT	<fs af='ani,avy,,,,,,'>
+1.5	rAmaliMgadu	NNP	<fs af='rAmaliMgadu,n,any,sg,3,,0,0'>
+1.6	xabAyiMcAdu	VM	<fs af='xabAyiMcu,v,m,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

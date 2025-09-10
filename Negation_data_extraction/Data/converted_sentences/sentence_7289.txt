@@ -1,0 +1,6 @@
+<Sentence id="7289">
+1.1	civariki	NST	<fs af='civara,adv,any,any,any,,ku_adv,ku_adv'>
+1.2	peVlYlikoVduku	NN	<fs af='peVlYlikoVduku,n,any,sg,3,,0,0'>
+1.3	xoVrikAdu	VM	<fs af='xoVrikAdu,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

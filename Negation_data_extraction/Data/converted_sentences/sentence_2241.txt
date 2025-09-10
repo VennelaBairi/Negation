@@ -1,0 +1,7 @@
+<Sentence id="2241">
+1.1	pasipApale	NN	<fs af='pasipApa,n,any,sg,3,,0_le,0_le'>
+1.2	mana	PRP	<fs af='manaM,pn,any,pl,1,,obl,obl'>
+1.3	kaMti	NN	<fs af='kannu,n,any,sg,3,,obl,obl'>
+1.4	xIpAlu	NN	<fs af='xIpaM,n,any,pl,3,,0,0'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

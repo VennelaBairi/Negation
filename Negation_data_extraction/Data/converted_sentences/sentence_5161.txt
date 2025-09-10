@@ -1,0 +1,5 @@
+<Sentence id="5161">
+1.1	militarIlo	NN	<fs af='militarIlo,unk,,,,,,'>
+1.2	panicesevAlYlunnAru	VM	<fs af='panicesevAlYlunnAru,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

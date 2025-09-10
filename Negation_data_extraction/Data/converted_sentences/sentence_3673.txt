@@ -1,0 +1,5 @@
+<Sentence id="3673">
+1.1	nixra	NN	<fs af='nixra,n,any,sg,3,,0,0'>
+1.2	polenu	VM	<fs af='pogala,v,any,sg,1,,a,a'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

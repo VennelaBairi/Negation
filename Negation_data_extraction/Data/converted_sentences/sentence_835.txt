@@ -1,0 +1,8 @@
+<Sentence id="835">
+1.1	eVkarAku	NN	<fs af='eVkarA,n,any,sg,3,,ki,ki'>
+1.2	Karcu	NN	<fs af='Karcu,avy,,,,,,'>
+1.3	eVnimixivela	QC	<fs af='eVnimixivela,unk,,,,,,'>
+1.4	rUpAyalu	NN	<fs af='rUpAya,n,any,pl,3,,0,0'>
+1.5	kAvAli	VM	<fs af='avvu,v,any,any,any,,Ali,Ali'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

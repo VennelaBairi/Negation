@@ -1,0 +1,6 @@
+<Sentence id="7084">
+1.1	500	QC	<fs af='500,num,,,,,,'>
+1.2	kotlaku	QC	<fs af='koti,n,any,pl,3,,ki,ki'>
+1.3	cerukoVMxi	VM	<fs af='cerukoVMxi,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

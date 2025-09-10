@@ -1,0 +1,13 @@
+<Sentence id="9773">
+1.1	paMdi	NN	<fs af='paMdu,v,any,any,any,,i,i'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	mari	RP	<fs af='mari,avy,,,,,,'>
+1.4	I	DEM	<fs af='I,avy,,,,,,'>
+1.5	prapaMcaMlo	NN	<fs af='prapaMcaM,n,any,sg,3,,lo,lo'>
+1.6	iMke	RP	<fs af='iMke,avy,,,,,,'>
+1.7	jAwulU	NN	<fs af='jAwi,n,any,pl,3,,0,0_V'>
+1.8	ilAMtivi	NN	<fs af='ilAMtivi,unk,,,,,,'>
+1.9	ceVyya	VM	<fs af='ceVyyi,v,any,any,any,,an,an'>
+1.10	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

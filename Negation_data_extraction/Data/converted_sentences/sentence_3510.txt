@@ -1,0 +1,21 @@
+<Sentence id="3510">
+1.1	1930	QC	<fs af='1930,num,,,,,,'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	32	QC	<fs af='32,num,,,,,,'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	37	QC	<fs af='37,num,,,,,,'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	38	QC	<fs af='38,num,,,,,,'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	40	QC	<fs af='40,num,,,,,,'>
+1.10	saMvawsarAlalo	NN	<fs af='saMvawsaraM,n,any,pl,3,,lo,lo'>
+1.11	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.12	eVppudu	WQ	<fs af='eVppudu,adv,any,any,any,,0_adv,0_adv'>
+1.13	pAtnA	NNP	<fs af='pAtnA,n,any,sg,3,,0,0'>
+1.14	veVlYlinA	VM	<fs af='veVlYlu,v,any,any,any,,inA,inA'>
+1.15	awadini	PRP	<fs af='awadini,unk,,,,,,'>
+1.16	cUsevAdini	VM	<fs af='cUsevAdu,pn,m,sg,3,,nu,nu'>'>
+1.17	,	SYM	<fs af=',,punc,,,,,,'>
+1.18	mAtlAdevAdini	VM	<fs af='mAtlAdevAdu,pn,m,sg,3,,nu,nu'>'>
+1.19	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

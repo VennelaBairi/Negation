@@ -1,0 +1,8 @@
+<Sentence id="6025">
+1.1	nijaM	NN	<fs af='nijaM,n,any,sg,3,,0,0'>
+1.2	Aku	NN	<fs af='Aku,n,any,sg,3,,0,0'>
+1.3	ayiwe	VM	<fs af='avvu,v,any,any,any,,we,we'>
+1.4	kaxilexi	VM	<fs af='kaxulu,v,any,any,any,,e_axi,e_axi'>
+1.5	kAxA	VAUX	<fs af='avvu,v,fn,sg,3,,a,a_A'>
+1.6	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

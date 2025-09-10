@@ -1,0 +1,11 @@
+<Sentence id="3219">
+1.1	A	DEM	<fs af='A,avy,,,,,,'>
+1.2	anyAyaM	NN	<fs af='anyAyaM,n,any,sg,3,,0,0'>
+1.3	patnAlalone	NN	<fs af='patnaM,n,any,pl,3,,lo,lo_e'>
+1.4	!	SYM	<fs af='!,punc,,,,,,'>
+1.5	ikkada	NST	<fs af='ikkada,adv,any,any,any,,0_adv,0_adv'>
+1.6	A	DEM	<fs af='A,avy,,,,,,'>
+1.7	nAtakAlu	NN	<fs af='nAtakaM,n,any,pl,3,,0,0'>
+1.8	nadavavu	VM	<fs af='naduvu,v,any,sg,2,,wA,wA'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

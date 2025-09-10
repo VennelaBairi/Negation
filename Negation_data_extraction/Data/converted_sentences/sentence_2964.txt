@@ -1,0 +1,7 @@
+<Sentence id="2964">
+1.1	nA	PRP	<fs af='nenu,pn,any,sg,1,,obl,obl'>
+1.2	battalannI	NN	<fs af='battalannI,unk,,,,,,'>
+1.3	Avide	PRP	<fs af='Avida,pn,m,sg,3,,0,0_e'>
+1.4	kuttuwuMxi	VM	<fs af='kuttuwuMxi,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

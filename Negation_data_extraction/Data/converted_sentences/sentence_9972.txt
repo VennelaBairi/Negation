@@ -1,0 +1,14 @@
+<Sentence id="9972">
+1.1	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.2	rakAla	NN	<fs af='rakaM,n,any,pl,3,,obl,obl'>
+1.3	mAMsaM	NN	<fs af='mAMsaM,n,any,sg,3,,0,0'>
+1.4	kUralu	NN	<fs af='kUra,n,any,pl,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	cepala	NN	<fs af='cepa,n,any,pl,3,,obl,obl'>
+1.7	vepudu	NN	<fs af='vepudu,unk,,,,,,'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	kodi	NN	<fs af='kodi,n,any,sg,3,,0,0'>
+1.10	kUra	NN	<fs af='kUra,n,any,sg,3,,0,0'>
+1.11	wayAruceyiMcAdu	VM	<fs af='wayAruceyiMcAdu,unk,,,,,,'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

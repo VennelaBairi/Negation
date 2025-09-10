@@ -1,0 +1,4 @@
+<Sentence id="5698">
+1.1	palYlawotalu	NN	<fs af='palYlawotalu,unk,,,,,,'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

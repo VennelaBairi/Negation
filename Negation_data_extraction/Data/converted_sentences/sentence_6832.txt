@@ -1,0 +1,6 @@
+<Sentence id="6832">
+1.1	*	SYM	<fs af='*,punc,,,,,,'>
+1.2	amoniyaM	NNP	<fs af='amoniyaM,n,any,sg,3,,0,0'>
+1.3	salPetu	NNP	<fs af='salPet,n,any,sg,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

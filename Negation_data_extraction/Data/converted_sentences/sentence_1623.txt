@@ -1,0 +1,5 @@
+<Sentence id="1623">
+1.1	ixeVMwo	PRP	<fs af='ixeVMwo,unk,,,,,,'>
+1.2	sulaBaM	NN	<fs af='sulaBaM,n,any,sg,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

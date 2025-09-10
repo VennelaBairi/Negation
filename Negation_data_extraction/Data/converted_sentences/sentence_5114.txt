@@ -1,0 +1,8 @@
+<Sentence id="5114">
+1.1	roju	NN	<fs af='roju,n,any,sg,3,,0,0'>
+1.2	etiketikI	NN	<fs af='etiketikI,unk,,,,,,'>
+1.3	vAlYla	PRP	<fs af='vAlYlu,pn,mf,pl,3,,obl,obl'>
+1.4	bawuku	NN	<fs af='bawuku,n,any,sg,3,,0,0'>
+1.5	xigajAripowuMxi	VM	<fs af='xigajAripo,v,fn,sg,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,11 @@
+<Sentence id="3019">
+1.1	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.2	xAnikiMxa	PRP	<fs af='axi,pn,fn,sg,3,,kiMxa,kiMxa'>
+1.3	unna	VM	<fs af='uMdu,v,any,any,any,,ina,ina'>
+1.4	pAmu	NN	<fs af='pAmu,n,any,sg,3,,0,0'>
+1.5	bussumaMtU	VM	<fs af='bussumanu,v,any,any,any,,wU,wU'>
+1.6	pEkileci	VM	<fs af='pEkile,v,any,any,any,,i,i'>
+1.7	vANNi	PRP	<fs af='vAdu,pn,m,sg,3,,nu,nu'>
+1.8	kAtesiMxi	VM	<fs af='kAtesiMxi,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

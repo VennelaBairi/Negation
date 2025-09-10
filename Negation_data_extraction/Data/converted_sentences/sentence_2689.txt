@@ -1,0 +1,9 @@
+<Sentence id="2689">
+1.1	nadicina	VM	<fs af='naduvu,v,any,any,any,,ina,ina'>
+1.2	xUraMlo	NN	<fs af='xUraM,n,any,sg,3,,lo,lo'>
+1.3	kudivEpu	NN	<fs af='kudi,n,any,sg,3,,vEpu,vEpu'>
+1.4	ara	QF	<fs af='ara,n,any,sg,3,,0,0'>
+1.5	kilomItar	NN	<fs af='kilomItar,n,any,sg,3,,0,0'>
+1.6	wIsuko	VM	<fs af='wiyyi,v,any,any,any,,koVn,koVn'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

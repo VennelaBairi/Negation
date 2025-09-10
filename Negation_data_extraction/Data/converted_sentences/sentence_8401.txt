@@ -1,0 +1,10 @@
+<Sentence id="8401">
+1.1	gaMdlakamma	NNP	<fs af='gaMdlakamma,n,any,sg,3,,0,0'>
+1.2	naxi	NN	<fs af='naxi,n,any,sg,3,,0,0'>
+1.3	uwwara	NN	<fs af='uwwaraM,n,any,sg,3,,obl,obl'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	paScima	NN	<fs af='paScimaM,n,any,sg,3,,obl,obl'>
+1.6	xiSalayaMxu	NN	<fs af='xiSa,n,any,pl,3,,aMxu,aMxu'>
+1.7	kalaxu	VM	<fs af='kalaxu,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

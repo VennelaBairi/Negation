@@ -1,0 +1,21 @@
+<Sentence id="6553">
+1.1	koVnni	QF	<fs af='koVnni,pn,any,pl,3,,0,0'>
+1.2	eVmukalu	NN	<fs af='eVmuka,n,any,pl,3,,0,0'>
+1.3	SarIraMloni	NN	<fs af='SarIraM,n,any,sg,3,,loni,loni'>
+1.4	nAjUkEna	JJ	<fs af='nAjUku,adj,any,any,any,,nEna_adj,nEna_adj'>
+1.5	aMgAlanu	NN	<fs af='aMgaM,n,any,pl,3,,ni,ni'>
+1.6	kavacaMlA	NN	<fs af='kavacaM,n,any,sg,3,,lA,lA'>
+1.7	kApAdatAniki	VM	<fs af='kApAdataM,n,any,sg,3,,ki,ki'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	aMte	UT	<fs af='aMte,avy,,,,,,'>
+1.10	meVxadu	NN	<fs af='meVxadu,n,any,sg,3,,0,0'>
+1.11	kosaM	PSP	<fs af='kosaM,avy,,,,,,'>
+1.12	purreV	NN	<fs af='purreV,n,any,sg,3,,0,0'>
+1.13	,	SYM	<fs af=',,punc,,,,,,'>
+1.14	guMdeV	NN	<fs af='guMdeV,n,any,sg,3,,0,0'>
+1.15	,	SYM	<fs af=',,punc,,,,,,'>
+1.16	UpiriwiwwulakosamE	NN	<fs af='UpiriwiwwulakosamE,unk,,,,,,'>
+1.17	prakkateVmukala	NN	<fs af='prakkateVmuka,n,any,pl,3,,obl,obl'>
+1.18	paMjaraM	NN	<fs af='paMjaraM,n,any,sg,3,,0,0'>
+1.19	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

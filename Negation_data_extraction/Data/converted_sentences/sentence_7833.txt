@@ -1,0 +1,10 @@
+<Sentence id="7833">
+1.1	memu	PRP	<fs af='memu,pn,any,pl,1,,0,0'>
+1.2	bAgA	INTF	<fs af='bAgA,avy,,,,,,'>
+1.3	cIkati	NN	<fs af='cIkati,n,any,sg,3,,0,0'>
+1.4	pade	VM	<fs af='padu,v,any,any,any,,e,e'>
+1.5	varaku	PSP	<fs af='varaku,avy,,,,,,'>'>
+1.6	gyArejIlo	NN	<fs af='gyArejIlo,unk,,,,,,'>
+1.7	uMdipoyAM	VM	<fs af='uMdipo,v,any,pl,1,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="8547">
+1.1	iMwalo	NST	<fs af='iMwa,n,any,sg,3,,lo,lo'>
+1.2	I	DEM	<fs af='I,avy,,,,,,'>
+1.3	vArwa	NN	<fs af='vArwa,n,any,sg,3,,0,0'>
+1.4	laMdanu	NNP	<fs af='laMdan,n,any,sg,3,,0,0'>
+1.5	laMdanaMwA	NNP	<fs af='laMdanaMwA,unk,,,,,,'>
+1.6	weVlisipoyiMxi	VM	<fs af='weVlisipo,v,fn,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

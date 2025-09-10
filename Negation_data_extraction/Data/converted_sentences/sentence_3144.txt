@@ -1,0 +1,11 @@
+<Sentence id="3144">
+1.1	eVkkada	WQ	<fs af='eVkkada,adv,any,any,any,,0_adv,0_adv'>'>
+1.2	kunukuwunnAdo	VM	<fs af='kunukuwunnAdo,unk,,,,,,'>
+1.3	!	SYM	<fs af='!,punc,,,,,,'>
+1.4	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.5	bassu	NN	<fs af='bassu,n,any,sg,3,,0,0'>
+1.6	guriMci	PSP	<fs af='guriMci,avy,,,,,,'>
+1.7	ilA	RB	<fs af='ilA,avy,,,,,,'>'>
+1.8	mAtlAdukuMtAru	VM	<fs af='mAtlAdukuMtAru,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

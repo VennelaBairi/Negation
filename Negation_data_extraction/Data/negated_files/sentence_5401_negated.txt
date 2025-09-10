@@ -1,0 +1,6 @@
+<Sentence id="5401">
+1.1	koVMceVM	QF	<fs af='koVMceVM,n,any,sg,3,,0,0'>
+1.2	allaM	NN	<fs af='allaM,n,any,sg,3,,0,0'>
+1.3	xaMcAli	VM	<fs af='xaMcu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

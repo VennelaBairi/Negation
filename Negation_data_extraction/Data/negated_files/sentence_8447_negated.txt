@@ -1,0 +1,17 @@
+<Sentence id="8447">
+1.1	pallavulu	NNP	<fs af='pallavi,n,any,pl,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	cAlYukyulu	NNP	<fs af='cAlYukyudu,n,any,pl,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	codulu	NNP	<fs af='codi,n,any,pl,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	kAkawIyulu	NNP	<fs af='kAkawIyudu,n,any,pl,3,,0,0'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	vijayanagararAjulu	NNP	<fs af='vijayanagararAjulu,unk,,,,,,'>
+1.10	,	SYM	<fs af=',,punc,,,,,,'>
+1.11	golkoVMda	NNP	<fs af='golkoVMda,n,any,sg,3,,0,0'>
+1.12	navAbulu	NN	<fs af='navAb,n,any,pl,3,,0,0'>
+1.13	pAliMcina	VM	<fs af='pAliMcu,v,any,any,any,,ani,ani'>
+1.14	prAMwaM	NN	<fs af='prAMwaM,n,any,sg,3,,0,0'>
+1.15	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

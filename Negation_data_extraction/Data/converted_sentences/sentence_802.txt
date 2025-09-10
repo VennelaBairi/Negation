@@ -1,0 +1,16 @@
+<Sentence id="802">
+1.1	ciMwapaMdu	NN	<fs af='ciMwapaMdu,n,any,sg,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	eVMdukoVbbari	NN	<fs af='eVMdukoVbbari,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	eVMdumirci	NN	<fs af='eVMdumirci,n,any,sg,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	nuvvupappu	NN	<fs af='nuvvupappu,unk,,,,,,'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	veVllulliwo	NN	<fs af='veVllulli,n,any,sg,3,,wo,wo'>
+1.10	saripoyinaMwa	VM	<fs af='saripo,v,any,any,any,,ina_aMwa,ina_aMwa'>
+1.11	uppuvesi	VM	<fs af='uppuvesi,unk,,,,,,'>
+1.12	paccadi	NN	<fs af='paccadi,n,any,sg,3,,0,0'>
+1.13	rubbukuMtAru	VM	<fs af='rubbukuMtAru,unk,,,,,,'>
+1.14	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="9713">
+1.1	mIku	PRP	<fs af='mIru,pn,any,pl,2,,ki,ki'>
+1.2	weVlisina	VM	<fs af='weVliyu,v,any,any,any,,ina,ina'>
+1.3	iwara	JJ	<fs af='iwara,n,any,sg,3,,0,0'>'>
+1.4	viRayAlu	NN	<fs af='viRayaM,n,any,pl,3,,0,0'>
+1.5	mAku	PRP	<fs af='memu,pn,any,pl,1,,ki,ki'>
+1.6	ceVppAli	VM	<fs af='ceVppu,v,any,any,any,,Ali,Ali'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

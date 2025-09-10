@@ -1,0 +1,23 @@
+<Sentence id="6270">
+1.1	I	DEM	<fs af='I,avy,,,,,,'>
+1.2	jillAku	NN	<fs af='jillA,n,any,sg,3,,ki,ki'>
+1.3	uwwarAna	NN	<fs af='uwwaraM,n,any,sg,3,,na,na'>
+1.4	oVrissA	NNP	<fs af='oVrissA,n,any,sg,3,,0,0'>
+1.5	rARtraM	NN	<fs af='rARtraM,n,any,sg,3,,0,0'>
+1.6	;	SYM	<fs af=';,punc,,,,,,'>
+1.7	xakRiNAna	NN	<fs af='xakRiNaM,n,any,sg,3,,na,na'>
+1.8	baMgAlYAKAwaM	NNP	<fs af='baMgAlYAKAwaM,n,any,sg,3,,0,0'>
+1.9	,	SYM	<fs af=',,punc,,,,,,'>
+1.10	viSAKa	NNP	<fs af='viSAKa,n,any,sg,3,,0,0'>
+1.11	jillAlu	NN	<fs af='jillA,n,any,pl,3,,0,0'>
+1.12	;	SYM	<fs af=';,punc,,,,,,'>
+1.13	wUrpuna	NN	<fs af='wUrpu,n,any,sg,3,,na,na'>
+1.14	baMgAlYAKAwaM	NNP	<fs af='baMgAlYAKAwaM,n,any,sg,3,,0,0'>
+1.15	;	SYM	<fs af=';,punc,,,,,,'>
+1.16	uwwarAna	NN	<fs af='uwwaraM,n,any,sg,3,,na,na'>
+1.17	oVrissA	NNP	<fs af='oVrissA,n,any,sg,3,,0,0'>
+1.18	rARtraM	NN	<fs af='rARtraM,n,any,sg,3,,0,0'>
+1.19	sarihaxxulugA	RB	<fs af='sarihaxxu,n,any,pl,3,,gA,gA'>
+1.20	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.21	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

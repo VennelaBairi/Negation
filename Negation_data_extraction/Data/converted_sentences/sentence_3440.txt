@@ -1,0 +1,6 @@
+<Sentence id="3440">
+1.1	yAxagiri	NNP	<fs af='yAxagiri,n,any,sg,3,,0,0'>
+1.2	rAjabAbu	NNP	<fs af='rAjabAbu,n,any,sg,3,,0,0'>
+1.3	bAvamarixi	VM	<fs af='bAvamarixi,n,any,sg,3,,0,0'>'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

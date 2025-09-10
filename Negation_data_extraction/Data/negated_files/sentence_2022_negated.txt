@@ -1,0 +1,8 @@
+<Sentence id="2022">
+1.1	butta	NN	<fs af='butta,n,any,sg,3,,0,0'>
+1.2	wIsiveswe	VM	<fs af='wIsiveVyyi,v,any,any,any,,akapowe,akapowe'>
+1.3	ammAyi	NN	<fs af='ammAyi,n,any,sg,3,,0,0'>
+1.4	nikRepaMgA	RB	<fs af='nikRepaM,n,any,sg,3,,gA,gA'>
+1.5	uMtuMxi	VM	<fs af='uMdu,v,fn,sg,3,,a,a'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

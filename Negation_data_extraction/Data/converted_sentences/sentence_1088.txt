@@ -1,0 +1,8 @@
+<Sentence id="1088">
+1.1	kodi	NN	<fs af='kodi,n,any,sg,3,,0,0'>
+1.2	kaMte	PSP	<fs af='kaMte,avy,,,,,,'>'>
+1.3	mekaku	NN	<fs af='meka,n,any,sg,3,,ki,ki'>
+1.4	Xara	NN	<fs af='Xara,n,any,sg,3,,0,0'>
+1.5	palukuwuMxi	VM	<fs af='paluku,v,fn,sg,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

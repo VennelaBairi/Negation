@@ -1,0 +1,8 @@
+<Sentence id="4271">
+1.1	ippudu	NST	<fs af='ippudu,adv,any,any,any,,0_adv,0_adv'>
+1.2	reNukaku	NN	<fs af='reNuka,n,any,sg,3,,ki,ki'>
+1.3	KarIxEna	JJ	<fs af='KarIxEna,adj,any,any,any,,0_adj,0_adj'>
+1.4	cIralu	NN	<fs af='cIra,n,any,pl,3,,0,0'>
+1.5	levu	VM	<fs af='gala,v,any,sg,2,,a,a'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

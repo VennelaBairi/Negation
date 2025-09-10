@@ -1,0 +1,6 @@
+<Sentence id="6348">
+1.1	rAmudu	NNP	<fs af='rAmudu,n,any,sg,3,,0,0'>
+1.2	raMgadu	NNP	<fs af='raMgadu,n,any,sg,3,,0,0'>
+1.3	gamaniMcAru	VM	<fs af='gamaniMcu,v,any,pl,2,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,5 @@
+<Sentence id="4850">
+1.1	mariMwa	INTF	<fs af='mariMwa,n,any,sg,3,,0,0'>'>
+1.2	peVxXaxavuwuMxi	VM	<fs af='peVxXaxavuwuMxi,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

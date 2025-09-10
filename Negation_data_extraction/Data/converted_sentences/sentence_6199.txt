@@ -1,0 +1,22 @@
+<Sentence id="6199">
+1.1	I	DEM	<fs af='I,avy,,,,,,'>
+1.2	jillA	NN	<fs af='jillu,n,any,sg,3,,0,0_A'>
+1.3	18	QC	<fs af='18,num,,,,,,'>
+1.4	20	QC	<fs af='20,num,,,,,,'>
+1.5	-	SYM	<fs af='<'>
+1.6	19	QC	<fs af='19,num,,,,,,'>
+1.7	10	QC	<fs af='10,num,,,,,,'>
+1.8	uwwara	NN	<fs af='uwwaraM,n,any,sg,3,,obl,obl'>
+1.9	akRAMSamu	NN	<fs af='akRAMSaM,n,any,sg,3,,0,0'>
+1.10	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.11	83	QC	<fs af='83,num,,,,,,'>
+1.12	01	QC	<fs af='01,num,,,,,,'>
+1.13	-	SYM	<fs af='<'>
+1.14	84	QC	<fs af='84,num,,,,,,'>
+1.15	54	QC	<fs af='54,num,,,,,,'>
+1.16	wUrpu	NN	<fs af='wUrpu,n,any,sg,3,,0,0'>
+1.17	reKAMSamulaku	NN	<fs af='reKAMSaM,n,any,pl,3,,ki,ki'>
+1.18	maXya	NST	<fs af='maXya,n,any,sg,3,,0,0'>
+1.19	kalaxu	VM	<fs af='kalaxu,unk,,,,,,'>
+1.20	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,11 @@
+<Sentence id="4967">
+1.1	samuxraM	NN	<fs af='samuxraM,n,any,sg,3,,0,0'>
+1.2	loki	PSP	<fs af='loki,avy,,,,,,'>
+1.3	koVMwaxUraM	NN	<fs af='koVMwaxUraM,unk,,,,,,'>
+1.4	poyinappudu	VM	<fs af='po,v,any,any,any,,ina_appudu,ina_appudu'>
+1.5	nAva	NN	<fs af='nAva,n,any,sg,3,,0,0'>
+1.6	valalawo	NN	<fs af='vala,n,any,pl,3,,wo,wo'>
+1.7	cepalu	NN	<fs af='cepa,n,any,pl,3,,0,0'>
+1.8	padawAru	VM	<fs af='padu,v,any,pl,2,,wA,wA'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,14 @@
+<Sentence id="7345">
+1.1	pattukoVccina	NN	<fs af='pattukoVccina,unk,,,,,,'>
+1.2	vAlYlu	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0'>
+1.3	paxi	QC	<fs af='paxi,n,any,sg,3,,0,0'>
+1.4	rUpAyalake	NN	<fs af='rUpAya,n,any,pl,3,,ki,ki_e'>
+1.5	xAnini	PRP	<fs af='axi,pn,fn,sg,3,,nu,nu'>
+1.6	koVni	VM	<fs af='koVnu,v,any,any,any,,i,i'>
+1.7	wIsukoVni	VM	<fs af='wIsukoVni,unk,,,,,,'>
+1.8	povaccu	VAUX	<fs af='po,v,any,any,any,,a_vaccu,a_vaccu'>'>
+1.9	ani	UT	<fs af='ani,avy,,,,,,'>
+1.10	xaMdorA	NN	<fs af='xaMdorA,n,any,sg,3,,0,0'>
+1.11	veyiMcAdu	VM	<fs af='veyiMcu,v,m,sg,3,,A,A'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="7798">
+1.1	nAgarAju	NNP	<fs af='nAgarAju,n,any,sg,3,,0,0'>
+1.2	gUtiwo	NN	<fs af='gUdu,n,any,sg,3,,wo,wo'>
+1.3	sahA	RP	<fs af='sahA,unk,,,,,,'>
+1.4	kiMxiki	NST	<fs af='kiMxiki,unk,,,,,,'>
+1.5	xigAdu	VM	<fs af='xigu,v,m,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

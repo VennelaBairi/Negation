@@ -1,0 +1,9 @@
+<Sentence id="2897">
+1.1	nirmAnuRyamEna	JJ	<fs af='nirmAnuRyaM,n,any,sg,3,,Ena,Ena'>
+1.2	xAri	NN	<fs af='xAri,n,any,sg,3,,0,0'>
+1.3	emito	WQ	<fs af='emito,avy,,,,,,'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	elAgo	WQ	<fs af='elAgo,unk,,,,,,'>
+1.6	anukoVnnAru	VM	<fs af='anukoVnnAru,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

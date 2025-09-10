@@ -1,0 +1,7 @@
+<Sentence id="2958">
+1.1	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.2	cAlA	INTF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.3	cAlA	JJ	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.4	bIxavANNi	NN	<fs af='bIxavANNi,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

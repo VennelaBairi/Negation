@@ -1,0 +1,8 @@
+<Sentence id="2590">
+1.1	kamalanu	NNP	<fs af='kamala,n,any,sg,3,,ni,ni'>
+1.2	roju	NN	<fs af='roju,n,any,sg,3,,0,0'>
+1.3	exo	WQ	<fs af='exi,pn,fn,sg,3,,0,0_o'>
+1.4	oVkati	QC	<fs af='oVkati,n,any,sg,3,,0,0'>
+1.5	anexi	VM	<fs af='anu,v,any,any,any,,e_axi,e_axi'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

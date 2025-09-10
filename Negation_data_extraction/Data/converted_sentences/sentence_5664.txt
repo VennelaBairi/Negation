@@ -1,0 +1,9 @@
+<Sentence id="5664">
+1.1	caxuvukunna	VM	<fs af='caxuvukunna,unk,,,,,,'>
+1.2	yuvakulaku	NN	<fs af='yuvakudu,n,any,pl,3,,ki,ki'>
+1.3	poVyyilu	NN	<fs af='poVyyi,n,any,pl,3,,0,0'>
+1.4	wayAruceyadaMlo	VM	<fs af='wayAruceyadaM,n,any,sg,3,,lo,lo'>
+1.5	SikRaNa	NN	<fs af='SikRaNa,n,any,sg,3,,0,0'>
+1.6	iswuMxi	VM	<fs af='ivvu,v,fn,sg,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

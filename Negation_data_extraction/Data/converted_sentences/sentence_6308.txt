@@ -1,0 +1,11 @@
+<Sentence id="6308">
+1.1	kotiliMgAlu	NNP	<fs af='kotiliMgAlu,unk,,,,,,'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	goVdugula	NNP	<fs af='goVdugu,n,any,pl,3,,obl,obl'>
+1.4	xAra	NN	<fs af='xAra,n,any,sg,3,,0,0'>
+1.5	ane	UT	<fs af='ane,avy,,,,,,'>
+1.6	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.7	snAnaGattAlu	NN	<fs af='snAnaGattaM,n,any,pl,3,,0,0'>
+1.8	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,13 @@
+<Sentence id="2999">
+1.1	samayaM	NN	<fs af='samayaM,n,any,sg,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	saMxarBaM	NN	<fs af='saMxarBaM,n,any,sg,3,,0,0'>
+1.4	kalisi	VM	<fs af='kaluvu,v,any,any,any,,i,i'>
+1.5	vacci	VAUX	<fs af='vaccu,v,any,any,any,,i,i'>
+1.6	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.7	aMwA	QF	<fs af='aMwa,pn,any,pl,3,,0,0_A'>'>
+1.8	kevalaM	PSP	<fs af='keva,n,any,pl,3,,ni_agr,ni_agr'>'>
+1.9	samayAnusAraMgAne	RB	<fs af='samayAnusAraMgAne,unk,,,,,,'>
+1.10	jarigiMxi	VM	<fs af='jarugu,v,fn,sg,3,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

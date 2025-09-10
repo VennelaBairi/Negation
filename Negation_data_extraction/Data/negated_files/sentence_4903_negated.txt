@@ -1,0 +1,10 @@
+<Sentence id="4903">
+1.1	krimulu	NN	<fs af='krimi,n,any,pl,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	purugulu	NN	<fs af='purugu,n,any,pl,3,,0,0'>
+1.4	vAti	PRP	<fs af='axi,pn,fn,pl,3,,obl,obl'>
+1.5	ArogyAniki	NN	<fs af='ArogyaM,n,any,sg,3,,ki,ki'>
+1.6	ceVrupu	NN	<fs af='ceVrupu,n,any,sg,3,,0,0'>
+1.7	ceswAyi	VM	<fs af='ceVyyi,v,n,pl,3,,a,a'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

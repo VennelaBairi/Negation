@@ -1,0 +1,5 @@
+<Sentence id="4430">
+1.1	appatikI	NST	<fs af='appudu,adv,any,any,any,,ki_V_adv,ki_V_adv'>
+1.2	Urukolexu	VM	<fs af='Urukolexu,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

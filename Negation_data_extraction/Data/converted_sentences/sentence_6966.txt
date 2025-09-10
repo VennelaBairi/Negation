@@ -1,0 +1,13 @@
+<Sentence id="6966">
+1.1	nUneV	NN	<fs af='nUneV,n,any,sg,3,,0,0'>
+1.2	giMja	NN	<fs af='giMja,n,any,sg,3,,0,0'>
+1.3	paMtalu	NN	<fs af='paMta,n,any,pl,3,,0,0'>
+1.4	:	SYM	<fs af=':,punc,,,,,,'>
+1.5	veruseVnaga	NNP	<fs af='veruseVnaga,unk,,,,,,'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	poVxxuwirugudulAMtivi	NNP	<fs af='poVxxuwirugudulAMtivi,unk,,,,,,'>
+1.8	nUneV	NN	<fs af='nUneV,n,any,sg,3,,0,0'>
+1.9	giMja	NN	<fs af='giMja,n,any,sg,3,,0,0'>
+1.10	paMtalu	NN	<fs af='paMta,n,any,pl,3,,0,0'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

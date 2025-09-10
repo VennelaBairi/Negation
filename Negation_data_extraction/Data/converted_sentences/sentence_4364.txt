@@ -1,0 +1,7 @@
+<Sentence id="4364">
+1.1	abba	INJ	<fs af='abba,unk,,,,,,'>
+1.2	!	SYM	<fs af='!,punc,,,,,,'>
+1.3	iMkA	INTF	<fs af='iMkA,avy,,,,,,'>
+1.4	unnAyA	VM	<fs af='uMdu,v,n,pl,3,,A,A_A'>
+1.5	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

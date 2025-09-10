@@ -1,0 +1,11 @@
+<Sentence id="7796">
+1.1	ayinappatiki	CC	<fs af='avvu,v,any,any,any,,ina_app_ki,ina_app_ki'>'>
+1.2	gaxxanu	NN	<fs af='gaxxa,n,any,sg,3,,ni,ni'>
+1.3	guri	NN	<fs af='guri,n,any,sg,3,,0,0'>
+1.4	cUsi	VM	<fs af='cUdu,v,any,any,any,,i,i'>
+1.5	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.6	mUdu	QC	<fs af='mUdu,n,any,sg,3,,0,0'>
+1.7	rAlYlu	NN	<fs af='rAyi,n,any,pl,3,,0,0'>
+1.8	koVttAnu	VM	<fs af='koVttu,v,any,sg,1,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

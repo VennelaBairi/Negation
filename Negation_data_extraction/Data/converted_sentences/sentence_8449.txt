@@ -1,0 +1,14 @@
+<Sentence id="8449">
+1.1	SreRTamaEna	JJ	<fs af='SreRTamaEna,unk,,,,,,'>
+1.2	XAnyaM	NN	<fs af='XAnyaM,n,any,sg,3,,0,0'>
+1.3	paMde	VM	<fs af='paMdu,v,any,any,any,,e,e'>
+1.4	prAMwaM	NN	<fs af='prAMwaM,n,any,sg,3,,0,0'>
+1.5	avadaMwo	VM	<fs af='avadaM,n,any,sg,3,,wo,wo'>
+1.6	nel	NN	<fs af='nel,unk,,,,,,'>
+1.7	uri	NN	<fs af='uri,n,any,sg,3,,0,0'>
+1.8	kAswA	NN	<fs af='kAswa,n,any,sg,3,,0,0_A'>
+1.9	neVllUrani	NNP	<fs af='neVllUrani,unk,,,,,,'>
+1.10	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.11	nAnudi	NN	<fs af='nAnudi,n,any,sg,3,,0,0'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

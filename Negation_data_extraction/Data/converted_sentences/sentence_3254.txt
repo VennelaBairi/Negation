@@ -1,0 +1,8 @@
+<Sentence id="3254">
+1.1	AKarna	NST	<fs af='AKaru,n,any,sg,3,,na,na'>
+1.2	eVkkadaM	VM	<fs af='eVkku,v,any,any,any,,adaM,adaM'>
+1.3	valla	PSP	<fs af='valla,avy,,,,,,'>
+1.4	sItu	NN	<fs af='sItu,n,any,sg,3,,0,0'>
+1.5	xoVrakalexu	VM	<fs af='xoVruku,v,any,any,any,,a_lexu,a_lexu'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

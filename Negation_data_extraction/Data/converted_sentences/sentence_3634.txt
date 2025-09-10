@@ -1,0 +1,12 @@
+<Sentence id="3634">
+1.1	bAXawo	NN	<fs af='bAXa,n,any,sg,3,,wo,wo'>
+1.2	kUdina	VM	<fs af='kUdu,v,any,any,any,,ina,ina'>
+1.3	svaraMwo	NN	<fs af='svaraM,n,any,sg,3,,wo,wo'>
+1.4	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.5	bAbU	NN	<fs af='bAbu,n,any,sg,3,,0,0_V'>
+1.6	!	SYM	<fs af='!,punc,,,,,,'>
+1.7	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.8	eVlAgU	WQ	<fs af='eVlAgU,unk,,,,,,'>
+1.9	ceVdipoyAnu	VM	<fs af='ceVdipo,v,any,sg,1,,A,A'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

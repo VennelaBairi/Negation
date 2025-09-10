@@ -1,0 +1,9 @@
+<Sentence id="2331">
+1.1	aMwegAni	CC	<fs af='aMwegAni,avy,,,,,,'>
+1.2	kaMti	NN	<fs af='kannu,n,any,sg,3,,obl,obl'>
+1.3	lopali	NST	<fs af='lopala,adv,any,any,any,,yoVkka_adv,yoVkka_adv'>
+1.4	BAgaM	NN	<fs af='BAgaM,n,any,sg,3,,0,0'>
+1.5	cewiwo	NN	<fs af='ceyi,n,any,sg,3,,wo,wo'>
+1.6	wAkagUdaxu	VM	<fs af='wAku,v,any,any,any,,a_vaccu,a_vaccu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

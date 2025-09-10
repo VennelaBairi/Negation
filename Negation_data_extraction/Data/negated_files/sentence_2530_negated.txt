@@ -1,0 +1,11 @@
+<Sentence id="2530">
+1.1	niluva	NN	<fs af='niluva,n,any,sg,3,,0,0'>
+1.2	cesemuMxu	VM	<fs af='ceVyyi,v,any,any,any,,aka_muMxu,aka_muMxu'>
+1.3	AvAlanu	NN	<fs af='AvaM,n,any,pl,3,,ni,ni'>
+1.4	mUdu	QC	<fs af='mUdu,n,any,sg,3,,0,0'>
+1.5	leka	CC	<fs af='gala,v,any,any,any,,aka,aka'>
+1.6	nAlugu	QC	<fs af='nAlugu,n,any,sg,3,,0,0'>
+1.7	rojulu	NN	<fs af='roju,n,any,pl,3,,0,0'>
+1.8	AranivvAli	VM	<fs af='Aranivvu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

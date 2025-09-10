@@ -1,0 +1,10 @@
+<Sentence id="599">
+1.1	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.2	kavulukiswe	VM	<fs af='kavulukiswe,unk,,,,,,'>
+1.3	vacce	VM	<fs af='vaccu,v,any,any,any,,e,e'>
+1.4	AxAyaM	NN	<fs af='AxAyaM,n,any,sg,3,,0,0'>
+1.5	kutuMba	NN	<fs af='kutuMbaM,n,any,sg,3,,obl,obl'>
+1.6	poRaNaku	NN	<fs af='poRaNa,n,any,sg,3,,ki,ki'>
+1.7	cAlaxu	VM	<fs af='cAlu,v,fn,sg,3,,a,a'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

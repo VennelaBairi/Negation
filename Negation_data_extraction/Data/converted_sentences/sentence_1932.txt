@@ -1,0 +1,9 @@
+<Sentence id="1932">
+1.1	nannadigiwe	VM	<fs af='nannadigiwe,unk,,,,,,'>
+1.2	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.3	iswe	VM	<fs af='ivvu,v,any,any,any,,we,we'>
+1.4	aMgadivAdu	NN	<fs af='aMgadi,n,any,sg,3,,vAdu,vAdu'>
+1.5	cillara	NN	<fs af='cillara,n,any,sg,3,,0,0'>
+1.6	lexannAdu	VM	<fs af='lexanu,v,m,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

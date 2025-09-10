@@ -1,0 +1,7 @@
+<Sentence id="9964">
+1.1	veVMta	NST	<fs af='veVMta,avy,,,,,,'>
+1.2	eVvarayinA	WQ	<fs af='eVvarayinA,unk,,,,,,'>
+1.3	vaccinA	VM	<fs af='vaccu,v,any,any,any,,akunnA,akunnA'>
+1.4	ParvAlexA	NN	<fs af='ParvAlexA,unk,,,,,,'>
+1.5	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

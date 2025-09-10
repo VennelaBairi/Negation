@@ -1,0 +1,11 @@
+<Sentence id="2013">
+1.1	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.2	caMkala	NN	<fs af='caMka,n,any,pl,3,,obl,obl'>
+1.3	varakU	PSP	<fs af='varakU,avy,,,,,,'>
+1.4	ceragAne	VM	<fs af='ceru,v,any,any,any,,a_gAne,a_gAne'>
+1.5	cewini	NN	<fs af='ceyi,n,any,sg,3,,ni,ni'>
+1.6	xiMci	VM	<fs af='xiMcu,v,any,any,any,,i,i'>
+1.7	noVkki	VM	<fs af='noVkku,v,any,any,any,,i,i'>
+1.8	peVduwAdu	VM	<fs af='peVduwAdu,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="6342">
+1.1	paxihenu	QC	<fs af='paxihenu,n,any,sg,3,,0,0'>
+1.2	mukkalu	NN	<fs af='mukka,n,any,pl,3,,0,0'>
+1.3	ayinAyi	VM	<fs af='avvu,v,n,pl,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,17 @@
+<Sentence id="6070">
+1.1	koVMda	NN	<fs af='koVMda,n,any,sg,3,,0,0'>
+1.2	prAMwamulu	NN	<fs af='prAMwaM,n,any,pl,3,,0,0'>
+1.3	:	SYM	<fs af=':,punc,,,,,,'>
+1.4	kqRNA	NNP	<fs af='kqRNa,n,any,sg,3,,0,0_A'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	goxAvari	NNP	<fs af='goxAvari,n,any,sg,3,,0,0'>
+1.7	naxula	NN	<fs af='naxi,n,any,pl,3,,obl,obl'>
+1.8	maXya	NST	<fs af='maXya,n,any,sg,3,,0,0'>
+1.9	150	QC	<fs af='150,num,,,,,,'>
+1.10	ki	<fs af='ki||mI,,,,,,,'>	
+1.11	xUraM	NN	<fs af='xUraM,n,any,sg,3,,0,0'>
+1.12	koVMdalu	NN	<fs af='koVMda,n,any,pl,3,,0,0'>
+1.13	anaxaginavi	VM	<fs af='anaxaginavi,unk,,,,,,'>
+1.14	levu	VAUX	<fs af='gala,v,any,sg,2,,a,a'>
+1.15	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

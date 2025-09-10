@@ -1,0 +1,8 @@
+<Sentence id="6637">
+1.1	ApareRan	NN	<fs af='ApareRan,unk,,,,,,'>'>
+1.2	xvArA	PSP	<fs af='xvArA,avy,,,,,,'>
+1.3	xAnni	PRP	<fs af='axi,pn,fn,sg,3,,nu,nu'>
+1.4	wirigi	VM	<fs af='wirugu,v,any,any,any,,i,i'>
+1.5	awikiMcavaccunu	VM	<fs af='awikiMcavaccu,v,any,sg,3,,uxu,uxu'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

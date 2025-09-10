@@ -1,0 +1,9 @@
+<Sentence id="6733">
+1.1	golYlu	NN	<fs af='godu,n,any,pl,3,,0,0'>
+1.2	nIliraMguku	NNP	<fs af='nIliraMgu,n,any,sg,3,,ki,ki'>
+1.3	mArina	VM	<fs af='mAru,v,any,any,any,,ani,ani'>
+1.4	wakRaNaM	NST	<fs af='wakRaNaM,n,any,sg,3,,0,0'>
+1.5	Aspawriki	NN	<fs af='Aspawri,n,any,sg,3,,ki,ki'>
+1.6	wIsukurAvAli	VM	<fs af='wIsukuvaccu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

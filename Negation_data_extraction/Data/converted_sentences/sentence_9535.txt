@@ -1,0 +1,15 @@
+<Sentence id="9535">
+1.1	veswe	VM	<fs af='veVyyi,v,any,any,any,,we,we'>
+1.2	kriMxi	NST	<fs af='kriMxi,n,any,sg,3,,0,0'>
+1.3	rAlYlu	NN	<fs af='rAyi,n,any,pl,3,,0,0'>
+1.4	paracina	VM	<fs af='paracu,v,any,any,any,,ina,ina'>
+1.5	nela	NN	<fs af='nela,n,any,sg,3,,0,0'>
+1.6	baliRtamEna	JJ	<fs af='baliRta,adj,any,any,any,,xEna_na_adj,xEna_na_adj'>
+1.7	gurraM	NN	<fs af='gurraM,n,any,sg,3,,0,0'>
+1.8	deVkkalawo	NN	<fs af='deVkka,n,any,pl,3,,wo,wo'>
+1.9	koVttinatlu	VM	<fs af='koVttu,v,any,any,any,,ina_atlu,ina_atlu'>
+1.10	KaMgu	NN	<fs af='KaMg,n,any,sg,3,,0,0'>
+1.11	KaMgumani	NN	<fs af='KaMgumanu,v,any,any,any,,i,i'>
+1.12	mrogiMxi	VM	<fs af='mrogu,v,fn,sg,3,,A,A'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

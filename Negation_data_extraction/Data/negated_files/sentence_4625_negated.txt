@@ -1,0 +1,7 @@
+<Sentence id="4625">
+1.1	xInikani	PRP	<fs af='xInikani,unk,,,,,,'>
+1.2	cepala	NN	<fs af='cepa,n,any,pl,3,,obl,obl'>
+1.3	ceVruvulu	NN	<fs af='ceVruvu,n,any,pl,3,,0,0'>
+1.4	wayAruceswAru	VM	<fs af='wayAruceVyyi,v,any,pl,2,,a,a'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

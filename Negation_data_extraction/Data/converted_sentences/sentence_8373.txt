@@ -1,0 +1,13 @@
+<Sentence id="8373">
+1.1	aneka	JJ	<fs af='aneka,adj,any,any,any,,0_adj,0_adj'>
+1.2	sWUpAlu	NN	<fs af='sWUpaM,n,any,pl,3,,0,0'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	vihArAlu	NN	<fs af='vihAraM,n,any,pl,3,,0,0'>
+1.5	oVkatemiti	QC	<fs af='oVkatemiti,unk,,,,,,'>
+1.6	buxxuniki	NNP	<fs af='buxxudu,n,any,sg,3,,ki,ki'>
+1.7	saMbaMXiMcina	VM	<fs af='saMbaMXiMcu,v,any,any,any,,ina,ina'>
+1.8	samAcAraM	NN	<fs af='samAcAraM,n,any,sg,3,,0,0'>
+1.9	laByaM	NN	<fs af='laByaM,n,any,sg,3,,0,0'>
+1.10	avuwuMxi	VM	<fs af='avvu,v,fn,sg,3,,wA,wA'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

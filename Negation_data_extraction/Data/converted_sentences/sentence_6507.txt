@@ -1,0 +1,20 @@
+<Sentence id="6507">
+1.1	oVkasAri	NN	<fs af='oVkasAri,n,any,sg,3,,0,0'>
+1.2	awukkupowe	VM	<fs af='awukkupowe,unk,,,,,,'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	aMwe	RP	<fs af='aMwa,pn,any,pl,3,,0,0_e'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	ika	RP	<fs af='ika,avy,,,,,,'>
+1.7	xAnni	PRP	<fs af='axi,pn,fn,sg,3,,nu,nu'>
+1.8	winnagA	RB	<fs af='winna,adj,any,any,any,,gA_adj,gA_adj'>
+1.9	ceyadaM	VM	<fs af='ceVyyi,v,any,any,any,,adaM,adaM'>
+1.10	asAXyaM	NN	<fs af='asAXyaM,n,any,sg,3,,0,0'>
+1.11	koVnni	QF	<fs af='koVnni,pn,any,pl,3,,0,0'>
+1.12	koVnni	RDP	<fs af='koVnni,pn,any,pl,3,,0,0'>
+1.13	sArlu	NN	<fs af='sAri,n,any,pl,3,,0,0'>
+1.14	ApareRan	NN	<fs af='ApareRan,unk,,,,,,'>'>
+1.15	xvArA	PSP	<fs af='xvArA,avy,,,,,,'>
+1.16	xAnni	PRP	<fs af='axi,pn,fn,sg,3,,nu,nu'>
+1.17	sariceyavaccu	VM	<fs af='sariceVyyi,v,any,any,any,,a_vaccu,a_vaccu'>
+1.18	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

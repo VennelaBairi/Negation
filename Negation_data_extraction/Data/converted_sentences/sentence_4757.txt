@@ -1,0 +1,9 @@
+<Sentence id="4757">
+1.1	kAluvalu	NN	<fs af='kAluva,n,any,pl,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	naxulu	NN	<fs af='naxi,n,any,pl,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	Utalu	NN	<fs af='Uta,n,any,pl,3,,0,0'>
+1.6	ilAtivi	NN	<fs af='ilAtivi,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

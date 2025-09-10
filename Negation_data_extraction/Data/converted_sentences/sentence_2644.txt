@@ -1,0 +1,4 @@
+<Sentence id="2644">
+1.1	nenuMdagA	RB	<fs af='nenuMda,n,any,sg,3,,gA,gA'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

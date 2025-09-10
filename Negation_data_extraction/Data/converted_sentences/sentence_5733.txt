@@ -1,0 +1,5 @@
+<Sentence id="5733">
+1.1	weVllani	JJ	<fs af='weVlla,adj,any,any,any,,ti_adj,ti_adj'>
+1.2	juwwu	NN	<fs af='juwwu,n,any,sg,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

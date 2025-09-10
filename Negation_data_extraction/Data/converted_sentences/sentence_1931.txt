@@ -1,0 +1,11 @@
+<Sentence id="1931">
+1.1	arati	NN	<fs af='arati,n,any,sg,3,,0,0'>
+1.2	paMdlu	NN	<fs af='paMdu,n,any,pl,3,,0,0'>
+1.3	koVnadAniki	VM	<fs af='koVnadaM,n,any,sg,3,,ki,ki'>
+1.4	vaMxarUpAyalu	QC	<fs af='vaMxarUpAyalu,unk,,,,,,'>
+1.5	iswe	VM	<fs af='ivvu,v,any,any,any,,we,we'>
+1.6	aMgadivAdu	NN	<fs af='aMgadi,n,any,sg,3,,vAdu,vAdu'>
+1.7	cillara	NN	<fs af='cillara,n,any,sg,3,,0,0'>
+1.8	lexannAdu	VM	<fs af='lexanu,v,m,sg,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

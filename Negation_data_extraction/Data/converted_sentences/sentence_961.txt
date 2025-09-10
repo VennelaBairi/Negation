@@ -1,0 +1,8 @@
+<Sentence id="961">
+1.1	adaviloni	NN	<fs af='adavi,n,any,sg,3,,loni,loni'>
+1.2	I	DEM	<fs af='I,avy,,,,,,'>
+1.3	pexavAru	NN	<fs af='pexa,n,any,sg,3,,vAru,vAru'>
+1.4	mIkeM	PRP	<fs af='mIkeM,unk,,,,,,'>
+1.5	ceSAru	VM	<fs af='ceVyyi,v,any,pl,2,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

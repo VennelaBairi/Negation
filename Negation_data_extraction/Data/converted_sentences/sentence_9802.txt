@@ -1,0 +1,9 @@
+<Sentence id="9802">
+1.1	nallani	JJ	<fs af='nalla,adj,any,any,any,,ti_adj,ti_adj'>
+1.2	paMtlAmu	NN	<fs af='paMtlAmu,n,any,sg,3,,0,0'>
+1.3	woVdigi	VM	<fs af='woVdugu,v,any,any,any,,i,i'>
+1.4	weVllani	JJ	<fs af='weVlla,adj,any,any,any,,ti_adj,ti_adj'>
+1.5	kamIju	NN	<fs af='kamIju,n,any,sg,3,,0,0'>
+1.6	vesukunnAdu	VM	<fs af='vesukunnAdu,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

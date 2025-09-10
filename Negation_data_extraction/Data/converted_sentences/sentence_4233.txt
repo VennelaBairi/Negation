@@ -1,0 +1,5 @@
+<Sentence id="4233">
+1.1	Urike	RP	<fs af='Urike,avy,,,,,,'>
+1.2	lAgAvA	VM	<fs af='lAgu,v,any,sg,2,,A,A_A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

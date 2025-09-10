@@ -1,0 +1,10 @@
+<Sentence id="2484">
+1.1	mana	PRP	<fs af='manaM,pn,any,pl,1,,obl,obl'>
+1.2	rARtraMlo	NN	<fs af='rARtraM,n,any,sg,3,,lo,lo'>
+1.3	AvAlanu	NN	<fs af='AvaM,n,any,pl,3,,ni,ni'>
+1.4	paccalYla	NN	<fs af='paccadi,n,any,pl,3,,obl,obl'>
+1.5	wayArIlo	NN	<fs af='wayArIlo,unk,,,,,,'>
+1.6	eVkkuvagA	RB	<fs af='eVkkuva,adj,any,any,any,,gA_adj,gA_adj'>
+1.7	vAduwAru	VM	<fs af='vAdu,v,any,pl,2,,a,a'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

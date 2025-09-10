@@ -1,0 +1,13 @@
+<Sentence id="9951">
+1.1	vAlYla	PRP	<fs af='vAlYlu,pn,mf,pl,3,,obl,obl'>
+1.2	prayawnamaMwA	NN	<fs af='prayawnamaMwA,unk,,,,,,'>
+1.3	jAnI	NNP	<fs af='jaM,n,any,sg,3,,ni,ni_V'>
+1.4	naRtapoyelA	VM	<fs af='naRtapo,v,any,any,any,,e_lA,e_lA'>
+1.5	cUdadame	VM	<fs af='cUdadaM,n,any,sg,3,,0,0_e'>
+1.6	!	SYM	<fs af='!,punc,,,,,,'>
+1.7	mohan	NNP	<fs af='mohan,n,any,sg,3,,0,0'>
+1.8	ane	UT	<fs af='ane,avy,,,,,,'>
+1.9	snehiwudu	NN	<fs af='snehiwudu,n,any,sg,3,,0,0'>
+1.10	pattupattAdu	VM	<fs af='pattupattAdu,unk,,,,,,'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

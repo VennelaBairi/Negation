@@ -1,0 +1,6 @@
+<Sentence id="8168">
+1.1	lexA	CC	<fs af='lexA,avy,,,,,,'>
+1.2	deVttAl	NN	<fs af='deVttAl,n,any,sg,3,,0,0'>
+1.3	rAyAli	VM	<fs af='rAyi,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

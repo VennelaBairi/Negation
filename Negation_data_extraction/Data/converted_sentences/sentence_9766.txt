@@ -1,0 +1,11 @@
+<Sentence id="9766">
+1.1	paMdi	NN	<fs af='paMdu,v,any,any,any,,i,i'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	memu	PRP	<fs af='memu,pn,any,pl,1,,0,0'>
+1.4	prapaMcaMlo	NN	<fs af='prapaMcaM,n,any,sg,3,,lo,lo'>
+1.5	_mahA	NN	<fs af='_mahA,,,,,,,'>
+1.6	mahA	RDP	<fs af='mahi,n,any,sg,3,,0,0_A'>
+1.7	viRayAlu	NN	<fs af='viRayaM,n,any,pl,3,,0,0'>
+1.8	kanipeVttAM	VM	<fs af='kanipeVttu,v,any,pl,1,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="9393">
+1.1	marunAdu	NST	<fs af='marunAdu,n,any,sg,3,,0,0'>
+1.2	I	DEM	<fs af='I,avy,,,,,,'>
+1.3	viRayAlu	NN	<fs af='viRayaM,n,any,pl,3,,0,0'>
+1.4	pawrikala	NN	<fs af='pawrika,n,any,pl,3,,obl,obl'>
+1.5	niMdA	RB	<fs af='niMdu,v,any,any,any,,i,i_A'>'>
+1.6	eVkkinE	VM	<fs af='eVkkinE,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,12 @@
+<Sentence id="6703">
+1.1	oVkavelYa	NN	<fs af='oVkavelYa,unk,,,,,,'>
+1.2	plAstar	NN	<fs af='plAstar,n,any,sg,3,,0,0'>
+1.3	marI	INTF	<fs af='marI,avy,,,,,,'>
+1.4	biguwEpowe	VM	<fs af='biguwEpowe,unk,,,,,,'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	A	DEM	<fs af='A,avy,,,,,,'>
+1.7	BAgAniki	NN	<fs af='BAgaM,n,any,sg,3,,ki,ki'>
+1.8	rakwaprasaraNa	NN	<fs af='rakwaprasaraNaM,n,any,sg,3,,obl,obl'>
+1.9	Agipovaccu	VM	<fs af='Agipo,v,any,any,any,,a_vaccu,a_vaccu'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

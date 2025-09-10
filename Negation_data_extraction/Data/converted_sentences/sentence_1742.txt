@@ -1,0 +1,6 @@
+<Sentence id="1742">
+1.1	ivi	PRP	<fs af='ixi,pn,fn,pl,3,,0,0'>
+1.2	mAmUlu	NN	<fs af='mAmUlu,n,any,sg,3,,0,0'>
+1.3	cIralekaxA	NN	<fs af='cIralekaxA,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

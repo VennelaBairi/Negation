@@ -1,0 +1,8 @@
+<Sentence id="262">
+1.1	cAlA	QF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.2	xeSAllo	NN	<fs af='xeSaM,n,any,pl,3,,lo,lo'>
+1.3	I	DEM	<fs af='I,avy,,,,,,'>
+1.4	parisWiwi	NN	<fs af='parisWiwi,n,any,sg,3,,0,0'>
+1.5	lexu	VM	<fs af='gala,v,fn,sg,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

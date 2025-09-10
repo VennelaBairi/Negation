@@ -1,0 +1,16 @@
+<Sentence id="8445">
+1.1	cariwra	NN	<fs af='cariwra,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	woVluwa	NN	<fs af='woVluwa,n,any,sg,3,,0,0'>
+1.4	`	SYM	<fs af='`,,,,,,,'>
+1.5	neVllUru	NNP	<fs af='neVllUru,n,any,sg,3,,0,0'>
+1.6	'	SYM	<fs af=',punc,,,,,,'>
+1.7	ku	PSP	<fs af='ku,unk,,,,,,'>
+1.8	`	NNP	<fs af='`,,,,,,,'>
+1.9	vikramasiMhapuraM	NNP	<fs af='vikramasiMhapuraM,unk,,,,,,'>
+1.10	'	SYM	<fs af=',punc,,,,,,'>
+1.11	ane	UT	<fs af='ane,avy,,,,,,'>
+1.12	peru	NN	<fs af='peru,n,any,sg,3,,0,0'>
+1.13	uMdexi	VM	<fs af='uMdu,v,any,any,any,,e_axi,e_axi'>
+1.14	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

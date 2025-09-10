@@ -1,0 +1,9 @@
+<Sentence id="54">
+1.1	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.2	poVlaMlo	NN	<fs af='poVlaM,n,any,sg,3,,lo,lo'>
+1.3	pani	NN	<fs af='pani,n,any,sg,3,,0,0'>
+1.4	lenapudu	VM	<fs af='lenapudu,adv,any,any,any,,0_adv,0_adv'>
+1.5	kUliki	NN	<fs af='kUli,n,any,sg,3,,ki,ki'>
+1.6	povAli	VM	<fs af='po,v,any,any,any,,Ali,Ali'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

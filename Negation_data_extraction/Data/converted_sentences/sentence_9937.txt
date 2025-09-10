@@ -1,0 +1,8 @@
+<Sentence id="9937">
+1.1	nela	NN	<fs af='nela,n,any,sg,3,,0,0'>
+1.2	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.3	meku	NN	<fs af='meku,n,any,sg,3,,0,0'>
+1.4	xigabadi	VM	<fs af='xigabadu,v,any,any,any,,i,i'>
+1.5	uMxi	VAUX	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

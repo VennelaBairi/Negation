@@ -1,0 +1,24 @@
+<Sentence id="2137">
+1.1	munaga	NN	<fs af='munaga,n,any,sg,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	karivepAku	NN	<fs af='karivepAku,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	sIwAPalaM	NN	<fs af='sIwAPalaM,n,any,sg,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	jAma	NN	<fs af='jAma,n,any,sg,3,,0,0'>
+1.8	aMxarU	PRP	<fs af='aMxaru,pn,mf,pl,3,,0,0_V'>
+1.9	peVMcagalavi	VM	<fs af='peVMcagalavi,unk,,,,,,'>
+1.10	,	SYM	<fs af=',,punc,,,,,,'>
+1.11	vItini	PRP	<fs af='ixi,pn,fn,pl,3,,ni,ni'>
+1.12	vese	VM	<fs af='veVyyi,v,any,any,any,,e,e'>
+1.13	muMxu	NST	<fs af='muMxu,adv,any,any,any,,0_adv,0_adv'>
+1.14	maMci	JJ	<fs af='maMci,adj,any,any,any,,0_adj,0_adj'>
+1.15	jAwi	NN	<fs af='jAwi,n,any,sg,3,,0,0'>
+1.16	moVkkalu	NN	<fs af='moVkka,n,any,pl,3,,0,0'>
+1.17	eVMcukovAli	VM	<fs af='eVMcukovAli,unk,,,,,,'>
+1.18	arati	NN	<fs af='arati,n,any,sg,3,,0,0'>
+1.19	kUdA	PSP	<fs af='kUdA,avy,,,,,,'>'>
+1.20	sulaBaMgA	RB	<fs af='sulaBaM,n,any,sg,3,,gA,gA'>
+1.21	bawukuwuMxi	VM	<fs af='bawuku,v,fn,sg,3,,wA,wA'>
+1.22	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

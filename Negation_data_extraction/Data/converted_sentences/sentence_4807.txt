@@ -1,0 +1,9 @@
+<Sentence id="4807">
+1.1	rohu	NNP	<fs af='rohu,unk,,,,,,'>
+1.2	reVMdelYla	NN	<fs af='reVMdelYlu,n,any,sg,3,,obl,obl'>
+1.3	vayasu	NN	<fs af='vayasu,n,any,sg,3,,0,0'>
+1.4	rAgAne	VM	<fs af='vaccu,v,any,any,any,,a_gAne,a_gAne'>
+1.5	gudlu	NN	<fs af='guddu,n,any,pl,3,,0,0'>
+1.6	peVduwuMxi	VM	<fs af='peVttu,v,fn,sg,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

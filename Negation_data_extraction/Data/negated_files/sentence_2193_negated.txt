@@ -1,0 +1,7 @@
+<Sentence id="2193">
+1.1	xUdaku	NN	<fs af='xUda,n,any,sg,3,,ki,ki'>
+1.2	moVxata	NST	<fs af='moVxata,adv,any,any,any,,0_adv,0_adv'>
+1.3	pAlu	NN	<fs af='paM,n,any,pl,3,,0,0'>
+1.4	wApAli	VM	<fs af='wApu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

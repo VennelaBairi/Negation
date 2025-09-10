@@ -1,0 +1,12 @@
+<Sentence id="6127">
+1.1	(	SYM	<fs af='(,punc,,,,,,'>
+1.2	gamanika	NN	<fs af='gamanika,n,any,sg,3,,0,0'>
+1.3	:	SYM	<fs af=':,punc,,,,,,'>
+1.4	sWUlaMgA	RB	<fs af='sWUlaM,n,any,sg,3,,gA,gA'>
+1.5	AMXrulanu	NNP	<fs af='AMXrudu,n,any,pl,3,,ni,ni'>
+1.6	paricayaM	NN	<fs af='paricayaM,n,any,sg,3,,0,0'>
+1.7	ceyadame	VM	<fs af='ceyadaM,n,any,sg,3,,0,0_e'>
+1.8	xIni	PRP	<fs af='ixi,pn,fn,sg,3,,obl,obl'>
+1.9	uxxeSaM	NN	<fs af='uxxeSaM,n,any,sg,3,,0,0'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

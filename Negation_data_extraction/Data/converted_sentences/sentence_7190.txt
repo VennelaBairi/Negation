@@ -1,0 +1,11 @@
+<Sentence id="7190">
+1.1	palacani	JJ	<fs af='palaca,adj,any,any,any,,ti_adj,ti_adj'>
+1.2	gaMji	NN	<fs af='gaMji,n,any,sg,3,,0,0'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	majjiga	NN	<fs af='majjiga,n,any,sg,3,,0,0'>
+1.5	wAgiMcAli	VM	<fs af='wAgiMcu,v,any,any,any,,Ali,Ali'>
+1.6	ani	UT	<fs af='ani,avy,,,,,,'>
+1.7	paMwulamma	NN	<fs af='paMwulamma,n,any,sg,3,,0,0'>
+1.8	ceVppiMxi	VM	<fs af='ceVppu,v,fn,sg,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

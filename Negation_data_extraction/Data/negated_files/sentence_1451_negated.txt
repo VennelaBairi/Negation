@@ -1,0 +1,7 @@
+<Sentence id="1451">
+1.1	marippudu	NST	<fs af='marippudu,unk,,,,,,'>
+1.2	walliki	NN	<fs af='walli,n,any,sg,3,,ki,ki'>
+1.3	iMtillipAxI	NN	<fs af='iMtillipAxi,n,any,sg,3,,0,0_V'>
+1.4	sAyapadAli	VM	<fs af='sAyapadu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

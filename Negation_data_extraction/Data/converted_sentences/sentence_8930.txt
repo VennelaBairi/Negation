@@ -1,0 +1,9 @@
+<Sentence id="8930">
+1.1	hAz	INTJ	<fs af='hAz,unk,,,,,,'>
+1.2	haz	INTJ	<fs af='haz,unk,,,,,,'>
+1.3	pUrwigA	RB	<fs af='pUrwi,n,any,sg,3,,gA,gA'>
+1.4	jFApakaM	NN	<fs af='jFApakaM,n,any,sg,3,,0,0'>
+1.5	rAvataM	VM	<fs af='vaccu,v,any,any,any,,adaM,adaM'>
+1.6	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

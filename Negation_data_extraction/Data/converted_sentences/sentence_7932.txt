@@ -1,0 +1,8 @@
+<Sentence id="7932">
+1.1	kamala	NNP	<fs af='kamala,n,any,sg,3,,0,0'>
+1.2	xaggaraku	NST	<fs af='xaggaraku,unk,,,,,,'>
+1.3	eVvarU	WQ	<fs af='eVvaru,pn,mf,pl,3,,0,0_V'>
+1.4	rAvataM	VM	<fs af='vaccu,v,any,any,any,,adaM,adaM'>
+1.5	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

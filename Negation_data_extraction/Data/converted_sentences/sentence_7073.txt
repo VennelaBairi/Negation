@@ -1,0 +1,7 @@
+<Sentence id="7073">
+1.1	sahaja	NN	<fs af='sahajaM,n,any,sg,3,,obl,obl'>
+1.2	vanarulu	NN	<fs af='vanaru,n,any,pl,3,,0,0'>
+1.3	peVragadaM	VM	<fs af='peVragadaM,unk,,,,,,'>
+1.4	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

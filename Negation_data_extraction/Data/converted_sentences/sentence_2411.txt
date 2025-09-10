@@ -1,0 +1,6 @@
+<Sentence id="2411">
+1.1	reVMdosAri	NST	<fs af='reVMdosAri,unk,,,,,,'>
+1.2	kUwure	NN	<fs af='kUwuru,n,any,sg,3,,0,0_e'>
+1.3	puttiMxi	VM	<fs af='puttu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

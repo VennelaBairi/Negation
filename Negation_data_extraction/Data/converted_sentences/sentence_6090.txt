@@ -1,0 +1,12 @@
+<Sentence id="6090">
+1.1	200	QC	<fs af='200,num,,,,,,'>
+1.2	saM	<fs af='saM||raM,,,,,,,'>	
+1.3	prAMwaMlo	NN	<fs af='prAMwaM,n,any,sg,3,,lo,lo'>
+1.4	pAliMcina	VM	<fs af='pAliMcu,v,any,any,any,,ina,ina'>
+1.5	SAwavAhanulakAlaMnuMdi	NNP	<fs af='SAwavAhanulakAlaMnuMdi,unk,,,,,,'>
+1.6	waginanni	VM	<fs af='wagu,v,any,any,any,,ina_anni,ina_anni'>
+1.7	cAriwrAwmaka	NN	<fs af='cAriwrAwmakaM,n,any,sg,3,,obl,obl'>
+1.8	AXArAlu	NN	<fs af='AXAraM,n,any,pl,3,,0,0'>
+1.9	laBiswunnAyi	VM	<fs af='laBiMcu,v,n,pl,3,,wunn,wunn'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

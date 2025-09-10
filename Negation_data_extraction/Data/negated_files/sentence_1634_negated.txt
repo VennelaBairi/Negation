@@ -1,0 +1,11 @@
+<Sentence id="1634">
+1.1	xInni	PRP	<fs af='ixi,pn,fn,sg,3,,ni,ni'>
+1.2	koVnni	QF	<fs af='koVnni,pn,any,pl,3,,0,0'>
+1.3	lohAlawo	NN	<fs af='lohaM,n,any,pl,3,,wo,wo'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	plAstik	NN	<fs af='plAstik,n,any,sg,3,,0,0'>
+1.6	_	SYM	<fs af='<'>
+1.7	wo	PSP	<fs af='wo,avy,,,,,,'>
+1.8	ceswAru	VM	<fs af='ceVyyi,v,any,pl,2,,a,a'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

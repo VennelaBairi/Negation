@@ -1,0 +1,12 @@
+<Sentence id="9881">
+1.1	mUdo	QO	<fs af='mUdu,n,any,sg,3,,0,0_o'>
+1.2	yuvakudu	NN	<fs af='yuvakudu,n,any,sg,3,,0,0'>
+1.3	koVxxigA	RB	<fs af='koVxxi,adj,any,any,any,,gA_adj,gA_adj'>'>
+1.4	nasuguwU	VM	<fs af='nasugu,v,any,any,any,,wU,wU'>
+1.5	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.6	nAku	PRP	<fs af='nenu,pn,any,sg,1,,ki,ki'>
+1.7	saraEna	JJ	<fs af='saraEna,unk,,,,,,'>
+1.8	illu	NN	<fs af='illu,n,any,sg,3,,0,0'>
+1.9	lexu	VM	<fs af='gala,v,fn,sg,3,,a,a'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

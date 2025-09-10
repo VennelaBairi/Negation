@@ -1,0 +1,8 @@
+<Sentence id="9212">
+1.1	awadu	PRP	<fs af='awadu,unk,,,,,,'>
+1.2	hAhU	NNP	<fs af='hAhU,unk,,,,,,'>
+1.3	ceVvixaggara	NN	<fs af='ceVvi,n,any,sg,3,,xaggara,xaggara'>
+1.4	itlA	RB	<fs af='itlA,avy,,,,,,'>
+1.5	aricAdu	VM	<fs af='aruvu,v,m,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

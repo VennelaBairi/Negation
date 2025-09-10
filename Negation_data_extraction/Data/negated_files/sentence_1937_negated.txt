@@ -1,0 +1,7 @@
+<Sentence id="1937">
+1.1	ika	NST	<fs af='ika,avy,,,,,,'>
+1.2	awanu	PRP	<fs af='awanu,pn,m,sg,3,,0,0'>
+1.3	malYlI	RB	<fs af='malYlu,v,any,any,any,,i,i_V'>
+1.4	rAdu	VM	<fs af='vaccu,v,m,sg,3,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

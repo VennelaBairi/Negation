@@ -1,0 +1,9 @@
+<Sentence id="6218">
+1.1	Pibravari	NN	<fs af='Pibravari,n,any,sg,3,,0,0'>
+1.2	neVlalo	NN	<fs af='neVla,n,any,sg,3,,lo,lo'>
+1.3	ikkada	NST	<fs af='ikkada,adv,any,any,any,,0_adv,0_adv'>
+1.4	prawyeka	JJ	<fs af='prawyekaM,n,any,sg,3,,obl,obl'>
+1.5	uwsavAlu	NN	<fs af='uwsavaM,n,any,pl,3,,0,0'>
+1.6	jaruguwAyi	VM	<fs af='jarugu,v,n,pl,3,,a,a'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

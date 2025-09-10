@@ -1,0 +1,10 @@
+<Sentence id="5616">
+1.1	cimnI	NN	<fs af='cimnI,unk,,,,,,'>
+1.2	goVttaM	NN	<fs af='goVttaM,n,any,sg,3,,0,0'>
+1.3	:	SYM	<fs af=':,punc,,,,,,'>
+1.4	xInixvArA	PRP	<fs af='ixi,pn,fn,sg,3,,xvArA,xvArA'>
+1.5	poVga	NN	<fs af='poVga,n,any,sg,3,,0,0'>
+1.6	bayataku	NST	<fs af='bayataku,unk,,,,,,'>
+1.7	powuMxi	VM	<fs af='po,v,fn,sg,3,,a,a'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

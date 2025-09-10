@@ -1,0 +1,11 @@
+<Sentence id="6084">
+1.1	cariwra	NN	<fs af='cariwra,n,any,sg,3,,0,0'>
+1.2	lakRa	QC	<fs af='lakRa,n,any,sg,3,,0,0'>
+1.3	saMvawsaramulanuMdi	NN	<fs af='saMvawsaraM,n,any,pl,3,,niMci,niMci'>
+1.4	AMXra	NNP	<fs af='AMXra,n,any,sg,3,,0,0'>
+1.5	prAMwaM	NN	<fs af='prAMwaM,n,any,sg,3,,0,0'>
+1.6	janAvAsaMgA	RB	<fs af='janAvAsaM,n,any,sg,3,,gA,gA'>
+1.7	unnatlu	VM	<fs af='uMdu,v,any,any,any,,ina_atlu,ina_atlu'>
+1.8	weVluswoMxi	VM	<fs af='weVluswoMxi,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,14 @@
+<Sentence id="8630">
+1.1	xaggara	NST	<fs af='xaggara,adv,any,any,any,,0_adv,0_adv'>
+1.2	unna	VM	<fs af='uMdu,v,any,any,any,,ina,ina'>
+1.3	polIsulu	NN	<fs af='polIs,n,any,pl,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	sEnikulu	NN	<fs af='sEnik,n,any,pl,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	gurraM	NN	<fs af='gurraM,n,any,sg,3,,0,0'>
+1.8	ciwra	NN	<fs af='ciwraM,n,any,sg,3,,obl,obl'>
+1.9	ciwraMgA	RB	<fs af='ciwraM,n,any,sg,3,,gA,gA'>
+1.10	sakiliswoMxani	VM	<fs af='sakiliMcu,v,fn,sg,3,,wunn_ani,wunn_ani'>
+1.11	anukunnAru	VM	<fs af='anukunnAru,unk,,,,,,'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,15 @@
+<Sentence id="8453">
+1.1	ikkadi	NST	<fs af='ikkada,adv,any,any,any,,yoVkka_adv,yoVkka_adv'>
+1.2	walpagiri	NNP	<fs af='walpagiri,n,any,sg,3,,0,0'>
+1.3	raMganAXasvAmi	NNP	<fs af='raMganAXasvAmi,n,any,sg,3,,0,0'>
+1.4	xevAlayaM	NN	<fs af='xevAlayaM,n,any,sg,3,,0,0'>
+1.5	mUlasWAneSvarasvAmi	NNP	<fs af='mUlasWAneSvarasvAmi,n,any,sg,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	_veNugopAlasvAmi	NNP	<fs af='_veNugopAlasvAmi,,,,,,,'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	XarmarAju	NNP	<fs af='XarmarAju,n,any,sg,3,,0,0'>
+1.10	AlayaM	NN	<fs af='AlayaM,n,any,sg,3,,0,0'>
+1.11	prasixXi	NN	<fs af='prasixXi,n,any,sg,3,,0,0'>
+1.12	ceVMxinavi	VM	<fs af='ceVMxinaxi,pn,any,pl,3,,0,0'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,12 @@
+<Sentence id="618">
+1.1	awaniwo	PRP	<fs af='awanu,pn,m,sg,3,,wo,wo'>
+1.2	pAtu	NN	<fs af='pAtu,n,any,sg,3,,0,0'>
+1.3	BArya	NN	<fs af='BArya,n,any,sg,3,,0,0'>
+1.4	poVlaM	NN	<fs af='poVlaM,n,any,sg,3,,0,0'>
+1.5	pani	NN	<fs af='pani,n,any,sg,3,,0,0'>
+1.6	cesinA	VM	<fs af='ceVyyi,v,any,any,any,,inA,inA'>
+1.7	kutuMbaM	NN	<fs af='kutuMbaM,n,any,sg,3,,0,0'>
+1.8	gadavataM	VM	<fs af='gaduvu,v,any,any,any,,adaM,adaM'>
+1.9	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

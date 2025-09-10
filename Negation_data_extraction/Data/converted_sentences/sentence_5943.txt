@@ -1,0 +1,5 @@
+<Sentence id="5943">
+1.1	nenoVka	PRP	<fs af='nenoVka,unk,,,,,,'>
+1.2	panikimAlinaxAnni	NN	<fs af='panikimAlinaxAnni,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

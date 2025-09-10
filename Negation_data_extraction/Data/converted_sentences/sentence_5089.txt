@@ -1,0 +1,7 @@
+<Sentence id="5089">
+1.1	Adapilla	NN	<fs af='Adapilla,n,any,sg,3,,0,0'>
+1.2	eVxigi	VM	<fs af='eVxugu,v,any,any,any,,i,i'>
+1.3	kUcuMte	VM	<fs af='kUcuMte,unk,,,,,,'>
+1.4	emavuwuMxi	VM	<fs af='emavvu,v,fn,sg,3,,wA,wA'>
+1.5	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

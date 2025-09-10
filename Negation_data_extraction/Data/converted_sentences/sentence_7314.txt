@@ -1,0 +1,10 @@
+<Sentence id="7314">
+1.1	vIdu	PRP	<fs af='vIdu,v,any,sg,2,,AjFArWa,AjFArWa'>'>
+1.2	poVxxu	NN	<fs af='poVxxu,n,any,sg,3,,0,0'>
+1.3	poVdavaka	VM	<fs af='poVduvu,v,any,any,any,,aka,aka'>
+1.4	muMxe	NST	<fs af='muMxe,unk,,,,,,'>
+1.5	sajja	NN	<fs af='sajja,n,any,sg,3,,0,0'>
+1.6	celoki	NN	<fs af='celoki,unk,,,,,,'>
+1.7	povAla	VM	<fs af='povAla,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

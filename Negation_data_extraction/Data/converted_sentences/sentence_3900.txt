@@ -1,0 +1,6 @@
+<Sentence id="3900">
+1.1	civaraku	NST	<fs af='civaraku,unk,,,,,,'>
+1.2	koVlanulo	NN	<fs af='koVlan,n,any,sg,3,,lo,lo'>
+1.3	xigAM	VM	<fs af='xigu,v,any,pl,1,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

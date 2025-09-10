@@ -1,0 +1,11 @@
+<Sentence id="3218">
+1.1	kitikIloMci	NN	<fs af='kitikIloMci,unk,,,,,,'>
+1.2	tavalu	NN	<fs af='taval,n,any,sg,3,,0,0'>
+1.3	vesi	VM	<fs af='veVyyi,v,any,any,any,,i,i'>
+1.4	_	SYM	<fs af='<'>
+1.5	sItu	NN	<fs af='sItu,n,any,sg,3,,0,0'>
+1.6	pattadaM	VM	<fs af='pattu,v,any,any,any,,adaM,adaM'>
+1.7	ikkada	NST	<fs af='ikkada,adv,any,any,any,,0_adv,0_adv'>
+1.8	ceVllaxu	VM	<fs af='ceVllu,v,fn,sg,3,,a,a'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

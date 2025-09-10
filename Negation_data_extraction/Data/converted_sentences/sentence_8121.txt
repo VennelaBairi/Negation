@@ -1,0 +1,7 @@
+<Sentence id="8121">
+1.1	ceriwe	VM	<fs af='ceru,v,any,any,any,,we,we'>
+1.2	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.3	maMxulu	NN	<fs af='maMxu,n,any,pl,3,,0,0'>
+1.4	vAdAli	VM	<fs af='vAdu,v,any,any,any,,Ali,Ali'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,7 @@
+<Sentence id="648">
+1.1	koVMwa	QF	<fs af='koVMwa,pn,any,sg,3,,0,0'>
+1.2	soVmmunu	NN	<fs af='soVmmu,n,any,sg,3,,ni,ni'>
+1.3	AxA	NN	<fs af='Axi,n,any,sg,3,,0,0_A'>
+1.4	cesukovaccu	VM	<fs af='cesukovaccu,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

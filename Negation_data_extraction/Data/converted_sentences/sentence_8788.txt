@@ -1,0 +1,11 @@
+<Sentence id="8788">
+1.1	AyanakI	PRP	<fs af='Ayana,pn,m,sg,3,,ki,ki_V'>
+1.2	paxihenu	QC	<fs af='paxihenu,n,any,sg,3,,0,0'>
+1.3	rojulanuMcI	NN	<fs af='rojulanuMcI,unk,,,,,,'>
+1.4	itlAMti	JJ	<fs af='itlAMti,adj,any,any,any,,0_adj,0_adj'>
+1.5	mqgaM	NN	<fs af='mqgaM,n,any,sg,3,,0,0'>
+1.6	xoVrikiMxani	VM	<fs af='xoVruku,v,fn,sg,3,,A_ani,A_ani'>
+1.7	ceVbuwUne	VM	<fs af='ceVppu,v,any,any,any,,wU,wU_e'>
+1.8	unnAru	VAUX	<fs af='uMdu,v,any,pl,2,,A,A'>'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

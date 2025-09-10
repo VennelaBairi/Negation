@@ -1,0 +1,9 @@
+<Sentence id="5607">
+1.1	kuMpati	NN	<fs af='kuMpati,n,any,sg,3,,0,0'>
+1.2	AkAraMlo	NN	<fs af='AkAraM,n,any,sg,3,,lo,lo'>
+1.3	eVkkadikEnA	WQ	<fs af='eVkkadikEnA,unk,,,,,,'>
+1.4	mosuku	VM	<fs af='mosu,n,any,sg,3,,ki,ki'>
+1.5	pogaligina	NN	<fs af='pogaligina,unk,,,,,,'>
+1.6	poVyyi	NN	<fs af='poVyyi,n,any,sg,3,,0,0'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

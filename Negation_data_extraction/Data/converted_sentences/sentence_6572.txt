@@ -1,0 +1,22 @@
+<Sentence id="6572">
+1.1	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.2	appudu	NST	<fs af='appudu,adv,any,any,any,,0_adv,0_adv'>
+1.3	dAktarugArilA	NN	<fs af='dAktarugArilA,unk,,,,,,'>
+1.4	annAru	VM	<fs af='anu,v,any,pl,2,,A,A'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.7	musaliwanaMlo	NN	<fs af='musaliwanaM,n,any,sg,3,,lo,lo'>
+1.8	eVmukalu	NN	<fs af='eVmuka,n,any,pl,3,,0,0'>
+1.9	viriginappudu	VM	<fs af='viriginappudu,unk,,,,,,'>
+1.10	,	SYM	<fs af=',,punc,,,,,,'>
+1.11	A	DEM	<fs af='A,avy,,,,,,'>
+1.12	maniRi	NN	<fs af='maniRi,unk,,,,,,'>
+1.13	koVnni	QF	<fs af='koVnni,pn,any,pl,3,,0,0'>
+1.14	neVlala	NN	<fs af='neVla,n,any,pl,3,,obl,obl'>
+1.15	pAtu	NN	<fs af='pAtu,n,any,sg,3,,0,0'>
+1.16	maMcAnapadi	VM	<fs af='maMcAnapadi,unk,,,,,,'>
+1.17	viSrAMwi	NN	<fs af='viSrAMwi,n,any,sg,3,,0,0'>
+1.18	wIsukovalasi	VM	<fs af='wIsukovalasi,unk,,,,,,'>
+1.19	vaswuMxi	VAUX	<fs af='vaccu,v,fn,sg,3,,wA,wA'>'>
+1.20	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

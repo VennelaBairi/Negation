@@ -1,0 +1,10 @@
+<Sentence id="3006">
+1.1	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.2	veVxuru	NN	<fs af='veVxuru,n,any,sg,3,,0,0'>
+1.3	karra	NN	<fs af='karra,n,any,sg,3,,0,0'>
+1.4	sAyaMwo	NN	<fs af='sAyaM,n,any,sg,3,,wo,wo'>
+1.5	xAnni	PRP	<fs af='axi,pn,fn,sg,3,,nu,nu'>
+1.6	xiMpi	VM	<fs af='xiMpu,v,any,any,any,,i,i'>
+1.7	cejikkiMcukoVMxi	VM	<fs af='cejikkiMcukoVMxi,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

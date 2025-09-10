@@ -1,0 +1,9 @@
+<Sentence id="4706">
+1.1	xInikani	PRP	<fs af='xInikani,unk,,,,,,'>
+1.2	koVnni	QF	<fs af='koVnni,pn,any,pl,3,,0,0'>
+1.3	viRayAlu	NN	<fs af='viRayaM,n,any,pl,3,,0,0'>
+1.4	muMxu	NST	<fs af='muMxu,adv,any,any,any,,0_adv,0_adv'>
+1.5	nirNayaM	NN	<fs af='nirNayaM,n,any,sg,3,,0,0'>
+1.6	cesukovAli	VM	<fs af='cesukovAli,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

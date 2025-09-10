@@ -1,0 +1,7 @@
+<Sentence id="6032">
+1.1	cuttU	NN	<fs af='cuttu,n,any,sg,3,,0,0_V'>
+1.2	unnavAlYlu	VM	<fs af='uMdu,v,any,any,any,,ina_vAlYlu,ina_vAlYlu'>
+1.3	vAlYlixxarni	NN	<fs af='vAlYlixxarni,unk,,,,,,'>
+1.4	oxArcAru	VM	<fs af='oxArcu,v,any,pl,2,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

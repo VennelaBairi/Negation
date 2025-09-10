@@ -1,0 +1,7 @@
+<Sentence id="1651">
+1.1	cAlAmaMxiki	NN	<fs af='cAlAmaMxi,n,any,sg,3,,ki,ki'>
+1.2	ibbaMxulU	NN	<fs af='ibbaMxi,n,any,pl,3,,0,0_V'>
+1.3	xInivalla	PRP	<fs af='ixi,pn,fn,sg,3,,valana,valana'>
+1.4	rAvu	VM	<fs af='vaccu,v,any,sg,2,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

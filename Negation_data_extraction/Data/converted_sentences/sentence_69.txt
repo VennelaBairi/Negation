@@ -1,0 +1,5 @@
+<Sentence id="69">
+1.1	ubalAtaM	NN	<fs af='ubalAtaM,n,any,sg,3,,0,0'>
+1.2	puttexi	VM	<fs af='puttu,v,any,any,any,,e_axi,e_axi'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

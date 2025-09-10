@@ -1,0 +1,4 @@
+<Sentence id="923">
+1.1	raMdi	VM	<fs af='vaccu,v,any,pl,2,,aku,aku'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

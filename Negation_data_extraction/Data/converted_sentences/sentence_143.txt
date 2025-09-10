@@ -1,0 +1,6 @@
+<Sentence id="143">
+1.1	maniRi	NN	<fs af='maniRi,unk,,,,,,'>
+1.2	cacci	VM	<fs af='cAvu,v,any,any,any,,i,i'>
+1.3	bawikiMxi	VM	<fs af='bawuku,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

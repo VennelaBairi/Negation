@@ -1,0 +1,6 @@
+<Sentence id="438">
+1.1	cewabadiwo	NN	<fs af='cewabadi,n,any,sg,3,,wo,wo'>
+1.2	Urunu	NN	<fs af='Uru,n,any,sg,3,,ni_agr,ni_agr'>
+1.3	pAduceyAlanukunnAvA	VM	<fs af='pAduceyAlanukunnAvA,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

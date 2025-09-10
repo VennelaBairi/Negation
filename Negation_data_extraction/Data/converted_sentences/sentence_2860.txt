@@ -1,0 +1,10 @@
+<Sentence id="2860">
+1.1	mArkulicce	VM	<fs af='mArkulicce,unk,,,,,,'>
+1.2	paxXawi	NN	<fs af='paxXawi,n,any,sg,3,,0,0'>
+1.3	emito	WQ	<fs af='emito,avy,,,,,,'>
+1.4	pillalaku	NN	<fs af='pilla,n,any,pl,3,,ki,ki'>
+1.5	eVvarikI	WQ	<fs af='eVvaru,pn,mf,pl,3,,ki,ki_V'>
+1.6	arWaM	NN	<fs af='arWaM,n,any,sg,3,,0,0'>
+1.7	kAlexu	VM	<fs af='avvu,v,any,any,any,,a_lexu,a_lexu'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

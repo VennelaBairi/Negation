@@ -1,0 +1,11 @@
+<Sentence id="7815">
+1.1	vAdu	PRP	<fs af='vAdu,pn,m,sg,3,,0,0'>
+1.2	A	DEM	<fs af='A,avy,,,,,,'>
+1.3	pillalni	NN	<fs af='pilla,n,any,pl,3,,ni,ni'>
+1.4	jebulo	NN	<fs af='jebu,n,any,sg,3,,lo,lo'>
+1.5	vesukoVni	VM	<fs af='vesukoVni,unk,,,,,,'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	powAdu	VM	<fs af='po,v,m,sg,3,,wA,wA'>
+1.8	anukunnAnu	VM	<fs af='anukunnAnu,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

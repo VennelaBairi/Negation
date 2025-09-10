@@ -1,0 +1,9 @@
+<Sentence id="906">
+1.1	AnAti	NST	<fs af='AnAdu,n,any,sg,3,,obl,obl'>
+1.2	nuMdi	PSP	<fs af='nuMdi,avy,,,,,,'>
+1.3	rAmarAjuku	NNP	<fs af='rAmarAju,n,any,sg,3,,ki,ki'>
+1.4	sIwa	NNP	<fs af='sIwa,n,any,sg,3,,0,0'>
+1.5	peru	NN	<fs af='peru,n,any,sg,3,,0,0'>
+1.6	kalisiMxi	VM	<fs af='kaluvu,v,fn,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

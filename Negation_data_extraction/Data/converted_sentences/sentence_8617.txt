@@ -1,0 +1,6 @@
+<Sentence id="8617">
+1.1	gurraM	NN	<fs af='gurraM,n,any,sg,3,,0,0'>
+1.2	sakiliMcinatle	VM	<fs af='sakiliMcinatle,unk,,,,,,'>
+1.3	unnaxi	VAUX	<fs af='uMdu,v,any,any,any,,ina_axi,ina_axi'>'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

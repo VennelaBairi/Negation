@@ -1,0 +1,6 @@
+<Sentence id="6418">
+1.1	boVriyanu	NN	<fs af='boVriya,n,any,sg,3,,ni,ni'>
+1.2	mUsi	VM	<fs af='muyyi,v,any,any,any,,i,i'>
+1.3	uMcuwAyi	VAUX	<fs af='uMcu,v,n,pl,3,,wA,wA'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

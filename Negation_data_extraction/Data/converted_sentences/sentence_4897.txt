@@ -1,0 +1,9 @@
+<Sentence id="4897">
+1.1	lexA	CC	<fs af='lexA,avy,,,,,,'>
+1.2	akkadakkadA	NST	<fs af='akkadakkadA,unk,,,,,,'>
+1.3	koVnni	QF	<fs af='koVnni,pn,any,pl,3,,0,0'>
+1.4	cotla	NN	<fs af='cotu,n,any,pl,3,,obl,obl'>
+1.5	mAwrame	PSP	<fs af='mAwrame,avy,,,,,,'>
+1.6	veyAli	VM	<fs af='veVyyi,v,any,any,any,,Ali,Ali'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

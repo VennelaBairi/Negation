@@ -1,0 +1,12 @@
+<Sentence id="6972">
+1.1	sUcanalu	NN	<fs af='sUcana,n,any,pl,3,,0,0'>
+1.2	_	SYM	<fs af='<'>
+1.3	jAgrawwalu	NN	<fs af='jAgrawwa,n,any,pl,3,,0,0'>
+1.4	:	SYM	<fs af=':,punc,,,,,,'>
+1.5	eVruvulawo	NN	<fs af='eVruvu,n,any,pl,3,,wo,wo'>
+1.6	pAtu	NN	<fs af='pAtu,n,any,sg,3,,0,0'>
+1.7	sasyarakRaNa	NN	<fs af='sasyarakRaNa,n,any,sg,3,,0,0'>
+1.8	gulYikalu	NN	<fs af='gulYika,n,any,pl,3,,0,0'>
+1.9	vAdakUdaxu	VM	<fs af='vAdu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

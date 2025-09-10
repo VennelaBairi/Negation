@@ -1,0 +1,6 @@
+<Sentence id="8186">
+1.1	aMwa	QF	<fs af='aMwa,adj,any,any,any,,0_adj,0_adj'>
+1.2	ArogyakaraMgA	RB	<fs af='ArogyakaraM,n,any,sg,3,,gA,gA'>
+1.3	uMtAyi	VM	<fs af='uMdu,v,n,pl,3,,wA,wA'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

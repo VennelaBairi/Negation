@@ -1,0 +1,5 @@
+<Sentence id="3450">
+1.1	rAjuku	NN	<fs af='rAju,n,any,sg,3,,ki,ki'>
+1.2	xiguluvesiMxi	VM	<fs af='xiguluvesiMxi,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,22 @@
+<Sentence id="1860">
+1.1	kalaru	NN	<fs af='kalar,n,any,sg,3,,0,0'>
+1.2	oVkatiyABE	QC	<fs af='oVkatiyABE,unk,,,,,,'>
+1.3	_	SYM	<fs af='<'>
+1.4	_	SYM	<fs af='<'>
+1.5	_	SYM	<fs af='<'>
+1.6	_	SYM	<fs af='<'>
+1.7	_	SYM	<fs af='<'>
+1.8	_	SYM	<fs af='<'>
+1.9	_	SYM	<fs af='<'>
+1.10	_	SYM	<fs af='<'>
+1.11	_	SYM	<fs af='<'>
+1.12	_	SYM	<fs af='<'>
+1.13	_	SYM	<fs af='<'>
+1.14	_	SYM	<fs af='<'>
+1.15	_	SYM	<fs af='<'>
+1.16	_	SYM	<fs af='<'>
+1.17	bassu	NN	<fs af='bassu,n,any,sg,3,,0,0'>
+1.18	ciwwUru	NNP	<fs af='ciwwUru,n,any,sg,3,,0,0'>
+1.19	ceriMxi	VM	<fs af='ceru,v,fn,sg,3,,A,A'>
+1.20	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

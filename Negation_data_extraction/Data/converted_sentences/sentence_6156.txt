@@ -1,0 +1,20 @@
+<Sentence id="6156">
+1.1	AMXrapraxeS	NNP	<fs af='AMXrapraxeS,n,any,sg,3,,0,0'>
+1.2	lo	PSP	<fs af='lo,avy,,,,,,'>
+1.3	xivyamEna	JJ	<fs af='xivyaM,n,any,sg,3,,Ena,Ena'>
+1.4	xevAlayAlu	NN	<fs af='xevAlayaM,n,any,pl,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	manoharamEna	JJ	<fs af='manoharaM,n,any,sg,3,,Ena,Ena'>
+1.7	jalapAwAlu	NN	<fs af='jalapAwaM,n,any,pl,3,,0,0'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	sarassulu	NN	<fs af='sarassu,n,any,pl,3,,0,0'>
+1.10	,	SYM	<fs af=',,punc,,,,,,'>
+1.11	unnawamEna	JJ	<fs af='unnawa,adj,any,any,any,,xEna_na_adj,xEna_na_adj'>
+1.12	parvawAlu	NN	<fs af='parvawaM,n,any,pl,3,,0,0'>
+1.13	,	SYM	<fs af=',,punc,,,,,,'>
+1.14	ASramAlu	NN	<fs af='ASramaM,n,any,pl,3,,0,0'>
+1.15	,	SYM	<fs af=',,punc,,,,,,'>
+1.16	vanyaprANi	NN	<fs af='vanyaprANi,n,any,sg,3,,0,0'>
+1.17	aBayAraNyAlunnAyi	VM	<fs af='aBayAraNyAlunnAyi,unk,,,,,,'>
+1.18	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

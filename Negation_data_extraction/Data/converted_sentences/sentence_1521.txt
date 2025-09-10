@@ -1,0 +1,9 @@
+<Sentence id="1521">
+1.1	ayiwe	CC	<fs af='avvu,v,any,any,any,,we,we'>
+1.2	I	DEM	<fs af='I,avy,,,,,,'>
+1.3	ibbaMxi	NN	<fs af='ibbaMxi,n,any,sg,3,,0,0'>
+1.4	aMwA	QF	<fs af='aMwa,pn,any,pl,3,,0,0_A'>'>
+1.5	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.6	neVlale	NN	<fs af='neVla,n,any,sg,3,,0_le,0_le'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

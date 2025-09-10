@@ -1,0 +1,12 @@
+<Sentence id="452">
+1.1	rojU	NN	<fs af='roju,n,any,sg,3,,0,0_V'>
+1.2	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.3	poVgAku	NN	<fs af='poVgAku,n,any,sg,3,,0,0'>
+1.4	cuttalu	NN	<fs af='cutta,n,any,pl,3,,0,0'>
+1.5	kAvAli	VM	<fs af='avvu,v,any,any,any,,Ali,Ali'>
+1.6	lekapowe	VM	<fs af='gala,v,any,any,any,,akapowe,akapowe'>
+1.7	nAku	PRP	<fs af='nenu,pn,any,sg,1,,ki,ki'>
+1.8	manasu	NN	<fs af='manasu,n,any,sg,3,,0,0'>
+1.9	Urukoxu	VM	<fs af='Urukoxu,unk,,,,,,'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

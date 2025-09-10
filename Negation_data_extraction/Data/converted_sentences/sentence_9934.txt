@@ -1,0 +1,12 @@
+<Sentence id="9934">
+1.1	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.2	kroVvvoVwwi	NN	<fs af='kroVvvoVwwi,n,any,sg,3,,0,0'>
+1.3	veVligiMci	VM	<fs af='veVligiMcu,v,any,any,any,,i,i'>
+1.4	snehiwulni	NN	<fs af='snehiwudu,n,any,pl,3,,ni,ni'>
+1.5	veVMtabeVttukoVni	VM	<fs af='veVMtabeVttukoVnu,v,any,any,any,,i,i'>
+1.6	adugulo	NN	<fs af='adugu,n,any,sg,3,,lo,lo'>
+1.7	aduguveswU	VM	<fs af='aduguveswU,unk,,,,,,'>
+1.8	lopaliki	NST	<fs af='lopala,adv,any,any,any,,ku_adv,ku_adv'>
+1.9	veVlYlAdu	VM	<fs af='veVlYlu,v,m,sg,3,,A,A'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

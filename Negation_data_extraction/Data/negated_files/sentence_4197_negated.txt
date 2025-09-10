@@ -1,0 +1,6 @@
+<Sentence id="4197">
+1.1	rAmu	NNP	<fs af='rAmu,n,any,sg,3,,0,0'>
+1.2	emI	WQ	<fs af='emI,avy,,,,,,'>
+1.3	analexu	VM	<fs af='anu,v,any,any,any,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

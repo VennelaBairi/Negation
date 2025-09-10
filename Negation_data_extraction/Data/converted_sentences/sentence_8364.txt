@@ -1,0 +1,5 @@
+<Sentence id="8364">
+1.1	cUdaxagina	VM	<fs af='cUdaxagina,unk,,,,,,'>
+1.2	prAMwaM	NN	<fs af='prAMwaM,n,any,sg,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

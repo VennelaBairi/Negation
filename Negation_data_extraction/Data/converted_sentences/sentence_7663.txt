@@ -1,0 +1,8 @@
+<Sentence id="7663">
+1.1	vAdiki	NN	<fs af='vAdi,n,any,sg,3,,ki,ki'>
+1.2	A	DEM	<fs af='A,avy,,,,,,'>
+1.3	panaMte	NN	<fs af='pani,n,any,sg,3,,aMte,aMte'>
+1.4	goVppa	JJ	<fs af='goVppa,adj,any,any,any,,0_adj,0_adj'>
+1.5	saraxAgA	RB	<fs af='saraxA,n,any,sg,3,,gA,gA'>
+1.6	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

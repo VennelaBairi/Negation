@@ -1,0 +1,15 @@
+<Sentence id="8519">
+1.1	xInini	PRP	<fs af='ixi,pn,fn,sg,3,,nu,nu'>
+1.2	e	WQ	<fs af='e,avy,,,,,,'>
+1.3	ameVrikA	NNP	<fs af='ameVrikA,n,any,sg,3,,0,0'>
+1.4	xeSasWudo	NN	<fs af='xeSasWudu,n,any,sg,3,,0,0_o'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	e	WQ	<fs af='e,avy,,,,,,'>
+1.7	PreVMci	NNP	<fs af='PreVMci,unk,,,,,,'>
+1.8	xeSasWudo	NN	<fs af='xeSasWudu,n,any,sg,3,,0,0_o'>
+1.9	APrikA	NNP	<fs af='APrikA,n,any,sg,3,,0,0'>
+1.10	adavullono	NN	<fs af='adavi,n,any,pl,3,,lo,lo_o'>
+1.11	eVkkado	WQ	<fs af='eVkkado,avy,,,,,,'>
+1.12	pattukunnAdu	VM	<fs af='pattukunnAdu,unk,,,,,,'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

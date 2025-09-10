@@ -1,0 +1,8 @@
+<Sentence id="4467">
+1.1	UlYloni	NN	<fs af='Uru,n,any,sg,3,,loni,loni'>
+1.2	nagala	NN	<fs af='naga,n,any,pl,3,,obl,obl'>
+1.3	xukANAlannI	NN	<fs af='xukANAlannI,unk,,,,,,'>
+1.4	eVkki	VM	<fs af='eVkku,v,any,any,any,,i,i'>
+1.5	xiguwunnAru	VM	<fs af='xigu,v,any,pl,2,,wunn,wunn'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

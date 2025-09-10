@@ -1,0 +1,7 @@
+<Sentence id="1320">
+1.1	wappanisari	NN	<fs af='wappanisari,n,any,sg,3,,0,0'>
+1.2	ayiwene	VM	<fs af='avvu,v,any,any,any,,we,we_e'>
+1.3	powapAlu	NN	<fs af='powapAlu,unk,,,,,,'>
+1.4	ivvAli	VM	<fs af='ivvu,v,any,any,any,,Ali,Ali'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

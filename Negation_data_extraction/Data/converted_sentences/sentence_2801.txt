@@ -1,0 +1,10 @@
+<Sentence id="2801">
+1.1	bayata	NST	<fs af='bayata,adv,any,any,any,,0_adv,0_adv'>
+1.2	adugu	NN	<fs af='adugu,n,any,sg,3,,0,0'>
+1.3	peVttagAne	VM	<fs af='peVttu,v,any,any,any,,a_gAne,a_gAne'>
+1.4	BayaMwo	NN	<fs af='BayaM,n,any,sg,3,,wo,wo'>
+1.5	kAlYlu	NN	<fs af='kAlu,n,any,pl,3,,0,0'>
+1.6	bigusukoVni	VM	<fs af='bigusukoVni,unk,,,,,,'>
+1.7	poyAyi	VAUX	<fs af='po,v,n,pl,3,,A,A'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

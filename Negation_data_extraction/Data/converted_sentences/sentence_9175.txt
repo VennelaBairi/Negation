@@ -1,0 +1,10 @@
+<Sentence id="9175">
+1.1	kanuka	RP	<fs af='kanuka,avy,,,,,,'>
+1.2	awaniki	PRP	<fs af='awanu,pn,m,sg,3,,ki,ki'>
+1.3	kloroPAraM	NN	<fs af='kloroPAraM,n,any,sg,3,,0,0'>
+1.4	ippiMcatAniki	VM	<fs af='ippiMcataM,n,any,sg,3,,ki,ki'>
+1.5	prayawnaM	NN	<fs af='prayawnaM,n,any,sg,3,,0,0'>
+1.6	ceVyyAli	VM	<fs af='ceVyyi,v,any,any,any,,Ali,Ali'>
+1.7	anukoVnnAru	VM	<fs af='anukoVnnAru,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

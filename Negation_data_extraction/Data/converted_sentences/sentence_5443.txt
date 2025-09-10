@@ -1,0 +1,8 @@
+<Sentence id="5443">
+1.1	gasagasAlalo	NNP	<fs af='gasagasAlalo,unk,,,,,,'>
+1.2	pAlacukkalu	NN	<fs af='pAlacukkalu,unk,,,,,,'>
+1.3	vesi	VM	<fs af='veVyyi,v,any,any,any,,i,i'>
+1.4	meVwwagA	RB	<fs af='meVwwu,v,any,any,any,,a_gA,a_gA'>'>
+1.5	nUrAli	VM	<fs af='nUru,v,any,any,any,,Ali,Ali'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

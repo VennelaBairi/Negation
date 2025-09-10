@@ -1,0 +1,20 @@
+<Sentence id="1382">
+1.1	viwwanAlu	NN	<fs af='viwwanaM,n,any,pl,3,,0,0'>
+1.2	vese	VM	<fs af='veVyyi,v,any,any,any,,e,e'>
+1.3	paxXawi	NN	<fs af='paxXawi,n,any,sg,3,,0,0'>
+1.4	varRAXAraMgA	RB	<fs af='varRAXAraM,n,any,sg,3,,gA,gA'>
+1.5	paMdiMce	VM	<fs af='paMdiMcu,v,any,any,any,,e,e'>
+1.6	paMtagAnu	RB	<fs af='paMtagAnu,unk,,,,,,'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	nItipAruxalawo	NN	<fs af='nItipAruxala,n,any,sg,3,,wo,wo'>
+1.9	paMdiMce	VM	<fs af='paMdiMcu,v,any,any,any,,e,e'>
+1.10	paMtagAnu	RB	<fs af='paMtagAnu,unk,,,,,,'>
+1.11	vesukoVnadAniki	VM	<fs af='vesukoVnadAniki,unk,,,,,,'>
+1.12	hEbrid	NN	<fs af='hEbrid,unk,,,,,,'>
+1.13	leka	CC	<fs af='gala,v,any,any,any,,aka,aka'>
+1.14	48_1	QC	<fs af='48_1,,,,,,,'>
+1.15	lAMti	JJ	<fs af='lAMti,avy,,,,,,'>
+1.16	rakAlanu	NN	<fs af='rakaM,n,any,pl,3,,ni,ni'>
+1.17	vesukovaccu	VM	<fs af='vesukovaccu,unk,,,,,,'>
+1.18	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="329">
+1.1	Ewe	CC	<fs af='avvu,v,any,any,any,,we,we'>
+1.2	kadupuwo	NN	<fs af='kadupu,n,any,sg,3,,wo,wo'>
+1.3	unnavAlYlakivi	VM	<fs af='unnavAlYlakivi,unk,,,,,,'>
+1.4	sokiwe	VM	<fs af='soku,v,any,any,any,,we,we'>
+1.5	pramAxaM	NN	<fs af='pramAxaM,n,any,sg,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="1288">
+1.1	kAnpu	NN	<fs af='kAnpu,n,any,sg,3,,0,0'>
+1.2	ayina	VM	<fs af='avvu,v,any,any,any,,ani,ani'>
+1.3	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.4	walliki	NN	<fs af='walli,n,any,sg,3,,ki,ki'>
+1.5	pAlu	NN	<fs af='paM,n,any,pl,3,,0,0'>
+1.6	uMdavu	VM	<fs af='uMdu,v,any,sg,2,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,17 @@
+<Sentence id="362">
+1.1	ArogyaM	NN	<fs af='ArogyaM,n,any,sg,3,,0,0'>
+1.2	guriMci	PSP	<fs af='guriMci,avy,,,,,,'>
+1.3	weVlusukovAli	VM	<fs af='weVlusukovAli,unk,,,,,,'>
+1.4	kAvAlanukunnappudu	VM	<fs af='kAvAlanukunnappudu,unk,,,,,,'>
+1.5	mAwrame	PSP	<fs af='mAwrame,avy,,,,,,'>
+1.6	walli	NN	<fs af='walli,n,any,sg,3,,0,0'>
+1.7	eVlA	WQ	<fs af='eVlA,avy,,,,,,'>
+1.8	kAvacco	VM	<fs af='kAvaccu,v,any,any,any,,i,i_o'>
+1.9	weVlusukovAli	VM	<fs af='weVlusukovAli,unk,,,,,,'>
+1.10	walli	NN	<fs af='walli,n,any,sg,3,,0,0'>
+1.11	biddalni	NN	<fs af='bidda,n,any,pl,3,,ni,ni'>
+1.12	eVlA	WQ	<fs af='eVlA,avy,,,,,,'>
+1.13	peVMcAlo	VM	<fs af='peVMcu,v,any,any,any,,Ali,Ali_o'>
+1.14	weVlusukovAli	VM	<fs af='weVlusukovAli,unk,,,,,,'>
+1.15	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

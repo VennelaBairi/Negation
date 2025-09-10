@@ -1,0 +1,12 @@
+<Sentence id="6211">
+1.1	pariSramalu	NN	<fs af='pariSrama,n,any,pl,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	janapanAra	NN	<fs af='janapanAra,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	peparu	NN	<fs af='pepar,n,any,sg,3,,0,0'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	cakkeVra	NN	<fs af='cakkeVra,n,any,sg,3,,0,0'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	jIdipappu	NN	<fs af='jIdipappu,n,any,sg,3,,0,0'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

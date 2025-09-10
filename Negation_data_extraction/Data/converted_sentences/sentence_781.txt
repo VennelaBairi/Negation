@@ -1,0 +1,14 @@
+<Sentence id="781">
+1.1	eVkarAlo	NN	<fs af='eVkarA,n,any,sg,3,,lo,lo'>
+1.2	xIni	PRP	<fs af='ixi,pn,fn,sg,3,,obl,obl'>
+1.3	sAguku	NN	<fs af='sAgu,n,any,sg,3,,ki,ki'>
+1.4	saMvawsarAniki	NN	<fs af='saMvawsaraM,n,any,sg,3,,ki,ki'>
+1.5	5	QC	<fs af='5,num,,,,,,'>
+1.6	vela	QC	<fs af='veVyyi,n,any,pl,3,,obl,obl'>
+1.7	nuMdi	PSP	<fs af='nuMdi,avy,,,,,,'>
+1.8	6	QC	<fs af='6,num,,,,,,'>
+1.9	vela	QC	<fs af='veVyyi,n,any,pl,3,,obl,obl'>
+1.10	rUpAyalu	NN	<fs af='rUpAya,n,any,pl,3,,0,0'>
+1.11	kAvAli	VM	<fs af='avvu,v,any,any,any,,Ali,Ali'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

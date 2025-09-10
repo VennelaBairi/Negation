@@ -1,0 +1,10 @@
+<Sentence id="6225">
+1.1	I	DEM	<fs af='I,avy,,,,,,'>
+1.2	xevAlayaMlo	NN	<fs af='xevAlayaM,n,any,sg,3,,lo,lo'>
+1.3	reVMdu	QC	<fs af='reVMdu,n,any,sg,3,,0,0'>
+1.4	XvajaswaMBAlu	NN	<fs af='XvajaswaMBaM,n,any,pl,3,,0,0'>
+1.5	kaligi	VM	<fs af='kalugu,v,any,any,any,,i,i'>
+1.6	uMdataM	VM	<fs af='uMdu,v,any,any,any,,adaM,adaM'>
+1.7	prawyekawa	NN	<fs af='prawyekawa,n,any,sg,3,,0,0'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

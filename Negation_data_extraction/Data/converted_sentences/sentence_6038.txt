@@ -1,0 +1,8 @@
+<Sentence id="6038">
+1.1	viMXyaku	NNP	<fs af='viMXya,n,any,sg,3,,ki,ki'>
+1.2	uwwarAna	NN	<fs af='uwwaraM,n,any,sg,3,,na,na'>
+1.3	himAlayAla	NNP	<fs af='himAlayaM,n,any,pl,3,,obl,obl'>
+1.4	maXya	NST	<fs af='maXya,n,any,sg,3,,0,0'>
+1.5	prAMwaM	NN	<fs af='prAMwaM,n,any,sg,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

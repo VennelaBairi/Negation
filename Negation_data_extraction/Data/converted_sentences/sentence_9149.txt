@@ -1,0 +1,10 @@
+<Sentence id="9149">
+1.1	asalu	NN	<fs af='asalu,n,any,sg,3,,0,0'>
+1.2	Ayana	PRP	<fs af='Ayana,pn,m,sg,3,,0,0'>
+1.3	jFAnaM	NN	<fs af='jFAnaM,n,any,sg,3,,0,0'>
+1.4	manuRya	NN	<fs af='manuRya,n,any,sg,3,,0,0'>
+1.5	jFAnAniki	NN	<fs af='jFAnaM,n,any,sg,3,,ki,ki'>
+1.6	awIwaMgA	RB	<fs af='awIwaM,n,any,sg,3,,gA,gA'>
+1.7	kanipiswoMxi	VM	<fs af='kanipiMcu,v,fn,sg,3,,wunn,wunn'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

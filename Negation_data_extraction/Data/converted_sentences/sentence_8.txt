@@ -1,0 +1,6 @@
+<Sentence id="8">
+1.1	ayinA	CC	<fs af='avvu,v,any,any,any,,inA,inA'>
+1.2	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.3	puttAnu	VM	<fs af='puttu,v,any,sg,1,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

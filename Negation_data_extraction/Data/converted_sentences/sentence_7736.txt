@@ -1,0 +1,8 @@
+<Sentence id="7736">
+1.1	gUtiloni	NN	<fs af='gUdu,n,any,sg,3,,loni,loni'>
+1.2	goriMka	NN	<fs af='goriMka,n,any,sg,3,,0,0'>
+1.3	pillalu	NN	<fs af='pilla,n,any,pl,3,,0,0'>
+1.4	aravadaM	VM	<fs af='aruvu,v,any,any,any,,adaM,adaM'>
+1.5	moVxalupeVttAyi	VM	<fs af='moVxalupeVttu,v,n,pl,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

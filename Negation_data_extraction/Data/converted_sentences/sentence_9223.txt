@@ -1,0 +1,9 @@
+<Sentence id="9223">
+1.1	ixi	PRP	<fs af='ixi,pn,fn,sg,3,,0,0'>
+1.2	aXikArula	NN	<fs af='aXikAri,n,any,pl,3,,yoVkka,yoVkka'>
+1.3	anumawiwo	NN	<fs af='anumawi,n,any,sg,3,,wo,wo'>
+1.4	jaruguwunna	VM	<fs af='jarugu,v,any,any,any,,wunna,wunna'>
+1.5	pani	NN	<fs af='pani,n,any,sg,3,,0,0'>
+1.6	ani	UT	<fs af='ani,avy,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

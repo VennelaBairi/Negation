@@ -1,0 +1,9 @@
+<Sentence id="4887">
+1.1	aMxuvalla	PRP	<fs af='aMxuvalla,avy,,,,,,'>
+1.2	vAti	PRP	<fs af='axi,pn,fn,pl,3,,obl,obl'>
+1.3	maXya	NST	<fs af='maXya,n,any,sg,3,,0,0'>
+1.4	potI	NN	<fs af='poti,n,any,sg,3,,0,0_V'>
+1.5	aMwagA	RB	<fs af='aMwa,adj,any,any,any,,gA_adj,gA_adj'>'>
+1.6	uMdaxu	VM	<fs af='uMdu,v,fn,sg,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

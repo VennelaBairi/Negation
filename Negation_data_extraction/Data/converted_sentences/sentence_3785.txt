@@ -1,0 +1,7 @@
+<Sentence id="3785">
+1.1	polIsusteRanlo	NN	<fs af='polIsusteRan,n,any,sg,3,,lo,lo'>
+1.2	kesu	NN	<fs af='kesu,n,any,sg,3,,0,0'>
+1.3	namoVxu	NN	<fs af='namoVxu,unk,,,,,,'>
+1.4	ceSAru	VM	<fs af='ceVyyi,v,any,pl,2,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

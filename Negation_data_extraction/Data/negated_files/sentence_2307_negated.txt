@@ -1,0 +1,11 @@
+<Sentence id="2307">
+1.1	lotA	NN	<fs af='lotu,n,any,sg,3,,0,0_A'>
+1.2	teVMkAya	NN	<fs af='teVMkAya,n,any,sg,3,,0,0'>
+1.3	nItiki	NN	<fs af='nIru,n,any,sg,3,,ki,ki'>
+1.4	mUdu	QC	<fs af='mUdu,n,any,sg,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	nAlugu	QC	<fs af='nAlugu,n,any,sg,3,,0,0'>
+1.7	rUpAyalu	NN	<fs af='rUpAya,n,any,pl,3,,0,0'>
+1.8	peVdawAM	VM	<fs af='peVttu,v,any,pl,1,,a,a'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="6024">
+1.1	gAli	NN	<fs af='gAli,n,any,sg,3,,0,0'>
+1.2	vIcinA	VM	<fs af='vIcu,v,any,any,any,,inA,inA'>
+1.3	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.4	kaxaladaM	VM	<fs af='kaxaladaM,unk,,,,,,'>
+1.5	lexu	VAUX	<fs af='gala,v,fn,sg,3,,a,a'>'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

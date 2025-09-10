@@ -1,0 +1,8 @@
+<Sentence id="2587">
+1.1	kiraN	NNP	<fs af='kiraN,n,any,sg,3,,0,0'>
+1.2	rakaM	NN	<fs af='rakaM,n,any,sg,3,,0,0'>
+1.3	anni	QF	<fs af='anni,pn,any,pl,3,,0,0'>
+1.4	vyAXulanu	NN	<fs af='vyAXi,n,any,pl,3,,ni,ni'>
+1.5	wattukogaluguwuMxi	VM	<fs af='wattukogaluguwuMxi,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

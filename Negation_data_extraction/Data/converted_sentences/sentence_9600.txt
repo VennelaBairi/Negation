@@ -1,0 +1,12 @@
+<Sentence id="9600">
+1.1	mupPE	QC	<fs af='mupPE,unk,,,,,,'>
+1.2	oVkatava	QO	<fs af='oVkati,num,any,any,any,,ava,ava'>
+1.3	rojuna	NN	<fs af='roju,n,any,sg,3,,na,na'>
+1.4	A	DEM	<fs af='A,avy,,,,,,'>
+1.5	lArdu	NN	<fs af='lArd,n,any,sg,3,,0,0'>
+1.6	A	DEM	<fs af='A,avy,,,,,,'>
+1.7	gaxi	NN	<fs af='gaxi,n,any,sg,3,,0,0'>
+1.8	walupu	NN	<fs af='walupu,n,any,sg,3,,0,0'>
+1.9	wattAdu	VM	<fs af='wattu,v,m,sg,3,,A,A'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

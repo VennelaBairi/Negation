@@ -1,0 +1,15 @@
+<Sentence id="6961">
+1.1	*	SYM	<fs af='*,punc,,,,,,'>
+1.2	pErunu	NN	<fs af='pEru,n,any,sg,3,,ni,ni'>
+1.3	batti	PSP	<fs af='batti,unk,,,,,,'>
+1.4	nawrajani	NNP	<fs af='nawrajani,n,any,sg,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	BAsvaraM	NNP	<fs af='BAsvaraM,n,any,sg,3,,0,0'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	poVtAR	NNP	<fs af='poVtAR,n,any,sg,3,,0,0'>
+1.9	eVruvulu	NN	<fs af='eVruvu,n,any,pl,3,,0,0'>
+1.10	sUciMcina	VM	<fs af='sUciMcu,v,any,any,any,,ina,ina'>
+1.11	mowAxulo	NN	<fs af='mowAxu,n,any,sg,3,,lo,lo'>
+1.12	vAdAli	VM	<fs af='vAdu,v,any,any,any,,Ali,Ali'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

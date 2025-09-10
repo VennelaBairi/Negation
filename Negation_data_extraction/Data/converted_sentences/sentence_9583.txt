@@ -1,0 +1,5 @@
+<Sentence id="9583">
+1.1	vAtiwo	PRP	<fs af='axi,pn,fn,pl,3,,wo,wo'>
+1.2	eVguruwAdu	VM	<fs af='eVguruwAdu,unk,,,,,,'>
+1.3	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

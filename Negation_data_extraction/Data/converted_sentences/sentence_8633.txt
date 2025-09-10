@@ -1,0 +1,12 @@
+<Sentence id="8633">
+1.1	iMwalo	NST	<fs af='iMwa,n,any,sg,3,,lo,lo'>
+1.2	akkada	NST	<fs af='akkada,adv,any,any,any,,0_adv,0_adv'>
+1.3	unna	VM	<fs af='uMdu,v,any,any,any,,ina,ina'>
+1.4	aXikArulu	NN	<fs af='aXikAri,n,any,pl,3,,0,0'>
+1.5	AhAraM	NN	<fs af='AhAraM,n,any,sg,3,,0,0'>
+1.6	weVcci	VM	<fs af='we,v,any,any,any,,i,i'>
+1.7	jaMwuvuki	NN	<fs af='jaMwuvu,n,any,sg,3,,ki,ki'>
+1.8	xaggaragA	RB	<fs af='xaggaragA,avy,,,,,,'>
+1.9	woSAru	VM	<fs af='woVyyi,v,any,pl,2,,A,A'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

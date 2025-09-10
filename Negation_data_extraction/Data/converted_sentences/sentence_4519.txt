@@ -1,0 +1,6 @@
+<Sentence id="4519">
+1.1	pani	NN	<fs af='pani,n,any,sg,3,,0,0'>
+1.2	maniRini	NN	<fs af='maniRini,unk,,,,,,'>
+1.3	wIsiveSAru	VM	<fs af='wIsiveVyyi,v,any,pl,2,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

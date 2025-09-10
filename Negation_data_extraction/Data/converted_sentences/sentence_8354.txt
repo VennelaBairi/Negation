@@ -1,0 +1,6 @@
+<Sentence id="8354">
+1.1	ajaMwA	NNP	<fs af='ajaMwA,n,any,sg,3,,0,0'>
+1.2	guhalawo	NN	<fs af='guha,n,any,pl,3,,wo,wo'>
+1.3	samAnamEnaxi	NN	<fs af='samAnamEnaxi,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

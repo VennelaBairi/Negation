@@ -1,0 +1,9 @@
+<Sentence id="9889">
+1.1	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.2	mIremEnA	PRP	<fs af='mIremEnA,unk,,,,,,'>
+1.3	anukoVMtAremo	VM	<fs af='anukoVMtAremo,unk,,,,,,'>
+1.4	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.5	ani	UT	<fs af='ani,avy,,,,,,'>
+1.6	nasigAdu	VM	<fs af='nasigAdu,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

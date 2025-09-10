@@ -1,0 +1,8 @@
+<Sentence id="4444">
+1.1	AmeV	PRP	<fs af='AmeV,pn,f,sg,3,,0,0'>
+1.2	eVppudU	WQ	<fs af='eVppudU,avy,,,,,,'>
+1.3	aMwagA	RB	<fs af='aMwa,adj,any,any,any,,gA_adj,gA_adj'>'>
+1.4	belapadi	VM	<fs af='belapadi,unk,,,,,,'>
+1.5	polexu	VAUX	<fs af='po,v,any,any,any,,a_lexu,a_lexu'>'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

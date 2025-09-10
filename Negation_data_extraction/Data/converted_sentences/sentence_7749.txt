@@ -1,0 +1,6 @@
+<Sentence id="7749">
+1.1	pittala	NN	<fs af='pitta,n,any,pl,3,,obl,obl'>
+1.2	IkalEwe	NN	<fs af='IkalEwe,unk,,,,,,'>
+1.3	saresari	RP	<fs af='saresari,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

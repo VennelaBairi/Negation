@@ -1,0 +1,9 @@
+<Sentence id="5500">
+1.1	rANiki	NNP	<fs af='rANi,n,any,sg,3,,ki,ki'>
+1.2	poVyyi	VM	<fs af='po,v,any,any,any,,i,i'>
+1.3	muMxu	NST	<fs af='muMxu,adv,any,any,any,,0_adv,0_adv'>
+1.4	kUcovadaM	VM	<fs af='kUcovadaM,unk,,,,,,'>
+1.5	kaRtaMgA	RB	<fs af='kaRtaM,n,any,sg,3,,gA,gA'>
+1.6	uMdexi	VM	<fs af='uMdu,v,any,any,any,,e_axi,e_axi'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

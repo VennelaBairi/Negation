@@ -1,0 +1,8 @@
+<Sentence id="36">
+1.1	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.2	vAdini	PRP	<fs af='vAdu,pn,m,sg,3,,nu,nu'>
+1.3	eVwwukovAli	VM	<fs af='eVwwukovAli,unk,,,,,,'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	AdiMcAli	VM	<fs af='AdiMcu,v,any,any,any,,Ali,Ali'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

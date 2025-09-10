@@ -1,0 +1,5 @@
+<Sentence id="2782">
+1.1	wIsi	VM	<fs af='wiyyi,v,any,any,any,,i,i'>
+1.2	caxivAdu	VM	<fs af='caxivAdu,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

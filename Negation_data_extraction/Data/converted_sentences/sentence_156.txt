@@ -1,0 +1,6 @@
+<Sentence id="156">
+1.1	UlYlo	NN	<fs af='Uru,n,any,sg,3,,lo,lo'>
+1.2	nAtakAlu	NN	<fs af='nAtakaM,n,any,pl,3,,0,0'>
+1.3	veSAru	VM	<fs af='veVyyi,v,any,pl,2,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

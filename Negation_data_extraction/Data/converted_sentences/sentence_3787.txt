@@ -1,0 +1,19 @@
+<Sentence id="3787">
+1.1	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.2	polIsu	NN	<fs af='polIs,n,any,sg,3,,0,0'>
+1.3	bEjU	NNP	<fs af='bEjU,unk,,,,,,'>
+1.4	mAmayyani	NN	<fs af='mAmayya,n,any,sg,3,,ni,ni'>
+1.5	widuwU	VM	<fs af='wittu,v,any,any,any,,wU,wU'>
+1.6	_	SYM	<fs af='<'>
+1.7	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.8	musali	JJ	<fs af='musali,adj,any,any,any,,0_adj,0_adj'>
+1.9	veVXavA	NN	<fs af='veVXava,n,any,sg,3,,0,0_A'>
+1.10	!	SYM	<fs af='!,punc,,,,,,'>
+1.11	IsAri	NN	<fs af='IsAri,avy,,,,,,'>
+1.12	nuvvu	PRP	<fs af='nIvu,pn,any,sg,2,,0,0'>
+1.13	5	QC	<fs af='5,num,,,,,,'>
+1.14	saMvawsarAla	NN	<fs af='saMvawsaraM,n,any,pl,3,,obl,obl'>
+1.15	jEluSikRa	NN	<fs af='jEluSikRa,unk,,,,,,'>
+1.16	anuBaviswAvannAdu	VM	<fs af='anuBaviswAvannAdu,unk,,,,,,'>
+1.17	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

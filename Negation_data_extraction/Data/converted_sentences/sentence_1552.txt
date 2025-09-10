@@ -1,0 +1,9 @@
+<Sentence id="1552">
+1.1	lUpu	NN	<fs af='lUpu,unk,,,,,,'>
+1.2	saripadakapowe	VM	<fs af='saripadu,v,any,any,any,,akapowe,akapowe'>
+1.3	mAlA_di	NNP	<fs af='mAlA_di,,,,,,,'>
+1.4	mAwralu	NN	<fs af='mAwra,n,any,pl,3,,0,0'>
+1.5	vAdiwe	VM	<fs af='vAdu,v,any,any,any,,we,we'>
+1.6	sari	RP	<fs af='sari,avy,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

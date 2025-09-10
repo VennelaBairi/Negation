@@ -1,0 +1,6 @@
+<Sentence id="8167">
+1.1	xAnipE	PRP	<fs af='axi,pn,fn,sg,3,,pE,pE'>
+1.2	tiMcar_Edin	NN	<fs af='tiMcar_Edin,,,,,,,'>
+1.3	rAyAli	VM	<fs af='rAyi,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,10 @@
+<Sentence id="8459">
+1.1	vAdarevu	NNP	<fs af='vAdarevu,n,any,sg,3,,0,0'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	samuxrawIraM	NN	<fs af='samuxrawIraM,n,any,sg,3,,0,0'>
+1.4	vihAra	NN	<fs af='vihAraM,n,any,sg,3,,obl,obl'>
+1.5	yAwralaku	NN	<fs af='yAwra,n,any,pl,3,,ki,ki'>
+1.6	anuvaEna	JJ	<fs af='anuvaEna,unk,,,,,,'>
+1.7	sWalaM	NN	<fs af='sWalaM,n,any,sg,3,,0,0'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

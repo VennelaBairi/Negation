@@ -1,0 +1,8 @@
+<Sentence id="1733">
+1.1	A	DEM	<fs af='A,avy,,,,,,'>
+1.2	cIralu	NN	<fs af='cIra,n,any,pl,3,,0,0'>
+1.3	bAgunnAyani	VM	<fs af='bAguMdu,v,n,pl,3,,A_ani,A_ani'>
+1.4	veVMkatasAmiki	NNP	<fs af='veVMkatasAmiki,unk,,,,,,'>
+1.5	anipiMciMxi	VM	<fs af='anipiMcu,v,fn,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

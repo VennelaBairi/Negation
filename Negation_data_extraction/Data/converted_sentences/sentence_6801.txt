@@ -1,0 +1,8 @@
+<Sentence id="6801">
+1.1	ArogyaMgA	RB	<fs af='ArogyaM,n,any,sg,3,,gA,gA'>
+1.2	uMdAlaMte	VM	<fs af='uMdu,v,any,any,any,,Ali_aMte,Ali_aMte'>
+1.3	AhAraMlo	NN	<fs af='AhAraM,n,any,sg,3,,lo,lo'>
+1.4	vitaminlu	NN	<fs af='vitamin,n,any,pl,3,,0,0'>
+1.5	uMdAli	VM	<fs af='uMdu,v,any,any,any,,Ali,Ali'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

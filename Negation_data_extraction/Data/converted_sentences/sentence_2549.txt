@@ -1,0 +1,14 @@
+<Sentence id="2549">
+1.1	vItilo	PRP	<fs af='ixi,pn,fn,pl,3,,lo,lo'>
+1.2	koVnni	QF	<fs af='koVnni,pn,any,pl,3,,0,0'>
+1.3	rakAlu	NN	<fs af='rakaM,n,any,pl,3,,0,0'>
+1.4	nAra	NN	<fs af='nAra,n,any,sg,3,,0,0'>
+1.5	koVraku	PSP	<fs af='koVra,n,any,sg,3,,ki,ki'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	marikoVnni	QF	<fs af='marikoVnni,avy,,,,,,'>
+1.8	rakAlu	NN	<fs af='rakaM,n,any,pl,3,,0,0'>
+1.9	viwwanaM	NN	<fs af='viwwanaM,n,any,sg,3,,0,0'>
+1.10	koVraku	PSP	<fs af='koVra,n,any,sg,3,,ki,ki'>
+1.11	upayogapaduwunnAyi	VM	<fs af='upayogapadu,v,n,pl,3,,wunn,wunn'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

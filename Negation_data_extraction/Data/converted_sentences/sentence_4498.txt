@@ -1,0 +1,6 @@
+<Sentence id="4498">
+1.1	anexi	UT	<fs af='anu,v,any,any,any,,e_axi,e_axi'>
+1.2	awani	PRP	<fs af='awanu,pn,m,sg,3,,obl,obl'>
+1.3	paMwaM	NN	<fs af='paMwaM,n,any,sg,3,,0,0'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

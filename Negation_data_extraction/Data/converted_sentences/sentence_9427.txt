@@ -1,0 +1,20 @@
+<Sentence id="9427">
+1.1	mIru	PRP	<fs af='mIru,pn,any,pl,2,,0,0'>
+1.2	memu	PRP	<fs af='memu,pn,any,pl,1,,0,0'>
+1.3	ceVppina	VM	<fs af='ceVppu,v,any,any,any,,ina,ina'>
+1.4	prakAraM	NN	<fs af='prakAraM,n,any,sg,3,,0,0'>
+1.5	vinakapowe	VM	<fs af='vinu,v,any,any,any,,akapowe,akapowe'>
+1.6	I	DEM	<fs af='I,avy,,,,,,'>
+1.7	wupAkulawo	NN	<fs af='wupAki,n,any,pl,3,,wo,wo'>
+1.8	mimmalni	PRP	<fs af='mIru,pn,any,pl,2,,ni,ni'>
+1.9	bAXiMci	VM	<fs af='bAXiMcu,v,any,any,any,,i,i'>
+1.10	mIku	PRP	<fs af='mIru,pn,any,pl,2,,ki,ki'>
+1.11	smqwi	NN	<fs af='smqwi,n,any,sg,3,,0,0'>
+1.12	poyina	NN	<fs af='poyina,n,any,sg,3,,0,0'>
+1.13	waruvAwa	PSP	<fs af='waruvAwa,avy,,,,,,'>
+1.14	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.15	viRayapariSoXana	NN	<fs af='viRayapariSoXana,unk,,,,,,'>
+1.16	cesukovalasi	VM	<fs af='cesukovalasi,unk,,,,,,'>
+1.17	vuMtuMxi	VAUX	<fs af='vuMdu,v,fn,sg,3,,wA,wA'>'>
+1.18	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

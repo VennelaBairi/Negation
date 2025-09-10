@@ -1,0 +1,6 @@
+<Sentence id="1081">
+1.1	kodini	NN	<fs af='kodi,n,any,sg,3,,ni,ni'>
+1.2	eVvarayinA	WQ	<fs af='eVvarayinA,unk,,,,,,'>
+1.3	koVMtAru	VM	<fs af='koVnu,v,any,pl,2,,a,a'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

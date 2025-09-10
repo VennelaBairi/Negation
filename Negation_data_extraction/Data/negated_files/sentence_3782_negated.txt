@@ -1,0 +1,8 @@
+<Sentence id="3782">
+1.1	bAD	NNP	<fs af='bAD,unk,,,,,,'>
+1.2	grAmAniki	NN	<fs af='grAmaM,n,any,sg,3,,ki,ki'>
+1.3	ceVMxina	VM	<fs af='ceVMxu,v,any,any,any,,ani,ani'>
+1.4	axe	PRP	<fs af='axi,pn,fn,sg,3,,0,0_e'>
+1.5	jElu	NN	<fs af='jElu,n,any,sg,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

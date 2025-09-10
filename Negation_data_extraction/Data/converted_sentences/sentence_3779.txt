@@ -1,0 +1,9 @@
+<Sentence id="3779">
+1.1	xAniwo	PRP	<fs af='axi,pn,fn,sg,3,,wo,wo'>
+1.2	nijamemito	NN	<fs af='nijamemito,unk,,,,,,'>
+1.3	vAriki	PRP	<fs af='vAru,pn,mf,pl,3,,ki,ki'>
+1.4	pUrwigA	RB	<fs af='pUrwi,n,any,sg,3,,gA,gA'>
+1.5	weVlisi	VM	<fs af='weVliyu,v,any,any,any,,i,i'>
+1.6	poyiMxi	VAUX	<fs af='po,v,fn,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,19 @@
+<Sentence id="1881">
+1.1	caxuvukoVMte	VM	<fs af='caxuvukoVMte,unk,,,,,,'>
+1.2	mosAlu	NN	<fs af='mosaM,n,any,pl,3,,0,0'>
+1.3	eVxiriMcavaccani	VM	<fs af='eVxiriMcavaccani,unk,,,,,,'>
+1.4	aMtAre	VM	<fs af='anu,v,any,pl,2,,wA,wA_e'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	eVnno	QF	<fs af='eVnno,avy,,,,,,'>
+1.7	BARalu	NN	<fs af='BARa,n,any,pl,3,,0,0'>
+1.8	nercukoVnnavAru	VM	<fs af='nercukoVnnavAru,unk,,,,,,'>
+1.9	eVMwo	INTF	<fs af='eVMwa,pn,any,pl,3,,0,0_o'>
+1.10	bAgA	RB	<fs af='bAgA,avy,,,,,,'>
+1.11	caxuvukoVnnavAru	VM	<fs af='caxuvukoVnnavAru,unk,,,,,,'>
+1.12	,	SYM	<fs af=',,punc,,,,,,'>
+1.13	eVMxuku	WQ	<fs af='eVMxuku,avy,,,,,,'>
+1.14	ilA	RB	<fs af='ilA,avy,,,,,,'>'>
+1.15	mosapoyAru	VM	<fs af='mosapo,v,any,pl,2,,A,A'>
+1.16	anukoVnnAnu	VM	<fs af='anukoVnnAnu,unk,,,,,,'>
+1.17	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

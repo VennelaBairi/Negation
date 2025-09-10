@@ -1,0 +1,5 @@
+<Sentence id="3637">
+1.1	iMkA	INTF	<fs af='iMkA,avy,,,,,,'>
+1.2	ceVyyanA	VM	<fs af='ceVyyi,v,any,sg,1,,a,a_A'>
+1.3	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

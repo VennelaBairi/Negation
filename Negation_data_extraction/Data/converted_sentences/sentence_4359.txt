@@ -1,0 +1,11 @@
+<Sentence id="4359">
+1.1	ceVvixixXulu	NN	<fs af='ceVvixixXulu,unk,,,,,,'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	mukku	NN	<fs af='mukku,n,any,sg,3,,0,0'>
+1.4	pudakalu	NN	<fs af='pudaka,n,any,pl,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	meVdagoVlusulu	NN	<fs af='meVdagoVlusulu,unk,,,,,,'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	gAjulu	NN	<fs af='gAju,n,any,pl,3,,0,0'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

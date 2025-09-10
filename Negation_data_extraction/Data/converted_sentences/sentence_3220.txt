@@ -1,0 +1,11 @@
+<Sentence id="3220">
+1.1	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.2	aMwA	QF	<fs af='aMwa,pn,any,pl,3,,0,0_A'>'>
+1.3	kaliyuga	NN	<fs af='kaliyugaM,n,any,sg,3,,obl,obl'>
+1.4	mahima	NN	<fs af='mahima,n,any,sg,3,,0,0'>
+1.5	SYM	<fs af=',punc,,,,,,'>	<fs af='",punc,,,,,,'>	
+1.6	subbayyagAru	NNP	<fs af='subbayya,n,any,sg,3,,gAru,gAru'>
+1.7	bAXagA	RB	<fs af='bAXa,n,any,sg,3,,gA,gA'>
+1.8	annAru	VM	<fs af='anu,v,any,pl,2,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,4 @@
+<Sentence id="5510">
+1.1	visukkunexi	VM	<fs af='visukkunexi,unk,,,,,,'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

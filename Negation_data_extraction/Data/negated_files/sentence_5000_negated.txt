@@ -1,0 +1,7 @@
+<Sentence id="5000">
+1.1	vAtini	PRP	<fs af='axi,pn,fn,pl,3,,ni,ni'>
+1.2	koVnavalasina	VM	<fs af='koVnavalayu,v,any,any,any,,ani,ani'>
+1.3	pani	NN	<fs af='pani,n,any,sg,3,,0,0'>
+1.4	lexu	VM	<fs af='gala,v,fn,sg,3,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

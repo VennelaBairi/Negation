@@ -1,0 +1,9 @@
+<Sentence id="4258">
+1.1	vAlYlawo	PRP	<fs af='vAlYlu,pn,mf,pl,3,,wo,wo'>
+1.2	kalasi	VM	<fs af='kalasi,unk,,,,,,'>
+1.3	viMxulu	NN	<fs af='viMxu,n,any,pl,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	vinoxAlu	NN	<fs af='vinoxaM,n,any,pl,3,,0,0'>
+1.6	cesukovAli	VM	<fs af='cesukovAli,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

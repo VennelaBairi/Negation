@@ -1,0 +1,5 @@
+<Sentence id="949">
+1.1	maniRi	NN	<fs af='maniRi,unk,,,,,,'>
+1.2	poVdagari	VM	<fs af='poVdagari,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

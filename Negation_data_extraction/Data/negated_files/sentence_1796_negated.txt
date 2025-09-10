@@ -1,0 +1,25 @@
+<Sentence id="1796">
+1.1	(	SYM	<fs af='(,punc,,,,,,'>
+1.2	wirupawi	NNP	<fs af='wirupawi,n,any,sg,3,,0,0'>
+1.3	bastAMdulo	NN	<fs af='bastAMd,n,any,sg,3,,lo,lo'>
+1.4	ixi	PRP	<fs af='ixi,pn,fn,sg,3,,0,0'>
+1.5	nijaMgA	RB	<fs af='nijaM,n,any,sg,3,,gA,gA'>
+1.6	jarigina	VM	<fs af='jarugu,v,any,any,any,,ani,ani'>
+1.7	mosaM	NN	<fs af='mosaM,n,any,sg,3,,0,0'>
+1.8	)	SYM	<fs af='),punc,,,,,,'>
+1.9	velaMveVrri	NN	<fs af='velaMveVrri,unk,,,,,,'>
+1.10	_	SYM	<fs af='<'>
+1.11	_	SYM	<fs af='<'>
+1.12	_	SYM	<fs af='<'>
+1.13	_	SYM	<fs af='<'>
+1.14	_	SYM	<fs af='<'>
+1.15	_	SYM	<fs af='<'>
+1.16	_	SYM	<fs af='<'>
+1.17	_	SYM	<fs af='<'>
+1.18	_	SYM	<fs af='<'>
+1.19	vANi	NNP	<fs af='vANi,n,any,sg,3,,0,0'>
+1.20	ane	UT	<fs af='ane,avy,,,,,,'>
+1.21	ammAyixi	NN	<fs af='ammAyi,n,any,sg,3,,xi,xi'>
+1.22	vijayavAda	NNP	<fs af='vijayavAda,n,any,sg,3,,0,0'>
+1.23	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

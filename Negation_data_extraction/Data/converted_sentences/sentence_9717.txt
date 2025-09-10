@@ -1,0 +1,5 @@
+<Sentence id="9717">
+1.1	axe	PRP	<fs af='axi,pn,fn,sg,3,,0,0_e'>
+1.2	nijamA	NN	<fs af='nijaM,n,any,sg,3,,0,0_A'>
+1.3	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

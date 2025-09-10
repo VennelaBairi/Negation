@@ -1,0 +1,6 @@
+<Sentence id="6734">
+1.1	ituvaMtappudu	NST	<fs af='ituvaMtappudu,unk,,,,,,'>
+1.2	plAstar_nu	NN	<fs af='plAstar_nu,,,,,,,'>
+1.3	kawwiriMcavalsoVswuMxi	VM	<fs af='kawwiriMcavalsoVswuMxi,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

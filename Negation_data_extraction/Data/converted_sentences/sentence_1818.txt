@@ -1,0 +1,13 @@
+<Sentence id="1818">
+1.1	pakkanunna	NST	<fs af='pakkanunna,unk,,,,,,'>
+1.2	iMko	RP	<fs af='iMku,v,any,any,any,,i,i_o'>
+1.3	Avida	PRP	<fs af='Avida,pn,m,sg,3,,0,0'>
+1.4	A	DEM	<fs af='A,avy,,,,,,'>
+1.5	cIra	NN	<fs af='cIra,n,any,sg,3,,0,0'>
+1.6	aMxukuni	VM	<fs af='aMxukuni,unk,,,,,,'>
+1.7	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.8	civaralo	NN	<fs af='civaralo,unk,,,,,,'>
+1.9	gotiwo	NN	<fs af='godu,n,any,sg,3,,wo,wo'>
+1.10	gIsiMxi	VM	<fs af='giyyi,v,fn,sg,3,,A,A'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

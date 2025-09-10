@@ -1,0 +1,9 @@
+<Sentence id="4588">
+1.1	purANAlalonu	NN	<fs af='purANAlalonu,unk,,,,,,'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	cariwralonu	NN	<fs af='cariwralonu,unk,,,,,,'>
+1.4	vIti	PRP	<fs af='ixi,pn,fn,pl,3,,obl,obl'>
+1.5	guriMci	PSP	<fs af='guriMci,avy,,,,,,'>
+1.6	viMtAM	VM	<fs af='vinu,v,any,pl,1,,a,a'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

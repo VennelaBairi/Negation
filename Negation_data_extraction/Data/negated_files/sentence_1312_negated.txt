@@ -1,0 +1,9 @@
+<Sentence id="1312">
+1.1	pillAdu	NN	<fs af='pillAdu,n,any,sg,3,,0,0'>
+1.2	puttinappudu	VM	<fs af='puttu,v,any,any,any,,ani_appudu,ani_appudu'>
+1.3	nA	PRP	<fs af='nenu,pn,any,sg,1,,obl,obl'>
+1.4	xaggara	NST	<fs af='xaggara,adv,any,any,any,,0_adv,0_adv'>
+1.5	pAlu	NN	<fs af='paM,n,any,pl,3,,0,0'>
+1.6	wAgalexu	VM	<fs af='wAgu,v,any,any,any,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

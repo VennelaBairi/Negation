@@ -1,0 +1,7 @@
+<Sentence id="8277">
+1.1	alA	RB	<fs af='alA,avy,,,,,,'>
+1.2	ceswe	VM	<fs af='ceVyyi,v,any,any,any,,akapowe,akapowe'>
+1.3	goVrreV	NN	<fs af='goVrreV,n,any,sg,3,,0,0'>
+1.4	xakkakapovaccu	VM	<fs af='xakkakapo,v,any,any,any,,a_rAxu,a_rAxu'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

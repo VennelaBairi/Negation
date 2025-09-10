@@ -1,0 +1,6 @@
+<Sentence id="4914">
+1.1	prajalaku	NN	<fs af='praja,n,any,pl,3,,ki,ki'>
+1.2	hAni	NN	<fs af='hAni,n,any,sg,3,,0,0'>
+1.3	kaluguwuMxi	VM	<fs af='kalugu,v,fn,sg,3,,wA,wA'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

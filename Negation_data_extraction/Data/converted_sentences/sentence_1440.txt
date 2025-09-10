@@ -1,0 +1,11 @@
+<Sentence id="1440">
+1.1	biddaku	NN	<fs af='bidda,n,any,sg,3,,ki,ki'>
+1.2	AhAraM	NN	<fs af='AhAraM,n,any,sg,3,,0,0'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	gAlI	NN	<fs af='gAli,n,any,sg,3,,0,0_V'>
+1.5	'	SYM	<fs af=',punc,,,,,,'>
+1.6	mAya	NN	<fs af='mAya,n,any,sg,3,,0,0'>
+1.7	guMdA	PSP	<fs af='guMdu,n,any,sg,3,,0,0_A'>'>
+1.8	aMxuwuMxi	VM	<fs af='aMxuwuMxi,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

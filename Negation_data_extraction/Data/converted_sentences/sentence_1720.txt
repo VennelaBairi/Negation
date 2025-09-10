@@ -1,0 +1,6 @@
+<Sentence id="1720">
+1.1	nirNayaM	NN	<fs af='nirNayaM,n,any,sg,3,,0,0'>
+1.2	vAlYle	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0_e'>
+1.3	wIsukovAli	VM	<fs af='wIsukovAli,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

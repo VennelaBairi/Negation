@@ -1,0 +1,9 @@
+<Sentence id="4232">
+1.1	Urike	NN	<fs af='Uru,n,any,sg,3,,ki,ki_e'>
+1.2	lAgAnu	VM	<fs af='lAgu,v,any,sg,1,,A,A'>
+1.3	ani	UT	<fs af='ani,avy,,,,,,'>
+1.4	BImudu	NNP	<fs af='BImudu,n,any,sg,3,,0,0'>
+1.5	wala	NN	<fs af='wala,n,any,sg,3,,0,0'>
+1.6	eVgaraveSAdu	VM	<fs af='eVgaraveSAdu,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

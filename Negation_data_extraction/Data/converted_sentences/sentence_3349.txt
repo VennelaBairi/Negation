@@ -1,0 +1,7 @@
+<Sentence id="3349">
+1.1	tElaru	NN	<fs af='tElar,n,any,sg,3,,0,0'>
+1.2	somayya	NNP	<fs af='somayya,n,any,sg,3,,0,0'>
+1.3	aMxariki	PRP	<fs af='aMxaru,pn,mf,pl,3,,ki,ki'>
+1.4	namaskariMcAdu	VM	<fs af='namaskariMcu,v,m,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

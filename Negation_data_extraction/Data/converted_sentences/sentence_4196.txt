@@ -1,0 +1,9 @@
+<Sentence id="4196">
+1.1	kAlu	NN	<fs af='kAlu,n,any,sg,3,,0,0'>
+1.2	cApAdu	VM	<fs af='cApu,v,m,sg,3,,A,A'>
+1.3	BImuni	NNP	<fs af='BImu,n,any,sg,3,,ni,ni'>
+1.4	kAlu	VM	<fs af='kAlu,v,any,sg,2,,AjFArWa,AjFArWa'>
+1.5	rAmUki	NNP	<fs af='rAmUki,unk,,,,,,'>
+1.6	wagiliMxi	VM	<fs af='wagulu,v,fn,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

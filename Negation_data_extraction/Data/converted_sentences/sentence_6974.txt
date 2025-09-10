@@ -1,0 +1,16 @@
+<Sentence id="6974">
+1.1	*	SYM	<fs af='*,punc,,,,,,'>
+1.2	kaMxi	NNP	<fs af='kaMxi,n,any,sg,3,,0,0'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	peVsara	NNP	<fs af='peVsara,n,any,sg,3,,0,0'>
+1.5	lAMti	JJ	<fs af='lAMti,avy,,,,,,'>
+1.6	apara	JJ	<fs af='aparaM,n,any,sg,3,,obl,obl'>
+1.7	paMtalaku	NN	<fs af='paMta,n,any,pl,3,,ki,ki'>
+1.8	rEjobiyaM	NNP	<fs af='rEjobiyaM,n,any,sg,3,,0,0'>
+1.9	lAMti	JJ	<fs af='lAMti,avy,,,,,,'>
+1.10	jIvana	NN	<fs af='jIvanaM,n,any,sg,3,,obl,obl'>
+1.11	eVruvulu	NN	<fs af='eVruvu,n,any,pl,3,,0,0'>
+1.12	vAdataM	VM	<fs af='vAdu,v,any,any,any,,adaM,adaM'>
+1.13	maMcixi	NN	<fs af='maMci,adj,any,any,any,,xi_adj,xi_adj'>
+1.14	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

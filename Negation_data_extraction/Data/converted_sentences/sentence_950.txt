@@ -1,0 +1,5 @@
+<Sentence id="950">
+1.1	cUpulemo	NN	<fs af='cUpulemo,unk,,,,,,'>
+1.2	karuku	NN	<fs af='karuku,n,any,sg,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

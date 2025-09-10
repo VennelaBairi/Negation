@@ -1,0 +1,8 @@
+<Sentence id="3553">
+1.1	kAnI	CC	<fs af='kAnI,avy,,,,,,'>
+1.2	nenu	PRP	<fs af='nenu,pn,any,sg,1,,0,0'>
+1.3	mAwraM	PSP	<fs af='mAwraM,avy,,,,,,'>
+1.4	KAlYIgA	RB	<fs af='KAlYIgA,unk,,,,,,'>
+1.5	kUrcolenu	VM	<fs af='kUrcogala,v,any,sg,1,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

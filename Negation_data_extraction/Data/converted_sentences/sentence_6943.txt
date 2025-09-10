@@ -1,0 +1,7 @@
+<Sentence id="6943">
+1.1	pErunu	NN	<fs af='pEru,n,any,sg,3,,ni,ni'>
+1.2	batti	PSP	<fs af='batti,unk,,,,,,'>
+1.3	eVruvula	NN	<fs af='eVruvu,n,any,pl,3,,obl,obl'>
+1.4	vAdakaM	NN	<fs af='vAdakaM,n,any,sg,3,,0,0'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

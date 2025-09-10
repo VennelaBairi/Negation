@@ -1,0 +1,8 @@
+<Sentence id="791">
+1.1	nelalo	NN	<fs af='nela,n,any,sg,3,,lo,lo'>
+1.2	wema	NN	<fs af='wema,n,any,sg,3,,0,0'>
+1.3	bAgA	INTF	<fs af='bAgA,avy,,,,,,'>
+1.4	unnappude	VM	<fs af='unnappudu,adv,any,any,any,,0_e_adv,0_e_adv'>
+1.5	nAtAli	VM	<fs af='nAtu,v,any,any,any,,Ali,Ali'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

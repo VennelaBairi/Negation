@@ -1,0 +1,15 @@
+<Sentence id="308">
+1.1	mari	RP	<fs af='mari,avy,,,,,,'>
+1.2	vAlYla	PRP	<fs af='vAlYlu,pn,mf,pl,3,,obl,obl'>
+1.3	ArogyaM	NN	<fs af='ArogyaM,n,any,sg,3,,0,0'>
+1.4	mAtemiti	NN	<fs af='mAtemiti,unk,,,,,,'>
+1.5	axaMwA	PRP	<fs af='axaMwA,unk,,,,,,'>
+1.6	sare	INJ	<fs af='sare,avy,,,,,,'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	vAlYlu	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0'>
+1.9	garBavawulEwe	NN	<fs af='garBavawulEwe,unk,,,,,,'>
+1.10	exo	WQ	<fs af='exi,pn,fn,sg,3,,0,0_o'>
+1.11	sAyaM	NN	<fs af='sAyaM,n,any,sg,3,,0,0'>
+1.12	ceVyyaMdi	VM	<fs af='ceVyyi,v,any,pl,2,,aku,aku'>
+1.13	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

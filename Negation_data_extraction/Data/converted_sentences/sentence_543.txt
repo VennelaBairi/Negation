@@ -1,0 +1,9 @@
+<Sentence id="543">
+1.1	oVkasAri	NN	<fs af='oVkasAri,n,any,sg,3,,0,0'>
+1.2	pUrwi	NN	<fs af='pUrwi,n,any,sg,3,,0,0'>
+1.3	BAgaMlo	NN	<fs af='BAgaM,n,any,sg,3,,lo,lo'>
+1.4	sUryuni	NNP	<fs af='sUryudu,n,any,sg,3,,obl,obl'>
+1.5	veVluwuru	NN	<fs af='veVluwuru,n,any,sg,3,,0,0'>
+1.6	paduwuMxi	VM	<fs af='padu,v,fn,sg,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,4 @@
+<Sentence id="6490">
+1.1	jarigiMxemi	VM	<fs af='jarigiMxemi,unk,,,,,,'>
+1.2	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

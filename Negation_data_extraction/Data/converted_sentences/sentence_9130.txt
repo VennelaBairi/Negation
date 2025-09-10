@@ -1,0 +1,10 @@
+<Sentence id="9130">
+1.1	manuRya	NN	<fs af='manuRya,n,any,sg,3,,0,0'>
+1.2	xehaMkannA	NN	<fs af='xehaM,n,any,sg,3,,kaMteV,kaMteV'>
+1.3	kUdA	PSP	<fs af='kUdA,avy,,,,,,'>'>
+1.4	eVkkuva	JJ	<fs af='eVkkuva,adj,any,any,any,,0_adj,0_adj'>
+1.5	sukumAramEnaxi	NN	<fs af='sukumAramEnaxi,unk,,,,,,'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	meVwwanEnaxi	NN	<fs af='meVwwa,adj,any,any,any,,nEnaxi_na_adj,nEnaxi_na_adj'>'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,7 @@
+<Sentence id="4992">
+1.1	vItannitini	PRP	<fs af='vItannitini,unk,,,,,,'>
+1.2	peVMcadaM	VM	<fs af='peVMcu,v,any,any,any,,adaM,adaM'>
+1.3	AkvAkalcar	NN	<fs af='AkvAkalcar,unk,,,,,,'>
+1.4	aMtAru	VM	<fs af='anu,v,any,pl,2,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

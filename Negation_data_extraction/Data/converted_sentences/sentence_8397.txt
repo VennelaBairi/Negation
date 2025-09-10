@@ -1,0 +1,8 @@
+<Sentence id="8397">
+1.1	ceVruvu	NN	<fs af='ceVruvu,n,any,sg,3,,0,0'>
+1.2	maXyalo	NST	<fs af='maXya,n,any,sg,3,,lo,lo'>
+1.3	bAlAwripurasuMxarI	NNP	<fs af='bAlAwripurasuMxari,n,any,sg,3,,0,0_V'>
+1.4	AlayaM	NN	<fs af='AlayaM,n,any,sg,3,,0,0'>
+1.5	kalaxu	VM	<fs af='kalaxu,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

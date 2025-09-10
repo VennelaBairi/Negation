@@ -1,0 +1,11 @@
+<Sentence id="3690">
+1.1	alAge	RB	<fs af='alAge,avy,,,,,,'>
+1.2	jElulo	NN	<fs af='jElu,n,any,sg,3,,lo,lo'>
+1.3	KExIlaki	NN	<fs af='KExIlaki,unk,,,,,,'>
+1.4	saMvawsaraMlo	NN	<fs af='saMvawsaraM,n,any,sg,3,,lo,lo'>
+1.5	oVkesAri	NN	<fs af='oVkesAri,avy,,,,,,'>
+1.6	piMdivaMtalawo	NN	<fs af='piMdivaMta,n,any,pl,3,,wo,wo'>
+1.7	BojanaM	NN	<fs af='BojanaM,n,any,sg,3,,0,0'>
+1.8	peVttabaduwuMxi	VM	<fs af='peVttabadu,v,fn,sg,3,,a,a'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

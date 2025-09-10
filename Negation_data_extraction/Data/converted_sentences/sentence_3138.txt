@@ -1,0 +1,5 @@
+<Sentence id="3138">
+1.1	maniRilAge	RB	<fs af='maniRilAge,unk,,,,,,'>
+1.2	piluswAru	VM	<fs af='piluvu,v,any,pl,2,,wA,wA'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

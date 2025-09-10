@@ -1,0 +1,7 @@
+<Sentence id="7447">
+1.1	rAnu	VM	<fs af='vaccu,v,any,sg,1,,a,a'>
+1.2	rAnu	RDP	<fs af='vaccu,v,any,sg,1,,a,a'>
+1.3	rAbadi	NN	<fs af='rAbadi,n,any,sg,3,,0,0'>
+1.4	peVrigiMxi	VM	<fs af='peVrugu,v,fn,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,10 @@
+<Sentence id="2831">
+1.1	vaswUne	VM	<fs af='vaccu,v,any,any,any,,wU,wU_e'>
+1.2	iMglIRulo	NNP	<fs af='iMglIR,n,any,sg,3,,lo,lo'>
+1.3	Exu	QC	<fs af='Exu,n,any,sg,3,,0,0'>
+1.4	mAtalu	NN	<fs af='mAta,n,any,pl,3,,0,0'>
+1.5	vrAsi	VM	<fs af='vrAyi,v,any,any,any,,i,i'>
+1.6	cUpiMcamani	VM	<fs af='cUpiMcu,v,any,pl,1,,a_ani,a_ani'>
+1.7	adigAdu	VM	<fs af='adigAdu,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

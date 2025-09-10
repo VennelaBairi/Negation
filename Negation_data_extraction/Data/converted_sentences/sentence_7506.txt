@@ -1,0 +1,7 @@
+<Sentence id="7506">
+1.1	cuttupakkala	NN	<fs af='cuttupakkala,unk,,,,,,'>
+1.2	vAlYlaMxarU	NN	<fs af='vAlYlaMxaru,pn,mf,pl,3,,0,0_V'>
+1.3	parigeVwwuku	VM	<fs af='parigeVwwuku,unk,,,,,,'>
+1.4	vaccevAru	VAUX	<fs af='vaccu,v,any,any,any,,e_vAru,e_vAru'>'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

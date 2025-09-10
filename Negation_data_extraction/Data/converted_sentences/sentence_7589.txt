@@ -1,0 +1,4 @@
+<Sentence id="7589">
+1.1	emitaxi	WQ	<fs af='emitaxi,unk,,,,,,'>
+1.2	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="2438">
+1.1	sIwAlu	NNP	<fs af='sIwAlu,n,any,sg,3,,0,0'>
+1.2	bAXalu	NN	<fs af='bAXa,n,any,pl,3,,0,0'>
+1.3	peVrigAyi	VM	<fs af='peVrugu,v,n,pl,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

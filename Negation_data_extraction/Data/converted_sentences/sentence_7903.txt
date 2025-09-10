@@ -1,0 +1,7 @@
+<Sentence id="7903">
+1.1	vaddIlaku	NN	<fs af='vaddIlaku,unk,,,,,,'>
+1.2	iccinA	VM	<fs af='ivvu,v,any,any,any,,inA,inA'>
+1.3	lABame	NN	<fs af='lABaM,n,any,sg,3,,0,0_e'>
+1.4	aMxi	VM	<fs af='anu,v,fn,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

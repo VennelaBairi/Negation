@@ -1,0 +1,7 @@
+<Sentence id="2082">
+1.1	dAktaru	NN	<fs af='dAktar,n,any,sg,3,,0,0'>
+1.2	xaggariki	NST	<fs af='xaggara,adv,any,any,any,,ku_adv,ku_adv'>
+1.3	veVlYlinA	VM	<fs af='veVlYlu,v,any,any,any,,inA,inA'>
+1.4	nayamavuwuMxi	VM	<fs af='nayamavvu,v,fn,sg,3,,wA,wA'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

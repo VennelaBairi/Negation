@@ -1,0 +1,6 @@
+<Sentence id="5704">
+1.1	cakkati	JJ	<fs af='cakka,adj,any,any,any,,ti_adj,ti_adj'>
+1.2	boVmmalu	NN	<fs af='boVmma,n,any,pl,3,,0,0'>
+1.3	gIswAru	VM	<fs af='giyyi,v,any,pl,2,,wA,wA'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

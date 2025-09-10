@@ -1,0 +1,20 @@
+<Sentence id="9544">
+1.1	cuttU	NST	<fs af='cuttu,n,any,sg,3,,0,0_V'>
+1.2	vunna	VM	<fs af='vuMdu,v,any,any,any,,ina,ina'>
+1.3	janaM	NN	<fs af='janaM,n,any,sg,3,,0,0'>
+1.4	aMwA	QF	<fs af='aMwa,pn,any,pl,3,,0,0_A'>'>
+1.5	BayapaddAru	VM	<fs af='Bayapadu,v,any,pl,2,,A,A'>
+1.6	ani	UT	<fs af='ani,avy,,,,,,'>
+1.7	weVlisi	VM	<fs af='weVliyu,v,any,any,any,,i,i'>
+1.8	koVni	VAUX	<fs af='koVnu,v,any,any,any,,i,i'>
+1.9	BayaM	NN	<fs af='BayaM,n,any,sg,3,,0,0'>
+1.10	lexu	VM	<fs af='gala,v,fn,sg,3,,a,a'>
+1.11	annatlu	UT	<fs af='annatlu,avy,,,,,,'>
+1.12	cewiwo	NN	<fs af='ceyi,n,any,sg,3,,wo,wo'>
+1.13	saMjFa	NN	<fs af='saMjFa,n,any,sg,3,,0,0'>
+1.14	ceswU	VM	<fs af='ceVyyi,v,any,any,any,,wU,wU'>
+1.15	aMxarinI	QF	<fs af='aMxaru,pn,mf,pl,3,,ni,ni_V'>
+1.16	xaggaraku	NST	<fs af='xaggaraku,unk,,,,,,'>
+1.17	rammannAdu	VM	<fs af='rammannAdu,unk,,,,,,'>
+1.18	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

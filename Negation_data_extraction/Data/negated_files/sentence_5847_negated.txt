@@ -1,0 +1,6 @@
+<Sentence id="5847">
+1.1	repatikallA	NST	<fs af='repatikallA,unk,,,,,,'>
+1.2	annI	QF	<fs af='anni,pn,any,pl,3,,0,0_V'>
+1.3	rAlipowAyi	VM	<fs af='rAlipo,v,n,pl,3,,a,a'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,18 @@
+<Sentence id="1585">
+1.1	rANI	NNP	<fs af='rANi,n,any,sg,3,,0,0_V'>
+1.2	kAnIMdi	RP	<fs af='kAnIMdi,n,any,sg,3,,0,0'>'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	SAMwi	NNP	<fs af='SAMwi,n,any,sg,3,,0,0'>
+1.5	kAnIMdi	RP	<fs af='kAnIMdi,n,any,sg,3,,0,0'>'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	kamala	NNP	<fs af='kamala,n,any,sg,3,,0,0'>
+1.8	kAnIMdi	RP	<fs af='kAnIMdi,n,any,sg,3,,0,0'>'>
+1.9	,	SYM	<fs af=',,punc,,,,,,'>
+1.10	saroja	NNP	<fs af='saroja,n,any,sg,3,,0,0'>
+1.11	kAnIMdi	RP	<fs af='kAnIMdi,n,any,sg,3,,0,0'>'>
+1.12	,	SYM	<fs af=',,punc,,,,,,'>
+1.13	vAlYlaki	PRP	<fs af='vAlYlu,pn,mf,pl,3,,ki,ki'>
+1.14	kAvalsiMxi	VM	<fs af='kAvalsiMxi,unk,,,,,,'>
+1.15	jFAnaM	NN	<fs af='jFAnaM,n,any,sg,3,,0,0'>
+1.16	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

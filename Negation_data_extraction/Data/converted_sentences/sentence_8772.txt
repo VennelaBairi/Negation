@@ -1,0 +1,21 @@
+<Sentence id="8772">
+1.1	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.2	xUrAna	NN	<fs af='xUraM,n,any,sg,3,,na,na'>
+1.3	unnavAlYlaki	NN	<fs af='unnavAdu,n,any,pl,3,,ki,ki'>
+1.4	itlA	RB	<fs af='itlA,avy,,,,,,'>
+1.5	vinipiMciMxi	VM	<fs af='vinipiMcu,v,fn,sg,3,,A,A'>
+1.6	'	SYM	<fs af=',punc,,,,,,'>
+1.7	pucCassam	UNK	<fs af='pucCassam,unk,,,,,,'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	axxivAewWaNaxI	UNK	<fs af='axxivAewWaNaxI,unk,,,,,,'>
+1.10	!	SYM	<fs af='!,punc,,,,,,'>
+1.11	'	SYM	<fs af=',punc,,,,,,'>
+1.12	I	DEM	<fs af='I,avy,,,,,,'>
+1.13	mAtaki	NN	<fs af='mAta,n,any,sg,3,,ki,ki'>
+1.14	akkada	NST	<fs af='akkada,adv,any,any,any,,0_adv,0_adv'>
+1.15	unnavAriki	VM	<fs af='unnavAru,pn,mf,pl,3,,ki,ki'>
+1.16	eVvvarikI	PRP	<fs af='eVvvaru,pn,mf,pl,3,,ki,ki_V'>
+1.17	arWaM	NN	<fs af='arWaM,n,any,sg,3,,0,0'>
+1.18	weVliyalexu	VM	<fs af='weVliyu,v,any,any,any,,a_lexu,a_lexu'>
+1.19	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

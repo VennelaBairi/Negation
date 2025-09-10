@@ -1,0 +1,8 @@
+<Sentence id="6230">
+1.1	iccati	NST	<fs af='iccata,adv,any,any,any,,yoVkka_adv,yoVkka_adv'>
+1.2	Silpa	NN	<fs af='SilpaM,n,any,sg,3,,obl,obl'>
+1.3	saMpaxa	NN	<fs af='saMpaxa,n,any,sg,3,,0,0'>
+1.4	prasixXi	NN	<fs af='prasixXi,n,any,sg,3,,0,0'>
+1.5	ceVMxinaxi	VM	<fs af='ceVMxu,v,any,any,any,,ina_axi,ina_axi'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

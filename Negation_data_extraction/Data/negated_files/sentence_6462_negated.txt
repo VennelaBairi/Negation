@@ -1,0 +1,9 @@
+<Sentence id="6462">
+1.1	10	QC	<fs af='10,num,,,,,,'>
+1.2	grAmula	NN	<fs af='grAm,n,any,pl,3,,obl,obl'>
+1.3	maMxuku	NN	<fs af='maMxu,n,any,sg,3,,ki,ki'>
+1.4	arakilo	NN	<fs af='arakilo,unk,,,,,,'>
+1.5	nUka	NN	<fs af='nUka,n,any,sg,3,,0,0'>
+1.6	kalapAli	VM	<fs af='kalupu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

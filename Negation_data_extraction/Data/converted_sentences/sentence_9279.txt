@@ -1,0 +1,12 @@
+<Sentence id="9279">
+1.1	pEgA	RP	<fs af='pE,adj,any,any,any,,gA_adj,gA_adj'>
+1.2	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.3	wala	NN	<fs af='wala,n,any,sg,3,,0,0'>
+1.4	mIxa	NST	<fs af='mIxa,n,any,sg,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	neVmmaxiMpiMcinavAlYlaM	VM	<fs af='neVmmaxiMpiMcinavAlYlaM,unk,,,,,,'>
+1.7	kAkapowAmemo	VM	<fs af='kAkapowAmemo,unk,,,,,,'>
+1.8	!	SYM	<fs af='!,punc,,,,,,'>
+1.9	ja	NN	<fs af='jaM,n,any,sg,3,,obl,obl'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

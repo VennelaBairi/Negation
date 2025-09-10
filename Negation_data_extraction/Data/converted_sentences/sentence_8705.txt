@@ -1,0 +1,17 @@
+<Sentence id="8705">
+1.1	koVMwasepatiki	NST	<fs af='koVMwasepu,adv,any,any,any,,ku_adv,ku_adv'>
+1.2	*	SYM	<fs af='*,punc,,,,,,'>
+1.3	'	SYM	<fs af=',punc,,,,,,'>
+1.4	kim	UNK	<fs af='kim,unk,,,,,,'>
+1.5	maesuxam	UNK	<fs af='maesuxam,unk,,,,,,'>
+1.6	kim	UNK	<fs af='kim,unk,,,,,,'>
+1.7	ixam	UNK	<fs af='ixam,unk,,,,,,'>
+1.8	'	SYM	<fs af=',punc,,,,,,'>
+1.9	anna	UT	<fs af='anna,avy,,,,,,'>
+1.10	mAtalu	NN	<fs af='mAta,n,any,pl,3,,0,0'>
+1.11	xUrAniki	NN	<fs af='xUraM,n,any,sg,3,,ki,ki'>
+1.12	vinapadettu	VM	<fs af='vinapadu,v,any,any,any,,e_atlu,e_atlu'>
+1.13	malYlI	RB	<fs af='malYlu,v,any,any,any,,i,i_V'>
+1.14	sakiliMciMxi	VM	<fs af='sakiliMcu,v,fn,sg,3,,A,A'>
+1.15	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

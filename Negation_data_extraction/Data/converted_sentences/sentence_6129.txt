@@ -1,0 +1,13 @@
+<Sentence id="6129">
+1.1	)	SYM	<fs af='),punc,,,,,,'>
+1.2	adavulu	NN	<fs af='adavi,n,any,pl,3,,0,0'>
+1.3	AMXrapraxeS	NNP	<fs af='AMXrapraxeS,n,any,sg,3,,0,0'>
+1.4	vESAlyaM	NN	<fs af='vESAlyaM,n,any,sg,3,,0,0'>
+1.5	2	QC	<fs af='2,num,,,,,,'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	76	QC	<fs af='76,num,,,,,,'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	754	QC	<fs af='754,num,,,,,,'>
+1.10	ca	NN	<fs af='ca,avy,,,,,,'>'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

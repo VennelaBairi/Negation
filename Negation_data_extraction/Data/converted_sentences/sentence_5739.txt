@@ -1,0 +1,8 @@
+<Sentence id="5739">
+1.1	mAXavayya	NNP	<fs af='mAXavayya,n,any,sg,3,,0,0'>
+1.2	nalaBE	QC	<fs af='nalaBE,unk,,,,,,'>
+1.3	elYlugA	RB	<fs af='edu,n,any,pl,3,,gA,gA'>
+1.4	boVmmalu	NN	<fs af='boVmma,n,any,pl,3,,0,0'>
+1.5	gIswunnAdu	VM	<fs af='giyyi,v,m,sg,3,,wunn,wunn'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

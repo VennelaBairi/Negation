@@ -1,0 +1,9 @@
+<Sentence id="8408">
+1.1	BArgava	NNP	<fs af='BArgava,n,any,sg,3,,0,0'>
+1.2	koVMda	NN	<fs af='koVMda,n,any,sg,3,,0,0'>
+1.3	:	SYM	<fs af=':,punc,,,,,,'>
+1.4	kanigiriki	NNP	<fs af='kanigiri,n,any,sg,3,,ki,ki'>
+1.5	64	QC	<fs af='64,num,,,,,,'>
+1.6	ki	NN	<fs af='ki,avy,,,,,,'>'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,9 @@
+<Sentence id="3635">
+1.1	paviwramEna	JJ	<fs af='paviwra,adj,any,any,any,,xEna_na_adj,xEna_na_adj'>
+1.2	jaMxeVM	NN	<fs af='jaMxeVM,n,any,sg,3,,0,0'>
+1.3	vesukuni	VM	<fs af='vesukuni,unk,,,,,,'>
+1.4	xAnni	PRP	<fs af='axi,pn,fn,sg,3,,nu,nu'>
+1.5	kUdA	PSP	<fs af='kUdA,avy,,,,,,'>'>
+1.6	kiMcaparacanA	VM	<fs af='kiMcaparacanA,unk,,,,,,'>
+1.7	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

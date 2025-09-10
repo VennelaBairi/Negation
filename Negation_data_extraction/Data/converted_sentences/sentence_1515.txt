@@ -1,0 +1,9 @@
+<Sentence id="1515">
+1.1	Ayana	PRP	<fs af='Ayana,pn,m,sg,3,,0,0'>
+1.2	ceVppinattu	VM	<fs af='ceVppu,v,any,any,any,,ina_atlu,ina_atlu'>
+1.3	vAtini	PRP	<fs af='axi,pn,fn,pl,3,,ni,ni'>
+1.4	vAdadaM	VM	<fs af='vAdu,v,any,any,any,,adaM,adaM'>
+1.5	AmeVki	PRP	<fs af='AmeV,pn,f,sg,3,,ki,ki'>
+1.6	sulaBamanipiMciMxi	VM	<fs af='sulaBamanipiMciMxi,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

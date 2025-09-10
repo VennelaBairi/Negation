@@ -1,0 +1,9 @@
+<Sentence id="8349">
+1.1	prakyAwi	NN	<fs af='prakyAwi,unk,,,,,,'>
+1.2	gAMcina	VM	<fs af='gAMcu,v,any,any,any,,ina,ina'>
+1.3	uMdavalli	NNP	<fs af='uMdavalli,n,any,sg,3,,0,0'>
+1.4	guhalu	NN	<fs af='guha,n,any,pl,3,,0,0'>
+1.5	ikkade	NST	<fs af='ikkada,adv,any,any,any,,0_e_adv,0_e_adv'>
+1.6	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

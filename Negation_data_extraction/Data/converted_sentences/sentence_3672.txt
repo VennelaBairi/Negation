@@ -1,0 +1,16 @@
+<Sentence id="3672">
+1.1	aMxukani	CC	<fs af='aMxukani,avy,,,,,,'>
+1.2	jElunuMdi	NN	<fs af='jElu,n,any,sg,3,,niMci,niMci'>
+1.3	bayataku	NST	<fs af='bayataku,unk,,,,,,'>
+1.4	veVlYlagAne	VM	<fs af='veVlYlu,v,any,any,any,,a_gAne,a_gAne'>
+1.5	I	DEM	<fs af='I,avy,,,,,,'>
+1.6	ceVtlu	NN	<fs af='ceVttu,n,any,pl,3,,0,0'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	cemalannI	NN	<fs af='cemalannI,unk,,,,,,'>
+1.9	nannu	PRP	<fs af='nenu,pn,any,sg,1,,ni,ni'>
+1.10	piluswunnattugA	VM	<fs af='piluvu,v,any,any,any,,wunna_atlugA,wunna_atlugA'>
+1.11	nA	PRP	<fs af='nenu,pn,any,sg,1,,obl,obl'>
+1.12	ceVvullo	NN	<fs af='ceVvi,n,any,pl,3,,lo,lo'>
+1.13	mArmoguwuMtUMxi	VM	<fs af='mArmoguwuMtUMxi,unk,,,,,,'>
+1.14	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

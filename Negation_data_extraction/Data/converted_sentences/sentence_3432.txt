@@ -1,0 +1,7 @@
+<Sentence id="3432">
+1.1	lecina	VM	<fs af='le,v,any,any,any,,ina,ina'>
+1.2	xaggaranuMci	NST	<fs af='xaggaranuMci,unk,,,,,,'>
+1.3	pUlakosaM	NN	<fs af='pUvu,n,any,pl,3,,kosaM,kosaM'>
+1.4	wirigiMxi	VM	<fs af='wirugu,v,fn,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

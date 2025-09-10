@@ -1,0 +1,8 @@
+<Sentence id="4571">
+1.1	koVwwa	JJ	<fs af='koVwwa,adj,any,any,any,,0_adj,0_adj'>
+1.2	naga	NN	<fs af='naga,n,any,sg,3,,0,0'>
+1.3	Xara	NN	<fs af='Xara,n,any,sg,3,,0,0'>
+1.4	eVMwo	WQ	<fs af='eVMwa,pn,any,pl,3,,0,0_o'>
+1.5	ceVppiMxi	VM	<fs af='ceVppu,v,fn,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

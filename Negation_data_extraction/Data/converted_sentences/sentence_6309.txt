@@ -1,0 +1,8 @@
+<Sentence id="6309">
+1.1	kumili	NNP	<fs af='kumulu,v,any,any,any,,i,i'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	reVllivalasaku	NNP	<fs af='reVllivalasa,n,any,sg,3,,ki,ki'>
+1.4	2	QC	<fs af='2,num,,,,,,'>
+1.5	ki	NN	<fs af='ki,avy,,,,,,'>'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

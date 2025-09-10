@@ -1,0 +1,12 @@
+<Sentence id="287">
+1.1	eVMwa	WQ	<fs af='eVMwa,pn,any,sg,3,,0,0'>
+1.2	bAXEnA	NN	<fs af='bAXEnA,unk,,,,,,'>
+1.3	xIni	PRP	<fs af='ixi,pn,fn,sg,3,,obl,obl'>
+1.4	eVlA	WQ	<fs af='eVlA,avy,,,,,,'>
+1.5	bayata	NST	<fs af='bayata,adv,any,any,any,,0_adv,0_adv'>
+1.6	peVttukoVnexi	VM	<fs af='peVttukoVnexi,unk,,,,,,'>
+1.7	sarigA	RB	<fs af='sariga,n,any,sg,3,,0,0_A'>'>
+1.8	viRayaM	NN	<fs af='viRayaM,n,any,sg,3,,0,0'>
+1.9	weVliyakapovadaM	VM	<fs af='weVliyakapo,v,any,any,any,,adaM,adaM'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

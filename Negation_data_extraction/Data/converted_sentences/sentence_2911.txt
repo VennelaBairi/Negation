@@ -1,0 +1,17 @@
+<Sentence id="2911">
+1.1	maNilAl	NNP	<fs af='maNilAl,n,any,sg,3,,0,0'>
+1.2	kalyAN	NNP	<fs af='kalyAN,unk,,,,,,'>
+1.3	_	SYM	<fs af='<'>
+1.4	jIwo	NN	<fs af='jIwo,unk,,,,,,'>
+1.5	kalisi	VM	<fs af='kaluvu,v,any,any,any,,i,i'>
+1.6	APIsuku	NN	<fs af='APIs,n,any,sg,3,,ki,ki'>
+1.7	veVlYli	VM	<fs af='veVlYlu,v,any,any,any,,i,i'>
+1.8	A	DEM	<fs af='A,avy,,,,,,'>
+1.9	puswakaM	NN	<fs af='puswakaM,n,any,sg,3,,0,0'>
+1.10	weVcci	VM	<fs af='we,v,any,any,any,,i,i'>
+1.11	SrIpolak	NNP	<fs af='SrIpolak,unk,,,,,,'>
+1.12	_	SYM	<fs af='<'>
+1.13	ku	PSP	<fs af='ku,unk,,,,,,'>
+1.14	iccAdu	VM	<fs af='ivvu,v,m,sg,3,,A,A'>
+1.15	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

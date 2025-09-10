@@ -1,0 +1,5 @@
+<Sentence id="5467">
+1.1	pattuxalagA	RB	<fs af='pattuxala,n,any,sg,3,,gA,gA'>
+1.2	caxivAdu	VM	<fs af='caxivAdu,unk,,,,,,'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

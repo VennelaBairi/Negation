@@ -1,0 +1,6 @@
+<Sentence id="1531">
+1.1	pAlivvAlsiMxi	VM	<fs af='pAlivvAlsiMxi,unk,,,,,,'>
+1.2	wAne	NN	<fs af='wanu,pn,mf,sg,3,,0,0_e'>
+1.3	kaxA	RP	<fs af='kaxA,avy,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,11 @@
+<Sentence id="3380">
+1.1	mari	RP	<fs af='mari,avy,,,,,,'>
+1.2	pAlaku	NN	<fs af='paM,n,any,pl,3,,ki,ki'>
+1.3	eVnni	WQ	<fs af='eVnni,pn,any,pl,3,,0,0'>
+1.4	ceVMbulu	NN	<fs af='ceVMbu,n,any,pl,3,,0,0'>
+1.5	koVnAli	VM	<fs af='koVnu,v,any,any,any,,Ali,Ali'>
+1.6	ani	UT	<fs af='ani,avy,,,,,,'>
+1.7	adigAdu	VM	<fs af='adigAdu,unk,,,,,,'>
+1.8	somulu	NNP	<fs af='somu,n,any,pl,3,,0,0'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

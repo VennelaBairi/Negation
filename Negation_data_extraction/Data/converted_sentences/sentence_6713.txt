@@ -1,0 +1,14 @@
+<Sentence id="6713">
+1.1	xInivalla	PRP	<fs af='ixi,pn,fn,sg,3,,valana,valana'>
+1.2	mIku	PRP	<fs af='mIru,pn,any,pl,2,,ki,ki'>
+1.3	noVppi	NN	<fs af='noVppi,n,any,sg,3,,0,0'>
+1.4	,	SYM	<fs af=',,punc,,,,,,'>
+1.5	bAXa	NN	<fs af='bAXa,n,any,sg,3,,0,0'>
+1.6	kalagatamegAka	VM	<fs af='kalagatamegAka,unk,,,,,,'>
+1.7	,	SYM	<fs af=',,punc,,,,,,'>
+1.8	eVmuka	NN	<fs af='eVmuka,n,any,sg,3,,0,0'>
+1.9	sarEna	JJ	<fs af='sarEna,n,any,sg,3,,0,0'>'>
+1.10	paxXawilo	NN	<fs af='paxXawi,n,any,sg,3,,lo,lo'>
+1.11	awukkokapovaccu	VM	<fs af='awukkokapovaccu,unk,,,,,,'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

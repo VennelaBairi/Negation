@@ -1,0 +1,8 @@
+<Sentence id="1398">
+1.1	waravAwa	NST	<fs af='waravAwa,avy,,,,,,'>
+1.2	mAmUlugA	RB	<fs af='mAmUlu,n,any,sg,3,,gA,gA'>
+1.3	varRaM	NN	<fs af='varRaM,n,any,sg,3,,0,0'>
+1.4	padataM	VM	<fs af='padu,v,any,any,any,,adaM,adaM'>
+1.5	jaruguwuMxi	VM	<fs af='jarugu,v,fn,sg,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

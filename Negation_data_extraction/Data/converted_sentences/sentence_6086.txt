@@ -1,0 +1,12 @@
+<Sentence id="6086">
+1.1	vIti	PRP	<fs af='ixi,pn,fn,pl,3,,obl,obl'>
+1.2	AXAraMgA	RB	<fs af='AXAraM,n,any,sg,3,,gA,gA'>
+1.3	AnAti	NST	<fs af='AnAdu,n,any,sg,3,,obl,obl'>
+1.4	rAwi	NN	<fs af='rAyi,n,any,sg,3,,obl,obl'>
+1.5	vaswuvulu	NN	<fs af='vaswuvu,n,any,pl,3,,0,0'>
+1.6	rAkRasa	JJ	<fs af='rAkRasa,adj,any,any,any,,0_adj,0_adj'>
+1.7	gudlu	NN	<fs af='guddu,n,any,pl,3,,0,0'>
+1.8	anabadevi	VM	<fs af='anabadevi,unk,,,,,,'>
+1.9	laByamayyAyi	VM	<fs af='laByamavvu,v,n,pl,3,,A,A'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

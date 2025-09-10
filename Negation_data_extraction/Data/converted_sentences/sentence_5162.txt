@@ -1,0 +1,8 @@
+<Sentence id="5162">
+1.1	AdavAlYla	NN	<fs af='AdavAlYla,unk,,,,,,'>
+1.2	kosaM	PSP	<fs af='kosaM,avy,,,,,,'>
+1.3	prawyekaMgA	RB	<fs af='prawyekaM,n,any,sg,3,,gA,gA'>
+1.4	sahakArasaMGAlu	NN	<fs af='sahakArasaMGaM,n,any,pl,3,,0,0'>
+1.5	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

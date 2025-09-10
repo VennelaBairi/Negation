@@ -1,0 +1,12 @@
+<Sentence id="6476">
+1.1	grAmavAsulu	NN	<fs af='grAmavAsi,n,any,pl,3,,0,0'>
+1.2	rAmUnu	NNP	<fs af='rAmu,n,any,sg,3,,0,0_V'>
+1.3	vaswAxu	NNP	<fs af='vaswAxu,n,any,sg,3,,0,0'>
+1.4	(	SYM	<fs af='(,punc,,,,,,'>
+1.5	grAma	NN	<fs af='grAmaM,n,any,sg,3,,obl,obl'>
+1.6	vExyudu	NN	<fs af='vExyudu,n,any,sg,3,,0,0'>
+1.7	)	SYM	<fs af='),punc,,,,,,'>
+1.8	xaggariki	NST	<fs af='xaggara,adv,any,any,any,,ku_adv,ku_adv'>
+1.9	wIsukuveVlYlAru	VM	<fs af='wIsukuveVlYlu,v,any,pl,2,,A,A'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

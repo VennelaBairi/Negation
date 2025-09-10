@@ -1,0 +1,7 @@
+<Sentence id="215">
+1.1	cAlA	QF	<fs af='cAlu,v,any,any,any,,i,i_A'>
+1.2	saMgawulu	NN	<fs af='saMgawi,n,any,pl,3,,0,0'>
+1.3	nAku	PRP	<fs af='nenu,pn,any,sg,1,,ki,ki'>
+1.4	weVlisAyi	VM	<fs af='weVlisAyi,unk,,,,,,'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

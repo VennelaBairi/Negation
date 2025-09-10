@@ -1,0 +1,9 @@
+<Sentence id="6782">
+1.1	koVnnisArlu	NN	<fs af='koVnnisArlu,n,any,sg,3,,0,0'>
+1.2	xInivalla	PRP	<fs af='ixi,pn,fn,sg,3,,valana,valana'>
+1.3	kIlu	NN	<fs af='kIlu,n,any,sg,3,,0,0'>
+1.4	SASvawaMgA	RB	<fs af='SASvawaM,n,any,sg,3,,gA,gA'>
+1.5	loVMgakuMdApoye	VM	<fs af='loVMgakuMdApoye,unk,,,,,,'>
+1.6	prayAxamuMxi	VM	<fs af='prayAxamuMxi,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

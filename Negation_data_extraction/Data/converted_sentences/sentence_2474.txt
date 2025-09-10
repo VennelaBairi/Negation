@@ -1,0 +1,6 @@
+<Sentence id="2474">
+1.1	wana	PRP	<fs af='wAnu,pn,mf,sg,3,,obl,obl'>
+1.2	wappu	NN	<fs af='wappu,n,any,sg,3,,0,0'>
+1.3	weVlusukunnAdu	VM	<fs af='weVlusukunnAdu,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

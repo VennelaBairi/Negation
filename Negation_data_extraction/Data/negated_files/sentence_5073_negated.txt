@@ -1,0 +1,9 @@
+<Sentence id="5073">
+1.1	18	QC	<fs af='18,num,,,,,,'>
+1.2	elYlu	NN	<fs af='edu,n,any,pl,3,,0,0'>
+1.3	niMdani	VM	<fs af='niMdu,v,any,any,any,,ina,ina'>
+1.4	Adapillaki	NN	<fs af='Adapilla,n,any,sg,3,,ki,ki'>
+1.5	peVlYli	NN	<fs af='peVlYli,n,any,sg,3,,0,0'>
+1.6	ceyakUdaxu	VM	<fs af='ceVyyi,v,any,any,any,,a_vaccu,a_vaccu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

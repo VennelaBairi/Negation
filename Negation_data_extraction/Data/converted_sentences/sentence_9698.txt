@@ -1,0 +1,21 @@
+<Sentence id="9698">
+1.1	e	WQ	<fs af='e,avy,,,,,,'>
+1.2	mawaM	NN	<fs af='mawaM,n,any,sg,3,,0,0'>
+1.3	vAlYlu	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0'>
+1.4	padiwe	VM	<fs af='padu,v,any,any,any,,we,we'>
+1.5	A	DEM	<fs af='A,avy,,,,,,'>
+1.6	mawaM	NN	<fs af='mawaM,n,any,sg,3,,0,0'>
+1.7	vAlYlu	PRP	<fs af='vAlYlu,pn,mf,pl,3,,0,0'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	wama	PRP	<fs af='wAmu,pn,mf,sg,3,,obl,obl'>
+1.10	purANAlalo	NN	<fs af='purANaM,n,any,pl,3,,lo,lo'>
+1.11	vuMde	VM	<fs af='vuMdu,v,any,any,any,,e,e'>
+1.12	e	WQ	<fs af='e,avy,,,,,,'>
+1.13	xevawako	NN	<fs af='xevawa,n,any,sg,3,,ki,ki_o'>
+1.14	oVka	JJ	<fs af='oVka,adj,any,any,any,,0_adj,0_adj'>
+1.15	xevawaki	NN	<fs af='xevawa,n,any,sg,3,,ki,ki'>
+1.16	,	SYM	<fs af=',,punc,,,,,,'>
+1.17	hAhUkI	NNP	<fs af='hAhUkI,unk,,,,,,'>
+1.18	mudipeVttukoVnnAru	VM	<fs af='mudipeVttukoVnnAru,unk,,,,,,'>
+1.19	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

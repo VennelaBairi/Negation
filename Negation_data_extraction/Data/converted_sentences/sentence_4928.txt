@@ -1,0 +1,8 @@
+<Sentence id="4928">
+1.1	xAni	PRP	<fs af='axi,pn,fn,sg,3,,obl,obl'>
+1.2	insulin	NN	<fs af='insulin,n,any,sg,3,,0,0'>
+1.3	cakkeVravyAXi	NN	<fs af='cakkeVravyAXi,unk,,,,,,'>
+1.4	unnavAriki	VM	<fs af='unnavAru,pn,mf,pl,3,,ki,ki'>
+1.5	upayogaM	NN	<fs af='upayogaM,n,any,sg,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

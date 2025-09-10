@@ -1,0 +1,5 @@
+<Sentence id="934">
+1.1	emitA	WQ	<fs af='emitA,avy,,,,,,'>
+1.2	kekalu	NN	<fs af='keka,n,any,pl,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="9254">
+1.1	jarmanI	NNP	<fs af='jarman,n,any,sg,3,,ni,ni_V'>
+1.2	SAswravewwaki	NN	<fs af='SAswravewwa,n,any,sg,3,,ki,ki'>
+1.3	iMkA	INTF	<fs af='iMkA,avy,,,,,,'>
+1.4	nirASa	NN	<fs af='nirASa,n,any,sg,3,,0,0'>
+1.5	kalugalexu	VM	<fs af='kalugalexu,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

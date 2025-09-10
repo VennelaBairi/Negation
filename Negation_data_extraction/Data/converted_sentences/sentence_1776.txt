@@ -1,0 +1,7 @@
+<Sentence id="1776">
+1.1	unna	VM	<fs af='uMdu,v,any,any,any,,ina,ina'>
+1.2	mUdU	QC	<fs af='mUdu,n,any,sg,3,,0,0_V'>
+1.3	bAgAne	RB	<fs af='bAgaM,n,any,sg,3,,ni,ni_e'>
+1.4	unnAyi	VM	<fs af='uMdu,v,n,pl,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

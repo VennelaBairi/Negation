@@ -1,0 +1,9 @@
+<Sentence id="145">
+1.1	vAdiwo	PRP	<fs af='vAdu,pn,m,sg,3,,wo,wo'>
+1.2	egaleka	VM	<fs af='egagala,v,any,any,any,,aka,aka'>
+1.3	maniRi	NN	<fs af='maniRi,unk,,,,,,'>
+1.4	eVmukala	NN	<fs af='eVmuka,n,any,pl,3,,obl,obl'>
+1.5	gUdulAgA	RB	<fs af='gUdu,n,any,sg,3,,lA,lA'>
+1.6	mAriMxi	VM	<fs af='mAru,v,fn,sg,3,,A,A'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,8 @@
+<Sentence id="4531">
+1.1	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.2	o	JJ	<fs af='o,avy,,,,,,'>
+1.3	puswakAla	NN	<fs af='puswakaM,n,any,pl,3,,obl,obl'>
+1.4	RApuki	NN	<fs af='RApu,n,any,sg,3,,ki,ki'>
+1.5	veVlYlawAdu	VM	<fs af='veVlYlawAdu,unk,,,,,,'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="4461">
+1.1	ika	RP	<fs af='ika,avy,,,,,,'>
+1.2	xoVrakaxani	VM	<fs af='xoVruku,v,fn,sg,3,,a_ani,a_ani'>
+1.3	welipoyiMxi	VM	<fs af='welipo,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

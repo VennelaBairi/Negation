@@ -1,0 +1,13 @@
+<Sentence id="1633">
+1.1	kApar	NN	<fs af='kApar,n,any,sg,3,,0,0'>
+1.2	_	SYM	<fs af='<'>
+1.3	ti	NN	<fs af='ti,unk,,,,,,'>'>
+1.4	(	SYM	<fs af='(,punc,,,,,,'>
+1.5	lUpu	NN	<fs af='lUpu,unk,,,,,,'>
+1.6	)	SYM	<fs af='),punc,,,,,,'>
+1.7	ixoVka	QF	<fs af='ixoVka,unk,,,,,,'>
+1.8	cinna	JJ	<fs af='cinna,adj,any,any,any,,0_adj,0_adj'>
+1.9	parikaraM	NN	<fs af='parikaraM,n,any,sg,3,,0,0'>
+1.10	lAMtixi	NN	<fs af='lAMti,adj,any,any,any,,xi_adj,xi_adj'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

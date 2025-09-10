@@ -1,0 +1,6 @@
+<Sentence id="4892">
+1.1	cepalaki	NN	<fs af='cepa,n,any,pl,3,,ki,ki'>
+1.2	axanaMgA	RB	<fs af='axanaMgA,avy,,,,,,'>
+1.3	AhArAnnivvAli	VM	<fs af='AhArAnnivvAli,unk,,,,,,'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

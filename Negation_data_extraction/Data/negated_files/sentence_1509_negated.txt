@@ -1,0 +1,8 @@
+<Sentence id="1509">
+1.1	aMwakumiMci	PRP	<fs af='aMwakumiMci,unk,,,,,,'>
+1.2	xIMtlo	PRP	<fs af='xIMtlo,unk,,,,,,'>
+1.3	emAwraM	WQ	<fs af='emAwraM,n,any,sg,3,,0,0'>
+1.4	kaRtaM	NN	<fs af='kaRtaM,n,any,sg,3,,0,0'>
+1.5	lexu	VM	<fs af='gala,v,fn,sg,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

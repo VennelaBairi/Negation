@@ -1,0 +1,14 @@
+<Sentence id="4912">
+1.1	cepalu	NN	<fs af='cepa,n,any,pl,3,,0,0'>
+1.2	pattAka	VM	<fs af='pattu,v,any,any,any,,ina_Aka,ina_Aka'>
+1.3	poVtta	NN	<fs af='poVtta,n,any,sg,3,,0,0'>
+1.4	kosi	VM	<fs af='koVyyi,v,any,any,any,,i,i'>
+1.5	pegulni	NN	<fs af='pegu,n,any,pl,3,,ni,ni'>
+1.6	wIsiveyAli	VM	<fs af='wIsiveVyyi,v,any,any,any,,Ali,Ali'>
+1.7	cepa	NN	<fs af='cepa,n,any,sg,3,,0,0'>
+1.8	ceVdipokuMdA	VM	<fs af='ceVdipo,v,any,any,any,,akuMdA,akuMdA'>
+1.9	ixi	PRP	<fs af='ixi,pn,fn,sg,3,,0,0'>
+1.10	koVMwavaraku	NST	<fs af='koVMwa,pn,any,sg,3,,varaku,varaku'>
+1.11	ApuwuMxi	VM	<fs af='Apu,v,fn,sg,3,,wA,wA'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

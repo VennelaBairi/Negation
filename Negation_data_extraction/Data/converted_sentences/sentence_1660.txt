@@ -1,0 +1,9 @@
+<Sentence id="1660">
+1.1	oVkko	QC	<fs af='oVkko,avy,,,,,,'>
+1.2	pAkeVt	NN	<fs af='pAkeVt,n,any,sg,3,,0,0'>
+1.3	_	SYM	<fs af='<'>
+1.4	lo	PSP	<fs af='lo,avy,,,,,,'>
+1.5	28	QC	<fs af='28,num,,,,,,'>
+1.6	mAwraluMtAyi	VM	<fs af='mAwraluMtAyi,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

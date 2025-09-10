@@ -1,0 +1,11 @@
+<Sentence id="3139">
+1.1	aMte	UT	<fs af='aMte,avy,,,,,,'>
+1.2	maniRi	NN	<fs af='maniRi,unk,,,,,,'>
+1.3	guriMci	PSP	<fs af='guriMci,avy,,,,,,'>
+1.4	mAtlAdinatle	VM	<fs af='mAtlAdinatle,unk,,,,,,'>
+1.5	_	SYM	<fs af='<'>
+1.6	xAni	PRP	<fs af='axi,pn,fn,sg,3,,obl,obl'>
+1.7	guriMci	PSP	<fs af='guriMci,avy,,,,,,'>
+1.8	mAtlAdukuMtAru	VM	<fs af='mAtlAdukuMtAru,unk,,,,,,'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

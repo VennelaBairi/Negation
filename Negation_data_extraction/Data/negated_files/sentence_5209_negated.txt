@@ -1,0 +1,6 @@
+<Sentence id="5209">
+1.1	mA	PRP	<fs af='memu,pn,any,pl,1,,obl,obl'>
+1.2	nAyana	NN	<fs af='nAyana,n,any,sg,3,,0,0'>
+1.3	paMpalexu	VM	<fs af='paMpu,v,any,any,any,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

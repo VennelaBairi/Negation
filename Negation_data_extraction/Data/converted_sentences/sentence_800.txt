@@ -1,0 +1,18 @@
+<Sentence id="800">
+1.1	veru	NN	<fs af='veru,n,any,sg,3,,0,0'>
+1.2	xeVbba	NN	<fs af='xeVbba,n,any,sg,3,,0,0'>
+1.3	winakuMdA	VM	<fs af='winu,v,any,any,any,,akuMdA,akuMdA'>
+1.4	uMte	VM	<fs af='uMdu,v,any,any,any,,we,we'>
+1.5	neVlala	NN	<fs af='neVla,n,any,pl,3,,obl,obl'>
+1.6	paryaMwaM	NN	<fs af='paryaMwaM,n,any,sg,3,,0,0'>
+1.7	xIni	PRP	<fs af='ixi,pn,fn,sg,3,,obl,obl'>
+1.8	Akunu	NN	<fs af='Aku,n,any,sg,3,,ni,ni'>
+1.9	kosukune	VM	<fs af='kosukune,unk,,,,,,'>
+1.10	vIluMxi	VM	<fs af='vIluMdu,v,fn,sg,3,,A,A'>
+1.11	ixi	PRP	<fs af='ixi,pn,fn,sg,3,,0,0'>
+1.12	30	QC	<fs af='30,num,,,,,,'>
+1.13	rojulalo	NN	<fs af='roju,n,any,pl,3,,lo,lo'>
+1.14	kowaku	NN	<fs af='kowa,n,any,sg,3,,ki,ki'>
+1.15	vaswuMxi	VM	<fs af='vaccu,v,fn,sg,3,,wA,wA'>
+1.16	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,14 @@
+<Sentence id="9132">
+1.1	iMka	RP	<fs af='iMku,v,any,any,any,,an,an'>
+1.2	mIru	PRP	<fs af='mIru,pn,any,pl,2,,0,0'>
+1.3	ixxarU	NN	<fs af='ixxaru,pn,mf,pl,3,,0,0_V'>
+1.4	muKa	NN	<fs af='muKaM,n,any,sg,3,,obl,obl'>
+1.5	avayavAla	NN	<fs af='avayavaM,n,any,pl,3,,obl,obl'>
+1.6	guriMci	PSP	<fs af='guriMci,avy,,,,,,'>
+1.7	meVxadu	NN	<fs af='meVxadu,n,any,sg,3,,0,0'>
+1.8	yoVkka	PSP	<fs af='yoVkka,avy,,,,,,'>
+1.9	guNAlanu	NN	<fs af='guNaM,n,any,pl,3,,ni,ni'>
+1.10	guriMcI	PSP	<fs af='guriMcI,avy,,,,,,'>
+1.11	AlociMcavaccu	VM	<fs af='AlociMcu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.12	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

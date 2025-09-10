@@ -1,0 +1,12 @@
+<Sentence id="5345">
+1.1	gArapattina	VM	<fs af='gArapattu,v,any,any,any,,ina,ina'>
+1.2	palYlu	NN	<fs af='padi,n,any,pl,3,,0,0'>
+1.3	uMte	VM	<fs af='uMdu,v,any,any,any,,we,we'>
+1.4	meVwwani	JJ	<fs af='meVwwa,adj,any,any,any,,ti_adj,ti_adj'>
+1.5	uppu	NN	<fs af='uppu,n,any,sg,3,,0,0'>
+1.6	vaMta	NN	<fs af='vaMta,n,any,sg,3,,0,0'>
+1.7	sodA	NN	<fs af='sodu,n,any,sg,3,,0,0_A'>
+1.8	kalipi	VM	<fs af='kalupu,v,any,any,any,,i,i'>
+1.9	womukovAli	VM	<fs af='womukovAli,unk,,,,,,'>
+1.10	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

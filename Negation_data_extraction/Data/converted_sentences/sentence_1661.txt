@@ -1,0 +1,8 @@
+<Sentence id="1661">
+1.1	bahiRtEna	VM	<fs af='bahiRtu,n,any,sg,3,,Ena,Ena'>
+1.2	ayixoroju	NN	<fs af='ayixoroju,unk,,,,,,'>
+1.3	nuMci	PSP	<fs af='nuMci,avy,,,,,,'>
+1.4	mAwralu	NN	<fs af='mAwra,n,any,pl,3,,0,0'>
+1.5	miMgAli	VM	<fs af='miMgu,v,any,any,any,,Ali,Ali'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

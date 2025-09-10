@@ -1,0 +1,8 @@
+<Sentence id="7553">
+1.1	vAdi	PRP	<fs af='vAdu,pn,m,sg,3,,obl,obl'>
+1.2	guri	NN	<fs af='guri,n,any,sg,3,,0,0'>
+1.3	eVppadU	WQ	<fs af='eVppadU,unk,,,,,,'>
+1.4	wappexi	VM	<fs af='wappu,v,any,any,any,,e_axi,e_axi'>
+1.5	kAxu	VAUX	<fs af='avvu,v,fn,sg,3,,a,a'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

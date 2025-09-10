@@ -1,0 +1,8 @@
+<Sentence id="3363">
+1.1	mAnavawvaM	NN	<fs af='mAnavawvaM,n,any,sg,3,,0,0'>
+1.2	anexi	UT	<fs af='anu,v,any,any,any,,e_axi,e_axi'>
+1.3	_	SYM	<fs af='<'>
+1.4	eVppatikI	NST	<fs af='eVppudu,adv,any,any,any,,ki_V_adv,ki_V_adv'>
+1.5	mAsipoxu	VM	<fs af='mAsipo,v,fn,sg,3,,wA,wA'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

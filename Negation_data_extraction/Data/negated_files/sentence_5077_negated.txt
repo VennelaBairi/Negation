@@ -1,0 +1,8 @@
+<Sentence id="5077">
+1.1	axI	PRP	<fs af='axi,pn,fn,sg,3,,0,0_V'>
+1.2	A	DEM	<fs af='A,avy,,,,,,'>
+1.3	peVxxalu	NN	<fs af='peVxxalu,n,any,sg,3,,0,0'>
+1.4	cesina	VM	<fs af='ceVyyi,v,any,any,any,,ani,ani'>
+1.5	neraM	NN	<fs af='neraM,n,any,sg,3,,0,0'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

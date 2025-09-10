@@ -1,0 +1,11 @@
+<Sentence id="8927">
+1.1	exo	WQ	<fs af='exi,pn,fn,sg,3,,0,0_o'>
+1.2	jFApakaM	NN	<fs af='jFApakaM,n,any,sg,3,,0,0'>
+1.3	unnatle	VM	<fs af='unnatle,unk,,,,,,'>
+1.4	uMxi	VAUX	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.5	gAnI	RP	<fs af='gAnI,avy,,,,,,'>
+1.6	,	SYM	<fs af=',,punc,,,,,,'>
+1.7	annI	QF	<fs af='anni,pn,any,pl,3,,0,0_V'>
+1.8	maracipoyAnu	VM	<fs af='maracipo,v,any,sg,1,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

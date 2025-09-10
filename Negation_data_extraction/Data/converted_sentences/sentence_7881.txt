@@ -1,0 +1,5 @@
+<Sentence id="7881">
+1.1	calapawini	NNP	<fs af='calapawi,n,any,sg,3,,ni,ni'>
+1.2	sAxiMcexi	VM	<fs af='sAxiMcu,v,any,any,any,,e_axi,e_axi'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

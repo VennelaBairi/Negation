@@ -1,0 +1,7 @@
+<Sentence id="7924">
+1.1	jAnaki	NNP	<fs af='jAna,n,any,sg,3,,ki,ki'>
+1.2	nAku	PRP	<fs af='nenu,pn,any,sg,1,,ki,ki'>
+1.3	weVliyaxu	VM	<fs af='weVliyu,v,fn,sg,3,,wA,wA'>
+1.4	annaxi	VM	<fs af='anu,v,any,any,any,,ani_axi,ani_axi'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="8107">
+1.1	waxupari	NST	<fs af='waxupari,n,any,sg,3,,0,0'>
+1.2	maMxalo	NN	<fs af='maMxa,n,any,sg,3,,lo,lo'>
+1.3	kalapAli	VM	<fs af='kalupu,v,any,any,any,,Ali,Ali'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

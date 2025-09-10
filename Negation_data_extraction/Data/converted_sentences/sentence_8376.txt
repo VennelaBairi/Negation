@@ -1,0 +1,9 @@
+<Sentence id="8376">
+1.1	makarasaMkrAMwinAdu	NN	<fs af='makarasaMkrAMwinAdu,unk,,,,,,'>
+1.2	sUryoxayaM	NN	<fs af='sUryoxayaM,n,any,sg,3,,0,0'>
+1.3	kAMwikiraNamulu	NN	<fs af='kAMwikiraNaM,n,any,pl,3,,0,0'>
+1.4	I	DEM	<fs af='I,avy,,,,,,'>
+1.5	vigrahaMpE	NN	<fs af='vigrahaM,n,any,sg,3,,pE,pE'>
+1.6	padawAyi	VM	<fs af='padu,v,n,pl,3,,wA,wA'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

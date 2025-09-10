@@ -1,0 +1,5 @@
+<Sentence id="5697">
+1.1	eVnno	QF	<fs af='eVnno,avy,,,,,,'>
+1.2	pUlawotalu	NN	<fs af='pUlawota,n,any,pl,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="5899">
+1.1	kAdanu	NN	<fs af='kAdanu,unk,,,,,,'>
+1.2	aMtipeVttukoVni	VM	<fs af='aMtipeVttukoVni,unk,,,,,,'>
+1.3	uMxi	VAUX	<fs af='uMdu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

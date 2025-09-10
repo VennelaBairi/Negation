@@ -1,0 +1,11 @@
+<Sentence id="1826">
+1.1	AmeV	PRP	<fs af='AmeV,pn,f,sg,3,,0,0'>
+1.2	cappuna	RB	<fs af='cappuna,unk,,,,,,'>
+1.3	A	DEM	<fs af='A,avy,,,,,,'>
+1.4	peVtteV	NN	<fs af='peVtteV,n,any,sg,3,,0,0'>
+1.5	eVkki	VM	<fs af='eVkku,v,any,any,any,,i,i'>
+1.6	sItu	NN	<fs af='sItu,n,any,sg,3,,0,0'>
+1.7	cUsukoVni	VM	<fs af='cUsukoVni,unk,,,,,,'>
+1.8	kUrcuMxi	VM	<fs af='kUrco,v,fn,sg,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

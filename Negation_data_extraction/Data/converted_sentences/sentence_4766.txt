@@ -1,0 +1,5 @@
+<Sentence id="4766">
+1.1	koVMwameraki	NST	<fs af='koVMwameraki,unk,,,,,,'>
+1.2	iMkipowuMxi	VM	<fs af='iMkipo,v,fn,sg,3,,wA,wA'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

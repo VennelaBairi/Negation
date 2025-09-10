@@ -1,0 +1,5 @@
+<Sentence id="5971">
+1.1	koVMxaru	PRP	<fs af='koVMxaru,pn,mf,pl,3,,0,0'>
+1.2	eduswunnAru	VM	<fs af='eduvu,v,any,pl,2,,wunn,wunn'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

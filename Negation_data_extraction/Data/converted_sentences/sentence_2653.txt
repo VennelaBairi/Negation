@@ -1,0 +1,5 @@
+<Sentence id="2653">
+1.1	rammani	VM	<fs af='rammani,unk,,,,,,'>
+1.2	pilicAru	VM	<fs af='piluvu,v,any,pl,2,,A,A'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

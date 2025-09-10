@@ -1,0 +1,6 @@
+<Sentence id="4556">
+1.1	veVMtane	NST	<fs af='veVMtane,avy,,,,,,'>
+1.2	paxmanu	NNP	<fs af='paxma,n,any,sg,3,,ni,ni'>
+1.3	gurwupattiMxi	VM	<fs af='gurwupattu,v,fn,sg,3,,A,A'>
+1.4	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

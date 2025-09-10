@@ -1,0 +1,8 @@
+<Sentence id="8407">
+1.1	vijayanagara	NNP	<fs af='vijayanagara,n,any,sg,3,,0,0'>
+1.2	pAlakula	NN	<fs af='pAlak,n,any,pl,3,,obl,obl'>
+1.3	SilASAsanamulu	NN	<fs af='SilASAsanaM,n,any,pl,3,,0,0'>
+1.4	prawyekaMgA	RB	<fs af='prawyekaM,n,any,sg,3,,gA,gA'>
+1.5	cUdavaccu	VM	<fs af='cUdu,v,any,any,any,,a_vaccu,a_vaccu'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

@@ -1,0 +1,6 @@
+<Sentence id="3275">
+1.1	cepala	NN	<fs af='cepa,n,any,pl,3,,obl,obl'>
+1.2	bajAru	NN	<fs af='bajAr,n,any,sg,3,,0,0'>
+1.3	anukunnArA	VM	<fs af='anukunnArA,unk,,,,,,'>
+1.4	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

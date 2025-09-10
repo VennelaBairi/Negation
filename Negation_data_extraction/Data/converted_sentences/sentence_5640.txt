@@ -1,0 +1,13 @@
+<Sentence id="5640">
+1.1	I	DEM	<fs af='I,avy,,,,,,'>
+1.2	poVyyila	NN	<fs af='poVyyi,n,any,pl,3,,obl,obl'>
+1.3	valla	PSP	<fs af='valla,avy,,,,,,'>
+1.4	vaMta	NN	<fs af='vaMta,n,any,sg,3,,0,0'>
+1.5	ceVruku	NN	<fs af='ceVruku,n,any,sg,3,,0,0'>
+1.6	(	SYM	<fs af='(,punc,,,,,,'>
+1.7	katteVlu	NN	<fs af='katteV,n,any,pl,3,,0,0'>
+1.8	)	SYM	<fs af='),punc,,,,,,'>
+1.9	AxA	NN	<fs af='Axi,n,any,sg,3,,0,0_A'>
+1.10	avuwuMxi	VM	<fs af='avvu,v,fn,sg,3,,wA,wA'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

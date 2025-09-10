@@ -1,0 +1,9 @@
+<Sentence id="7755">
+1.1	axi	PRP	<fs af='axi,pn,fn,sg,3,,0,0'>
+1.2	vaccinappatinuMci	VM	<fs af='vaccu,v,any,any,any,,ina_app_nuMci,ina_app_nuMci'>
+1.3	xAni	PRP	<fs af='axi,pn,fn,sg,3,,obl,obl'>
+1.4	vaMka	NN	<fs af='vaMka,n,any,sg,3,,0,0'>
+1.5	alAge	RB	<fs af='alAge,avy,,,,,,'>
+1.6	cUswunnAdu	VM	<fs af='cUdu,v,m,sg,3,,wunn,wunn'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

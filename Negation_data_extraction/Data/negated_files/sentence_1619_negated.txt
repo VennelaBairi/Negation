@@ -1,0 +1,11 @@
+<Sentence id="1619">
+1.1	cuttagA	RB	<fs af='cuttu,v,any,any,any,,a_gA,a_gA'>'>
+1.2	unna	VM	<fs af='uMdu,v,any,any,any,,ani,ani'>
+1.3	niroX	NN	<fs af='niroX,n,any,sg,3,,0,0'>
+1.4	_	SYM	<fs af='<'>
+1.5	ni	NN	<fs af='ni,avy,,,,,,'>
+1.6	puruRa	NN	<fs af='puruRudu,n,any,sg,3,,obl,obl'>
+1.7	avayavAniki	NN	<fs af='avayavaM,n,any,sg,3,,ki,ki'>
+1.8	woVdagAli	VM	<fs af='woVdugu,v,any,any,any,,an_e_kUdaxu,an_e_kUdaxu'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

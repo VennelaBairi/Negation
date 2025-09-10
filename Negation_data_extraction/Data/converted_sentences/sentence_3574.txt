@@ -1,0 +1,9 @@
+<Sentence id="3574">
+1.1	awadu	PRP	<fs af='awadu,unk,,,,,,'>
+1.2	rojaMwA	NN	<fs af='rojaMwA,unk,,,,,,'>
+1.3	pAra	NN	<fs af='pAra,n,any,sg,3,,0,0'>
+1.4	iwara	RP	<fs af='iwara,n,any,sg,3,,0,0'>'>
+1.5	panimutlawone	NN	<fs af='panimuttu,n,any,pl,3,,wo,wo_e'>
+1.6	kanapadevAdu	VM	<fs af='kanapadu,v,any,any,any,,e_vAdu,e_vAdu'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

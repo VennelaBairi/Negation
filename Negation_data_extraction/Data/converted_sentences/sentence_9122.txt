@@ -1,0 +1,9 @@
+<Sentence id="9122">
+1.1	paMdi	NN	<fs af='paMdu,v,any,any,any,,i,i'>
+1.2	:	SYM	<fs af=':,punc,,,,,,'>
+1.3	bAhyAByaMwara	NN	<fs af='bAhyAByaMwara,unk,,,,,,'>
+1.4	prayawnAlu	NN	<fs af='prayawnaM,n,any,pl,3,,0,0'>
+1.5	,	SYM	<fs af=',,punc,,,,,,'>
+1.6	wAlvAxi	NN	<fs af='wAlvAxi,unk,,,,,,'>
+1.7	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

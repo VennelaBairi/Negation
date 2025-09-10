@@ -1,0 +1,5 @@
+<Sentence id="5303">
+1.1	velYaku	NN	<fs af='velYa,n,any,sg,3,,ki,ki'>
+1.2	wiMdi	NN	<fs af='wiMdi,n,any,sg,3,,0,0'>
+1.3	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

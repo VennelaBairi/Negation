@@ -1,0 +1,11 @@
+<Sentence id="4568">
+1.1	paxelYlugA	RB	<fs af='paxelYlu,n,any,sg,3,,gA,gA'>
+1.2	wanu	PRP	<fs af='wAnu,pn,mf,sg,3,,0,0'>
+1.3	,	SYM	<fs af=',,punc,,,,,,'>
+1.4	wana	PRP	<fs af='wAnu,pn,mf,sg,3,,obl,obl'>
+1.5	Barwa	NN	<fs af='Barwa,n,any,sg,3,,0,0'>
+1.6	padina	VM	<fs af='padu,v,any,any,any,,ina,ina'>
+1.7	kaRtAlannI	NN	<fs af='kaRtAlannI,unk,,,,,,'>
+1.8	ceVppiMxi	VM	<fs af='ceVppu,v,fn,sg,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

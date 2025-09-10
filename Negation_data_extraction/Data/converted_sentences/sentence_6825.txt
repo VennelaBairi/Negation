@@ -1,0 +1,4 @@
+<Sentence id="6825">
+1.1	a	RP	<fs af='a,avy,,,,,,'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

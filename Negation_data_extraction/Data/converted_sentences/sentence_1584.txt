@@ -1,0 +1,10 @@
+<Sentence id="1584">
+1.1	_	SYM	<fs af='<'>
+1.2	wappanisarEwe	VM	<fs af='wappanisarEwe,unk,,,,,,'>
+1.3	woVMxaragA	RB	<fs af='woVMxara,n,any,sg,3,,gA,gA'>
+1.4	dAktaru	NN	<fs af='dAktar,n,any,sg,3,,0,0'>
+1.5	xaggarane	NST	<fs af='xaggarane,unk,,,,,,'>
+1.6	kadupu	NN	<fs af='kadupu,n,any,sg,3,,0,0'>
+1.7	wIseyiMcukovAli	VM	<fs af='wIseyiMcukovAli,unk,,,,,,'>
+1.8	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

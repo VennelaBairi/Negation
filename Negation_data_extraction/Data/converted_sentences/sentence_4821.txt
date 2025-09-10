@@ -1,0 +1,4 @@
+<Sentence id="4821">
+1.1	mUdoroju	QO	<fs af='mUdoroju,unk,,,,,,'>
+1.2	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

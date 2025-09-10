@@ -1,0 +1,20 @@
+<Sentence id="2481">
+1.1	I	DEM	<fs af='I,avy,,,,,,'>
+1.2	paMtanu	NN	<fs af='paMta,n,any,sg,3,,ni,ni'>
+1.3	I	DEM	<fs af='I,avy,,,,,,'>
+1.4	maXyane	NST	<fs af='maXya,n,any,sg,3,,ni,ni_e'>
+1.5	mana	PRP	<fs af='manaM,pn,any,pl,1,,obl,obl'>
+1.6	rARtraMlo	NN	<fs af='rARtraM,n,any,sg,3,,lo,lo'>
+1.7	kqRNA	NNP	<fs af='kqRNa,n,any,sg,3,,0,0_A'>
+1.8	,	SYM	<fs af=',,punc,,,,,,'>
+1.9	guMtUru	NNP	<fs af='guMtUru,n,any,sg,3,,0,0'>
+1.10	,	SYM	<fs af=',,punc,,,,,,'>
+1.11	karnUlu	NNP	<fs af='karnUl,n,any,sg,3,,0,0'>
+1.12	,	SYM	<fs af=',,punc,,,,,,'>
+1.13	axilAbAxu	NNP	<fs af='axilAbAxu,n,any,sg,3,,0,0'>
+1.14	,	SYM	<fs af=',,punc,,,,,,'>
+1.15	nijAmAbAxu	NNP	<fs af='nijAmAbAx,n,any,sg,3,,0,0'>
+1.16	jillAlalo	NN	<fs af='jillA,n,any,pl,3,,lo,lo'>
+1.17	paMdiswunnAru	VM	<fs af='paMdiMcu,v,any,pl,2,,wunn,wunn'>
+1.18	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

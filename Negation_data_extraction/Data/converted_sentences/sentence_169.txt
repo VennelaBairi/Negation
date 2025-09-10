@@ -1,0 +1,7 @@
+<Sentence id="169">
+1.1	UraMwA	NN	<fs af='UraMwA,n,any,sg,3,,0,0'>
+1.2	caxuvula	NN	<fs af='caxuvu,n,any,pl,3,,obl,obl'>
+1.3	saMwalAgA	RB	<fs af='saMwa,n,any,sg,3,,lA,lA'>
+1.4	mAripoyiMxi	VM	<fs af='mAripo,v,fn,sg,3,,A,A'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

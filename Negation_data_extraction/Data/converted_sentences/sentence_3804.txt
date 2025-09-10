@@ -1,0 +1,9 @@
+<Sentence id="3804">
+1.1	kAnI	CC	<fs af='kAnI,avy,,,,,,'>
+1.2	awadu	PRP	<fs af='awadu,unk,,,,,,'>
+1.3	cesina	VM	<fs af='ceVyyi,v,any,any,any,,ina,ina'>
+1.4	nerAniki	NN	<fs af='neraM,n,any,sg,3,,ki,ki'>
+1.5	gala	JJ	<fs af='gala,adj,any,any,any,,0_adj,0_adj'>
+1.6	kAraNAlemiti	NN	<fs af='kAraNAlemiti,unk,,,,,,'>
+1.7	?	SYM	<fs af='?,,,,,,,'>
+</Sentence>

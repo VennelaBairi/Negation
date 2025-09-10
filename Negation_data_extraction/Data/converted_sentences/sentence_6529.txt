@@ -1,0 +1,9 @@
+<Sentence id="6529">
+1.1	xInivalla	PRP	<fs af='ixi,pn,fn,sg,3,,valana,valana'>
+1.2	eVmuka	NN	<fs af='eVmuka,n,any,sg,3,,0,0'>
+1.3	wirigi	VM	<fs af='wirugu,v,any,any,any,,i,i'>
+1.4	mAmUlu	JJ	<fs af='mAmUlu,n,any,sg,3,,0,0'>
+1.5	sWiwiki	NN	<fs af='sWiwi,n,any,sg,3,,ki,ki'>
+1.6	rAgaluguwuMxi	VM	<fs af='rAgaluguwuMxi,unk,,,,,,'>
+1.7	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

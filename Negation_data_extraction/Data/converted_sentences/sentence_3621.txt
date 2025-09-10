@@ -1,0 +1,11 @@
+<Sentence id="3621">
+1.1	SikRa	NN	<fs af='SikRa,n,any,sg,3,,0,0'>
+1.2	anuBaviMci	VM	<fs af='anuBaviMcu,v,any,any,any,,i,i'>
+1.3	bayataku	NST	<fs af='bayataku,unk,,,,,,'>
+1.4	rAgAne	VM	<fs af='vaccu,v,any,any,any,,a_gAne,a_gAne'>
+1.5	awadi	PRP	<fs af='awadi,unk,,,,,,'>
+1.6	manase	NN	<fs af='manasu,n,any,sg,3,,0,0_e'>
+1.7	awadini	PRP	<fs af='awadini,unk,,,,,,'>
+1.8	nilaxIsiMxi	VM	<fs af='nilaxiyyi,v,fn,sg,3,,A,A'>
+1.9	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

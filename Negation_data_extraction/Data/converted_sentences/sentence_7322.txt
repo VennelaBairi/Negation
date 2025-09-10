@@ -1,0 +1,8 @@
+<Sentence id="7322">
+1.1	ippudu	NST	<fs af='ippudu,adv,any,any,any,,0_adv,0_adv'>
+1.2	subbArAyudu	NNP	<fs af='subbArAyudu,n,any,sg,3,,0,0'>
+1.3	mixXeV	NN	<fs af='mixXeV,unk,,,,,,'>
+1.4	kattadaM	VM	<fs af='kattu,v,any,any,any,,adaM,adaM'>
+1.5	moVxalupeVttAdu	VM	<fs af='moVxalupeVttu,v,m,sg,3,,A,A'>
+1.6	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

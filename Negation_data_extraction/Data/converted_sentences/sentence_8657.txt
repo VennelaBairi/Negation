@@ -1,0 +1,13 @@
+<Sentence id="8657">
+1.1	jaMwuvunu	NN	<fs af='jaMwuvu,n,any,sg,3,,ni,ni'>
+1.2	kAlYlaku	NN	<fs af='kAlu,n,any,pl,3,,ki,ki'>
+1.3	cewulaku	NN	<fs af='ceyi,n,any,pl,3,,ki,ki'>
+1.4	saMkeVlalu	NN	<fs af='saMkeVla,n,any,pl,3,,0,0'>
+1.5	katti	VM	<fs af='kattu,v,any,any,any,,i,i'>
+1.6	Wemsu	NNP	<fs af='Wemsu,n,any,sg,3,,0,0'>
+1.7	naxixaggariki	NST	<fs af='naxixaggariki,unk,,,,,,'>
+1.8	wIsukupoxAM	VM	<fs af='wIsukupoxAM,unk,,,,,,'>
+1.9	annAru	VM	<fs af='anu,v,any,pl,2,,A,A'>
+1.10	koVMxaru	QF	<fs af='koVMxaru,pn,mf,pl,3,,0,0'>
+1.11	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>

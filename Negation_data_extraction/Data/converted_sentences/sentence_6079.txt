@@ -1,0 +1,7 @@
+<Sentence id="6079">
+1.1	goxAvari	NNP	<fs af='goxAvari,n,any,sg,3,,0,0'>
+1.2	,	SYM	<fs af=',,punc,,,,,,'>
+1.3	kqRNA	NNP	<fs af='kqRNa,n,any,sg,3,,0,0_A'>
+1.4	jIvanaxulu	NN	<fs af='jIvanaxi,n,any,pl,3,,0,0'>
+1.5	.	SYM	<fs af='.,punc,,,,,,'>
+</Sentence>
